@@ -753,9 +753,9 @@
     },
     {
       "path": "docs/archival-evidence/security-review.json",
-      "git_blob": "b60fe0ea5a44d5e1861d0ac5571c92c508066c02",
-      "sha256": "399d72b0ae94a9c9c605dde06bd6f127ce73edceda0a812d28f5396feeb990f7",
-      "bytes": 5691
+      "git_blob": "5d00e7fce18fe7afaa817b2d365b929dece54450",
+      "sha256": "d7bc34a836a07e1e947c73390bbae22e34778ccdcd51e0965be90a8cb8dec765",
+      "bytes": 5957
     },
     {
       "path": "docs/archival-evidence/source-and-service-inventory.json",
