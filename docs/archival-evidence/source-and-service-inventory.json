@@ -1,0 +1,276 @@
+{
+  "cove-bridge": "MainPID=1060746\nExecMainStartTimestamp=Fri 2026-10-23 15:56:56 CST\nActiveState=active\nFragmentPath=/etc/systemd/system/cove-bridge.service\n",
+  "cove-gateway": "MainPID=616276\nExecMainStartTimestamp=Fri 2026-09-25 19:07:20 CST\nActiveState=active\nFragmentPath=/etc/systemd/system/cove-gateway.service\n",
+  "cove-enhanced": "MainPID=1063889\nExecMainStartTimestamp=Fri 2026-10-23 19:59:07 CST\nActiveState=active\nFragmentPath=/etc/systemd/system/cove-enhanced.service\n",
+  "jarvis-dashboard": "MainPID=1036007\nExecMainStartTimestamp=Thu 2026-10-22 18:45:08 CST\nActiveState=active\nFragmentPath=/etc/systemd/system/jarvis-dashboard.service\n",
+  "files": [
+    {
+      "path": "/home/admin/cove-resonance/src/listenerWake.ts",
+      "sha256": "2f4836c2b1380b3aa8358f9997da0aad5a33085b907956b096196004132f8b3c"
+    },
+    {
+      "path": "/home/admin/cove-resonance/src/listener-html.ts",
+      "sha256": "b711eb240dca04bc12aea5d55ef14e3e5a278b4f1d9145bb5b49b93943127245"
+    },
+    {
+      "path": "/home/admin/cove-resonance/src/queue.ts",
+      "sha256": "b9c1ea089379521cd4b3676310194b15336b3d7705ee32bd63f28e92083f87c9"
+    },
+    {
+      "path": "/home/admin/cove-resonance/src/mcp.ts",
+      "sha256": "de98d4dc62f55c018b8d03f624c76ec85736317a6066672ef4f856dd7df7af11"
+    },
+    {
+      "path": "/home/admin/cove-resonance/src/profiles.ts",
+      "sha256": "4c0c4db563487f2443c0901f397f6f7e17cdabad7961dca5a796a2d4b9e5fc4d"
+    },
+    {
+      "path": "/home/admin/cove-resonance/src/types.ts",
+      "sha256": "a580c1ba763e1587946f6c0c972b590040343f12c07e2f0a3c303782ebb850e9"
+    },
+    {
+      "path": "/home/admin/cove-resonance/src/mcpDiagnostics.ts",
+      "sha256": "53a0d54252b8263c23b55bd62196688dd266a088f8cccef615a4468cad439752"
+    },
+    {
+      "path": "/home/admin/cove-resonance/src/server.ts",
+      "sha256": "dadfd20a5ccfc5a5b4b60b6b653e33046581edc981ecb4d71002b7f3d6d1170f"
+    },
+    {
+      "path": "/home/admin/cove-resonance/src/replyBubbles.ts",
+      "sha256": "2ca927e92d03ea8fdcb617c0d794b9aec7af2a8c18148261ce2a72c8c7996cd9"
+    },
+    {
+      "path": "/home/admin/cove-resonance/src/memory/maintenance.ts",
+      "sha256": "2a77f1991be7658b38757cec9b445b356f79b55273f2b6d7d5e6f983c4b677d6"
+    },
+    {
+      "path": "/home/admin/cove-resonance/src/memory/organizer.ts",
+      "sha256": "230438dbe2f5490e1379ebafe4dc3d6b5e1252a1433013f725882e9a6de30541"
+    },
+    {
+      "path": "/home/admin/cove-resonance/src/memory/reviewDiagnostics.ts",
+      "sha256": "0bfee69269e5f046b4b5038b67333f756873db0f5d6c808c2f22a82c8448d17d"
+    },
+    {
+      "path": "/home/admin/cove-resonance/src/memory/cli.ts",
+      "sha256": "06d8b0f3db4138ad1082658c9e9c30f5336fcb3674f3bf43efa7d5209c7054b8"
+    },
+    {
+      "path": "/home/admin/cove-resonance/src/memory/admin.ts",
+      "sha256": "3bb48fd915b519df55d6af8a4a7101e55907976d5e7cf66a34b58b4985cec618"
+    },
+    {
+      "path": "/home/admin/cove-resonance/src/memory/schema.ts",
+      "sha256": "89dfbecb6708750c9a791d2799239516ffc849c9591defe88bc8f4824995858b"
+    },
+    {
+      "path": "/home/admin/cove-resonance/src/memory/history.ts",
+      "sha256": "91f42e0e607a8354657db9a91438f9bee80c8495163bddb9f9b119440da17f97"
+    },
+    {
+      "path": "/home/admin/cove-resonance/src/memory/budget.ts",
+      "sha256": "875c0dfb4ce38a984c71245c6748b97947edd5c8554a72c9437a595a0e94bab0"
+    },
+    {
+      "path": "/home/admin/cove-resonance/src/memory/v03Schema.ts",
+      "sha256": "cf4c32b5fa63cd58cb47818222d42dc0e8c082c49b1d96c810954a67eb12cbbb"
+    },
+    {
+      "path": "/home/admin/cove-resonance/src/memory/registerV03.ts",
+      "sha256": "bf25c7991d21f76f1b459e382b2c499545c799ebbaeb8a6b3cf798764ab7e8d7"
+    },
+    {
+      "path": "/home/admin/cove-resonance/src/memory/personality.ts",
+      "sha256": "8fc9c3a310b3a7270cae140416df730674cd989d4d7dcd14e6ec7750ac75c036"
+    },
+    {
+      "path": "/home/admin/cove-resonance/src/memory/textArchive.ts",
+      "sha256": "00a5123d1dd19ea75fdecd66b885b1904c480a09fc20456e5a61e206bfa7440b"
+    },
+    {
+      "path": "/home/admin/cove-resonance/src/memory/captureRound.ts",
+      "sha256": "bc43daafe79f54263c18a21ad8c87f7d7032d3d75bfb576a81f7c3dfebe418b2"
+    },
+    {
+      "path": "/home/admin/cove-resonance/src/memory/evidenceBackup.ts",
+      "sha256": "8f0fb341175a048008ad80f1e00ece74f691d7de3c74b7b334eed8ccb71bb713"
+    },
+    {
+      "path": "/home/admin/cove-resonance/src/memory/evidenceCli.ts",
+      "sha256": "826bcbe2ee68e3c9762c80006e98139a5ac7947f3c4f2e9ef6b8d429c1894460"
+    },
+    {
+      "path": "/home/admin/cove-resonance/src/memory/playbackEvidence.ts",
+      "sha256": "e4e22e295ffeb764d140a0dea765524bcfadf0e444d1d7e1ed384731597f22b7"
+    },
+    {
+      "path": "/home/admin/cove-resonance/src/memory/validation.ts",
+      "sha256": "c7798f0a735bd3f0214297d7e319abf62492356ac16c5d665e1c80d5a60c4483"
+    },
+    {
+      "path": "/home/admin/cove-resonance/src/memory/registerEvidence.ts",
+      "sha256": "9d7c77cd61f0027d061112935d683b929d898c0bd41798815383551736bced97"
+    },
+    {
+      "path": "/home/admin/cove-resonance/src/memory/rounds.ts",
+      "sha256": "5bc1167eee1083d27e6613f68fb039deff4586ac8805849767828fc52eecfd91"
+    },
+    {
+      "path": "/home/admin/cove-resonance/src/memory/registerTools.ts",
+      "sha256": "1886e2ce33ce17c618b16bd7cf3fb1149a3871e5342c16dd6cdbda8be0f3fab8"
+    },
+    {
+      "path": "/home/admin/cove-resonance/src/memory/collection.ts",
+      "sha256": "b5c6b86b2f639e0c6dfd68ba76acef90d6bccf8e07e8df95e8ae5e1944e4424e"
+    },
+    {
+      "path": "/home/admin/cove-resonance/src/memory/store.ts",
+      "sha256": "bbc2624a2bd6f86e180418ef0ba61dfc0b3ee68f2a0caa3719bffb11f20f64f8"
+    },
+    {
+      "path": "/home/admin/cove-resonance/src/bridge/registerApp.ts",
+      "sha256": "9ee360d80c52583b7e1a28ab893b6dccf0ed4f9115a5dfb261e21de5168cc4a5"
+    },
+    {
+      "path": "/home/admin/cove-resonance/src/bridge/events.ts",
+      "sha256": "23346afa0dafc89313d975ac1b4a3578e3cc0866898cb137424837765e473d56"
+    },
+    {
+      "path": "/home/admin/cove-resonance/src/bridge/registerWaitTool.ts",
+      "sha256": "78b8cb09914d99dde6adf5bec937e4193b566b2bf4b58b23dce5227b7e99bd18"
+    },
+    {
+      "path": "/home/admin/cove-resonance/src/bridge/registerTools.ts",
+      "sha256": "146b17c70c48d96bfd652f0916b1738953fa54ffcca2d28d5efaed8447b47d35"
+    },
+    {
+      "path": "/home/admin/cove-resonance/src/enhanced/register.ts",
+      "sha256": "228824fa33623eacbf077021d7fd8d80df5431044a3b640862d31f5e3170b67f"
+    },
+    {
+      "path": "/home/admin/cove-resonance/src/enhanced/writer.ts",
+      "sha256": "96667847ae226e8d7ce1b6494b87cdf7aed970b46f42f1a77ae06e6dfaaa914b"
+    },
+    {
+      "path": "/home/admin/cove-resonance/src/enhanced/compact.ts",
+      "sha256": "c7a40bd9f75b7c493e8443defd72b84a55ced90de9e5bdc084692e06d7f6bf38"
+    },
+    {
+      "path": "/home/admin/cove-resonance/src/enhanced/reader.ts",
+      "sha256": "bfdbf323a768411d618f9cd80f7bf3852f72989f5fff7888609b841d55a72836"
+    },
+    {
+      "path": "/home/admin/cove-resonance/src/enhanced/client.ts",
+      "sha256": "9610e7367b8fa5d6d3731230c1ef7021a242db2445a4cfa6fc81055613988e7f"
+    },
+    {
+      "path": "/home/admin/cove-resonance/src/enhanced/operations.ts",
+      "sha256": "3f8282d8e414734bc0eb4b838adbb7d787015d23fe8232ec5cbfe962186e47d7"
+    },
+    {
+      "path": "/home/admin/cove-resonance/src/netease/lyrics.ts",
+      "sha256": "3087cec190b4667b0b6be2a97e38f4af6fc7c6eaf4a72747bba16721b4a7a204"
+    },
+    {
+      "path": "/home/admin/cove-resonance/src/netease/likeState.ts",
+      "sha256": "97703c92587e23c91bc4b6be49e297aa0ddc23d757e20ad7119555fd81533e86"
+    },
+    {
+      "path": "/home/admin/cove-resonance/src/netease/playlistTransport.ts",
+      "sha256": "5815bab1f89a354c89a45a1efcad3aeef7656f1ed8b096fe9a4f09f9e498d6b0"
+    },
+    {
+      "path": "/home/admin/cove-resonance/src/netease/playlistAdd.ts",
+      "sha256": "4b2949097fe30326dd47fd79c3bafc6c2ceebe2b5b732ce1de08aa3cd5cbb34a"
+    },
+    {
+      "path": "/home/admin/cove-resonance/src/netease/inviteParser.ts",
+      "sha256": "b4e5ec180e19e9cd1ee8779ffb54f408dd633bcd7a4990657a7a1cae7bb126be"
+    },
+    {
+      "path": "/home/admin/cove-resonance/src/netease/realtimeTransport.ts",
+      "sha256": "dfef5b43c1280b44eeee4eadb1ae2c5899a127afc6d9a9abf6775bdf46e7a809"
+    },
+    {
+      "path": "/home/admin/cove-resonance/src/netease/togetherWorker.ts",
+      "sha256": "0825bec711640ef1c5cc90e75fe5a01e5250fda051972caef1dcd9f254d3401a"
+    },
+    {
+      "path": "/home/admin/cove-resonance/src/netease/types.ts",
+      "sha256": "a9949292a854ef4914ead3b221e78d93f4d096c2c295dbabc8f83e312478672b"
+    },
+    {
+      "path": "/home/admin/cove-resonance/src/netease/client.ts",
+      "sha256": "df130b4064b4d5c7b823d86815bf06e8e62a62e0d0c88f911db7d9a89acd77a7"
+    },
+    {
+      "path": "/home/admin/cove-resonance/src/netease/lyricsContext.ts",
+      "sha256": "198ee95c9b0c4bab91c728b1217c0cd482f3cd26da17c2c404f1312184700a35"
+    },
+    {
+      "path": "/home/admin/cove-resonance/src/netease/nimTicketBootstrap.ts",
+      "sha256": "6f6df523840de68f1fa21808f626e8216db83967219b7df55e218026108574f3"
+    },
+    {
+      "path": "/home/admin/cove-resonance/src/netease/playbackState.ts",
+      "sha256": "a9b072a015223e9a6da31c1c44d2174e088f3c6c4dccc24aa8aa6f73cafd45f6"
+    },
+    {
+      "path": "/home/admin/cove-resonance/src/netease/accountTools.ts",
+      "sha256": "54891bd64d5866b2e2c70f0c72b1a78b1121c474ca7b56eb5e036bf32b681d56"
+    },
+    {
+      "path": "/home/admin/cove-resonance/src/netease/registerTogetherTools.ts",
+      "sha256": "eb03dae260bc8028d985a71c7c5fd3eea4ea0eae7405f3034889d270fcef43d2"
+    },
+    {
+      "path": "/home/admin/cove-resonance/ops/memory-smoke.mjs",
+      "sha256": "fdbe09403679e00a2bcab6cd728a5861f1207bb046967c1926353c294b177532"
+    },
+    {
+      "path": "/home/admin/cove-resonance/ops/memory-v03-resource.mjs",
+      "sha256": "f3f8b5836c6d47f6f1c353963f066113d19df91cb7dbf2a67eaf4b71b55b0650"
+    },
+    {
+      "path": "/home/admin/cove-resonance/ops/memory-v02-smoke.mjs",
+      "sha256": "6cb16ef1a736c3ed9704aacdc90721f065cd5aaae467913abe6ff68e66a421dd"
+    },
+    {
+      "path": "/home/admin/cove-resonance/ops/deploy-memory-v02.py",
+      "sha256": "9eec79939240e4b57ce77271f5a1324e6cf644b29885828d052072f925c0e302"
+    },
+    {
+      "path": "/home/admin/cove-resonance/ops/memory-v03-smoke.mjs",
+      "sha256": "c133d2019851ca2e3e426797db228effb8f0d0a4b25f92ae28c585d5c168f7b6"
+    },
+    {
+      "path": "/home/admin/cove-resonance/ops/deploy-memory-v03.py",
+      "sha256": "11df0a193e7e4d8f2039ecaebd0c3b572cd433a28f17e32ee97a0cf8a49e5acc"
+    },
+    {
+      "path": "/home/admin/cove-resonance/ops/enhanced-bootstrap.cjs",
+      "sha256": "3b4eddf5669ea1f7a4d1830601681099c270054ce453fe2add4d41b926b36c50"
+    },
+    {
+      "path": "/home/admin/cove-resonance/ops/vps-listener/cove-listener-host",
+      "sha256": "5ecc1eadaf802b8e5cbd804657dd9bb122fc590a38a8926c20ccb7d787a05abb"
+    },
+    {
+      "path": "/home/admin/cove-resonance/ops/vps-listener/README.md",
+      "sha256": "40172cde81f7f3d5db34a8c597f104877df7cd120b2e424d7b9c2aaa50ed4c2f"
+    },
+    {
+      "path": "/home/admin/cove-resonance/ops/vps-listener/cove-listener.service",
+      "sha256": "65f88c1549242f8cc106486904c6cd8e888ab9fd2aca8bbb60144ba2d4f3bbac"
+    },
+    {
+      "path": "/home/admin/cove-resonance/ops/__pycache__/deploy-memory-v02.cpython-310.pyc",
+      "sha256": "f6ec8175f3e13f8a133bce2346c5b69e69f3ff7de0f183790235070626de6e88"
+    },
+    {
+      "path": "/opt/jarvis-memory-dashboard/server/app.py",
+      "sha256": "8456d19fafab92d09255096c7f467068c821138f0d56ac03b392cf29b59df514"
+    }
+  ]
+}

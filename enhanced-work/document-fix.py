@@ -1,0 +1,2 @@
+from pathlib import Path
+p=Path('cove-resonance-v2/src/enhanced/client.ts');s=p.read_text(encoding='utf-8');s=s.replace('export class EnhancedClient {','let lastRequestTimestamp=0;\nexport class EnhancedClient {');s=s.replace('const response = await this.transport(this.base + route, {',"const timestamp=lastRequestTimestamp=Math.max(Date.now(),lastRequestTimestamp+1);\n      const response = await this.transport(this.base + route+'?timestamp='+timestamp, {");p.write_text(s,encoding='utf-8')

@@ -1,0 +1,24 @@
+{
+  "backup": "/root/jarvis-dashboard-archive-20261024-152648",
+  "before": {
+    "cove-bridge": "MainPID=1060746\nActiveState=active",
+    "cove-gateway": "MainPID=616276\nActiveState=active",
+    "cove-enhanced": "MainPID=1063889\nActiveState=active",
+    "jarvis-dashboard": "MainPID=1036007\nActiveState=active"
+  },
+  "after": {
+    "cove-bridge": "MainPID=1060746\nActiveState=active",
+    "cove-gateway": "MainPID=616276\nActiveState=active",
+    "cove-enhanced": "MainPID=1063889\nActiveState=active",
+    "jarvis-dashboard": "MainPID=1075766\nActiveState=active"
+  },
+  "configuration_unchanged": true,
+  "database_operations": 0,
+  "business_tests_run": false,
+  "deployed_sha256": {
+    "server/app.py": "4ca3c04bc6e0db7642f66bf904c9b84ff4bce649b1212ebfe6c4ce0a69ce7194",
+    "src/App.vue": "4a239268319dc41cb1aa8e7d4ec01771998b3faef3ae43146980a38c69f02671",
+    "src/views/SystemView.vue": "ba52bd8aada6161e88273046a6150fc0561e36ad0d6dc2dae5d6035cf670cdd8",
+    "dist/index.html": "537a9b4fad21e190b775f4e9078d37eca2711c6d86abaf4a8aa2ec669bd4f697"
+  }
+}

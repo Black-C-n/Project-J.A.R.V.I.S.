@@ -1,0 +1,40 @@
+// Offline request assembly audit. Axios and token services are replaced; zero network.
+const fs=require('fs'),vm=require('vm'),{createRequire}=require('module');
+const root='/opt/jarvis-enhanced-v4.41.1', req=createRequire(root+'/util/request.js');
+let captured,plaintext,cryptoOptions;
+const encrypt={xeapi:(uri,data,options)=>{plaintext={uri,data};cryptoOptions=options;return {C:'offline',S:'offline',R:'offline'}},xeapiResDecrypt:()=>({code:200})};
+const silent={log(){},info(){},warn(){},error(){},debug(){}};
+const sandbox={module:{exports:{}},exports:{},Buffer,URLSearchParams,console:silent,global:{deviceId:'offline-device'},process:{env:{}},require:name=>{
+ if(name==='axios')return {default:async settings=>{captured=settings;return {data:Buffer.from('{}'),headers:{},status:200}}};
+ if(name==='./crypto')return encrypt;
+ if(name==='./logger')return silent;
+ if(name==='fs')return {existsSync:()=>true,readFileSync:p=>String(p).includes('xeapi_public_key')?JSON.stringify({version:'offline',sk:'offline',publicKey:'offline'}):''};
+ if(name.includes('register_checktoken'))return {getToken:async()=>'offline-token'};
+ return req(name);
+}};
+vm.runInNewContext(fs.readFileSync(root+'/util/request.js','utf8'),sandbox,{filename:'audited-request.js'});
+(async()=>{
+ const assert=require('assert/strict'),{createHash}=require('crypto');
+ const input=JSON.parse(fs.readFileSync('/tmp/jarvis-textonly-actual-input.json','utf8'));
+ const {Writer,writeSchemas}=await import('/home/admin/cove-resonance/dist/src/enhanced/writer.js');
+ const claim=JSON.parse(fs.readFileSync('/var/lib/cove-enhanced/writes.json','utf8')).claims[input.requestId];
+ const canonical=writeSchemas.publish.parse(input.params);
+ const matches=createHash('sha256').update(JSON.stringify([claim.uid,input.action,canonical])).digest('hex')===claim.fingerprint;
+ assert.equal(matches,true,'Actual input fingerprint mismatch');
+ let bridgeRoute,bridgeParams;
+ const fake={withIdentity(){return this},async call(route,params){if(route==='/user/account')return {profile:{userId:claim.uid}};if(route==='/share/resource'){bridgeRoute=route;bridgeParams=params;throw new Error('OFFLINE_INTERCEPT')}throw new Error('Unexpected route')}};
+ const folder=fs.mkdtempSync('/tmp/jarvis-textonly-offline-');
+ await new Writer(fake,folder+'/journal.json',()=>true).run(input);
+ assert.equal(bridgeRoute,'/share/resource');
+ const bootstrap=fs.readFileSync(root+'/jarvis-bootstrap.cjs','utf8');
+ const st=bootstrap.indexOf('function normalizeShareOptions('),en=bootstrap.indexOf('\nrequire.cache[requestPath].exports',st);
+ const normalize=Function('return ('+bootstrap.slice(st,en)+')')();
+ await req('../module/share_resource')({...bridgeParams,cookie:{MUSIC_U:'offline-login',deviceId:'offline-device'}},(uri,data,options)=>sandbox.module.exports(uri,data,normalize(uri,options)));
+ const source=fs.readFileSync(root+'/util/crypto.js','utf8');
+ const first=source.indexOf('const buildXeapiPlaintext = '),last=source.indexOf('\nconst xeapi =',first);
+ const build=Function('Buffer','URL','URLSearchParams','isUtf8',source.slice(first,last)+'; return buildXeapiPlaintext;')(Buffer,URL,URLSearchParams,require('buffer').isUtf8);
+ const envelope=JSON.parse(build(plaintext.uri,plaintext.data,cryptoOptions));
+ const form=new URLSearchParams(envelope.content);
+ assert.equal(form.get('msg'),input.params.text);assert.equal(form.get('type'),'noresource');assert.equal(form.get('id'),'');
+ console.log(JSON.stringify({requestId:input.requestId,exactFingerprintMatches:matches,networkRequestsSent:0,bridgeRoute,upstreamUrl:captured.url,method:captured.method,formFields:[...form.keys()],type:form.get('type'),resourceId:form.get('id'),messagePreserved:true,newlineCount:(form.get('msg').match(/\n/g)||[]).length,unicodeCharacters:[...form.get('msg')].length,utf16Length:form.get('msg').length,crypto:'xeapi',checkTokenSource:'v3',wireFields:[...new URLSearchParams(captured.data).keys()]}));
+})().catch(e=>{console.error(e.message);process.exitCode=1});

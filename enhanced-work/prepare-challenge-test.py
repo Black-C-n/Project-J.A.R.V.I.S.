@@ -1,0 +1,6 @@
+from pathlib import Path
+s=Path('enhanced-work/authorized-publish-test.mjs').read_text(encoding='utf-8-sig');s=s.replace('authorized-publish-test-20261023','authorized-publish-test-20261023-challenge').replace('explicit_user_authorized_publish_test_20261023_01','explicit_user_authorized_publish_challenge_20261023_03')
+s=s.replace("const c=new EnhancedClient(env.NETEASE_COOKIE),a=",'''function structure(v,depth=0){if(depth>5)return typeof v;if(v===null)return 'null';if(Array.isArray(v))return {arrayLength:v.length,first:v.length?structure(v[0],depth+1):null};if(typeof v==='object')return Object.fromEntries(Object.entries(v).map(([k,x])=>[k,structure(x,depth+1)]));return typeof v;}
+const transport=async(url,init)=>{const res=await fetch(url,init);if(new URL(String(url)).pathname==='/share/resource'){let d;try{d=await res.clone().json();}catch{}const meta={httpStatus:res.status,responseShape:structure(d)};writeFileSync(folder+'/response-structure.json',JSON.stringify(meta,null,2),{mode:0o600});console.log(JSON.stringify(meta));}return res;};
+const c=new EnhancedClient(env.NETEASE_COOKIE,'http://127.0.0.1:3001',transport),a=''' )
+Path('enhanced-work/authorized-publish-challenge.mjs').write_text(s,encoding='utf-8')

@@ -1,0 +1,3902 @@
+[
+  {
+    "path": "cove-resonance-v2/.env.example",
+    "source": "local",
+    "sha256": "654950a791248d755e894610dd161d719044aad27b4a94469954601dacb9ee08"
+  },
+  {
+    "path": "cove-resonance-v2/.gitignore",
+    "source": "local",
+    "sha256": "0b11383420a8ef7b281920f37288bf4339dca7bdb5aeae1ca4f3a50dff3093cd"
+  },
+  {
+    "path": "cove-resonance-v2/AGENTS.md",
+    "source": "local",
+    "sha256": "84b264b689143342f25526cdba7977ebc0a11d47b5f4eaf8246a12df62f08efe"
+  },
+  {
+    "path": "cove-resonance-v2/Dockerfile",
+    "source": "local",
+    "sha256": "4271c2cc3aca732f96e52c15c023b23c112b01612ff1c9881e8ed98c35587f71"
+  },
+  {
+    "path": "cove-resonance-v2/LICENSE",
+    "source": "local",
+    "sha256": "a108905d0a9b75632278380276bd8b9b113bfe02c2f8d0e93acc6ca24d52e76e"
+  },
+  {
+    "path": "cove-resonance-v2/package-lock.json",
+    "source": "local",
+    "sha256": "5c3f388217ba2ec34d3fdd6d40655d1c516d6fbaf664f7650f2198ecbad63e8f"
+  },
+  {
+    "path": "cove-resonance-v2/package.json",
+    "source": "local",
+    "sha256": "b16912a7876a2b4731f0845923148b6f41962f492ebe96b9815885eb9c6e1da7"
+  },
+  {
+    "path": "cove-resonance-v2/README.md",
+    "source": "local",
+    "sha256": "682f73b55b7af8d4c600d58305927456219458af864105cfb0ab556a02884485"
+  },
+  {
+    "path": "cove-resonance-v2/tsconfig.json",
+    "source": "local",
+    "sha256": "e4a615e4fd38851bd760118eecae40b3c5e95e4ab81fff54ae81f2ce44cb9428"
+  },
+  {
+    "path": "cove-resonance-v2/v03-manifest.json",
+    "source": "local",
+    "sha256": "92133abf73132f7b38720d7d120b5cf0dc31c2f0d374618b09dcf9e7c595993b"
+  },
+  {
+    "path": "cove-resonance-v2/docs/ARCHITECTURE_FOR_AGENTS.zh-CN.md",
+    "source": "local",
+    "sha256": "d71598418d998ec240d3d5bf03122c5373aee051828b957dbed9e01055c6c643"
+  },
+  {
+    "path": "cove-resonance-v2/docs/COLLECTION_POLICY_UPDATE.zh-CN.md",
+    "source": "local",
+    "sha256": "824cd681b70e9050e45194465727f05e985ad02560c450bbffd886188b393201"
+  },
+  {
+    "path": "cove-resonance-v2/docs/ENHANCED_USAGE.zh-CN.md",
+    "source": "local",
+    "sha256": "add681bf10f91794578ba2be5eacf5b94c44a7d4c9c4705240e4603b8c50f0b8"
+  },
+  {
+    "path": "cove-resonance-v2/docs/GETTING_STARTED.zh-CN.md",
+    "source": "local",
+    "sha256": "ccd2280bf4bd9b1d1f61c7a717969b6f8bafeb0fb4d86ba618e3299529432137"
+  },
+  {
+    "path": "cove-resonance-v2/docs/JARVIS_MEMORY.zh-CN.md",
+    "source": "local",
+    "sha256": "deee2c66f357a997bb81f7283a17a64f634982c11f5b5f328f0cb0e04a9583f6"
+  },
+  {
+    "path": "cove-resonance-v2/docs/JARVIS_MEMORY_DEPLOYMENT.md",
+    "source": "local",
+    "sha256": "da5c8b3c53fb84c70796e8ab16515a2fb9219e722131ac47e47011ca068c391b"
+  },
+  {
+    "path": "cove-resonance-v2/docs/JARVIS_MEMORY_ENTRY_VERIFICATION.md",
+    "source": "local",
+    "sha256": "2aad9a21d4fea8c6a4df177e7efd2c73c9ad887df162d4993469d677a01c64a6"
+  },
+  {
+    "path": "cove-resonance-v2/docs/JARVIS_MEMORY_SCHEMA.sql",
+    "source": "local",
+    "sha256": "e14584fcf52be6bfd3c0a504225fbd8df331d2a36468601cbe28016f117257ca"
+  },
+  {
+    "path": "cove-resonance-v2/docs/JARVIS_MEMORY_V02_PROGRESS.md",
+    "source": "local",
+    "sha256": "6c274746af590ba33104dc1a1a0839bda63f3388ceff1a2ab543e406a42ff9d7"
+  },
+  {
+    "path": "cove-resonance-v2/docs/JARVIS_MEMORY_V03.zh-CN.md",
+    "source": "local",
+    "sha256": "b53e87c77240bd34ed23d7e82cc5eda7f4a400315bc4a3a940d6f227c77008c5"
+  },
+  {
+    "path": "cove-resonance-v2/docs/JARVIS_MEMORY_V03_DELIVERY.zh-CN.md",
+    "source": "local",
+    "sha256": "0d55a3a16e6abef2f5272c4a4534c2ed431c1e321f576b40d3a8cf9a8b8fa49f"
+  },
+  {
+    "path": "cove-resonance-v2/docs/JARVIS_NIM_COMPLETION_FEASIBILITY.md",
+    "source": "local",
+    "sha256": "62fdf797fe1d53b7de277dbf7aacc824c6b6adeff6647232d4f8996197a532eb"
+  },
+  {
+    "path": "cove-resonance-v2/docs/PLAYLIST_ADD_REPAIR.zh-CN.md",
+    "source": "local",
+    "sha256": "4f481b31b592349176899610678f4ce21a1280847ab9a658a65f91f01453b365"
+  },
+  {
+    "path": "cove-resonance-v2/docs/V2.zh-CN.md",
+    "source": "local",
+    "sha256": "b19aa906a63971546e236ce174659fe433851989f24e19d7473d4136ae9c8219"
+  },
+  {
+    "path": "cove-resonance-v2/ops/cove-enhanced.service",
+    "source": "local",
+    "sha256": "d28ff4c28acf7d5ee40c2d1b8819c18f197c1b68a07f040d9fa44a67b9386e85"
+  },
+  {
+    "path": "cove-resonance-v2/ops/deploy-enhanced.py",
+    "source": "local",
+    "sha256": "76205cdb1eb98e6bacb035e510390cd0b2f357f7bbb5f643a15db3c0e187c5fb"
+  },
+  {
+    "path": "cove-resonance-v2/ops/deploy-memory-v02.py",
+    "source": "local",
+    "sha256": "9eec79939240e4b57ce77271f5a1324e6cf644b29885828d052072f925c0e302"
+  },
+  {
+    "path": "cove-resonance-v2/ops/deploy-memory-v03.py",
+    "source": "local",
+    "sha256": "11df0a193e7e4d8f2039ecaebd0c3b572cd433a28f17e32ee97a0cf8a49e5acc"
+  },
+  {
+    "path": "cove-resonance-v2/ops/enhanced-bootstrap.cjs",
+    "source": "local",
+    "sha256": "3b4eddf5669ea1f7a4d1830601681099c270054ce453fe2add4d41b926b36c50"
+  },
+  {
+    "path": "cove-resonance-v2/ops/memory-smoke.mjs",
+    "source": "local",
+    "sha256": "fdbe09403679e00a2bcab6cd728a5861f1207bb046967c1926353c294b177532"
+  },
+  {
+    "path": "cove-resonance-v2/ops/memory-v02-smoke.mjs",
+    "source": "local",
+    "sha256": "6cb16ef1a736c3ed9704aacdc90721f065cd5aaae467913abe6ff68e66a421dd"
+  },
+  {
+    "path": "cove-resonance-v2/ops/memory-v03-resource.mjs",
+    "source": "local",
+    "sha256": "f3f8b5836c6d47f6f1c353963f066113d19df91cb7dbf2a67eaf4b71b55b0650"
+  },
+  {
+    "path": "cove-resonance-v2/ops/memory-v03-smoke.mjs",
+    "source": "local",
+    "sha256": "c133d2019851ca2e3e426797db228effb8f0d0a4b25f92ae28c585d5c168f7b6"
+  },
+  {
+    "path": "cove-resonance-v2/ops/vps-listener/cove-listener-host",
+    "source": "local",
+    "sha256": "5ecc1eadaf802b8e5cbd804657dd9bb122fc590a38a8926c20ccb7d787a05abb"
+  },
+  {
+    "path": "cove-resonance-v2/ops/vps-listener/cove-listener.service",
+    "source": "local",
+    "sha256": "65f88c1549242f8cc106486904c6cd8e888ab9fd2aca8bbb60144ba2d4f3bbac"
+  },
+  {
+    "path": "cove-resonance-v2/ops/vps-listener/README.md",
+    "source": "local",
+    "sha256": "40172cde81f7f3d5db34a8c597f104877df7cd120b2e424d7b9c2aaa50ed4c2f"
+  },
+  {
+    "path": "cove-resonance-v2/src/listener-html.ts",
+    "source": "local",
+    "sha256": "9dc1497e67289ba1bdda18e74b71889c08bfad5f040c2231e9af8b0fa9f86f96"
+  },
+  {
+    "path": "cove-resonance-v2/src/listenerWake.ts",
+    "source": "local",
+    "sha256": "62dad2f74ea0d2737e472d6f440c2ee668eecdb5b701beca83ba109ae0bac0d3"
+  },
+  {
+    "path": "cove-resonance-v2/src/mcp.ts",
+    "source": "local",
+    "sha256": "de98d4dc62f55c018b8d03f624c76ec85736317a6066672ef4f856dd7df7af11"
+  },
+  {
+    "path": "cove-resonance-v2/src/mcpDiagnostics.ts",
+    "source": "local",
+    "sha256": "53a0d54252b8263c23b55bd62196688dd266a088f8cccef615a4468cad439752"
+  },
+  {
+    "path": "cove-resonance-v2/src/profiles.ts",
+    "source": "local",
+    "sha256": "4c0c4db563487f2443c0901f397f6f7e17cdabad7961dca5a796a2d4b9e5fc4d"
+  },
+  {
+    "path": "cove-resonance-v2/src/queue.ts",
+    "source": "local",
+    "sha256": "16fa5ad58204ec43e449ad564404aa637ed5bc16e8858da79e1a9e63d669adee"
+  },
+  {
+    "path": "cove-resonance-v2/src/replyBubbles.ts",
+    "source": "local",
+    "sha256": "8ac4822173b5ce1c5548ada2e5ed31ac22e449757adecb56f74cdbe3375ebc4b"
+  },
+  {
+    "path": "cove-resonance-v2/src/server.ts",
+    "source": "local",
+    "sha256": "dadfd20a5ccfc5a5b4b60b6b653e33046581edc981ecb4d71002b7f3d6d1170f"
+  },
+  {
+    "path": "cove-resonance-v2/src/types.ts",
+    "source": "local",
+    "sha256": "1d3b8bd9310a0b43cc19bb407eaddfcdb4945ada386ad803aebaa930ff41ee16"
+  },
+  {
+    "path": "cove-resonance-v2/src/bridge/events.ts",
+    "source": "local",
+    "sha256": "e9060a7a7f29f34dbdab289c2462f39b2468d395260ee6ec2d1af49c23353100"
+  },
+  {
+    "path": "cove-resonance-v2/src/bridge/registerApp.ts",
+    "source": "local",
+    "sha256": "e49de3c4bdd1239cfca008ec8a68b964e8d24baa56fc37b846c971a009a36111"
+  },
+  {
+    "path": "cove-resonance-v2/src/bridge/registerTools.ts",
+    "source": "local",
+    "sha256": "b56e39fb0f5241850abcb0a24ede874ed2ace7de1e6a37e30c2d32dae681f98f"
+  },
+  {
+    "path": "cove-resonance-v2/src/bridge/registerWaitTool.ts",
+    "source": "local",
+    "sha256": "b1b00947192081fba3544289c1068a20d778551354fe5fa7b75802aa1819c4f3"
+  },
+  {
+    "path": "cove-resonance-v2/src/enhanced/client.ts",
+    "source": "local",
+    "sha256": "9610e7367b8fa5d6d3731230c1ef7021a242db2445a4cfa6fc81055613988e7f"
+  },
+  {
+    "path": "cove-resonance-v2/src/enhanced/compact.ts",
+    "source": "local",
+    "sha256": "c7a40bd9f75b7c493e8443defd72b84a55ced90de9e5bdc084692e06d7f6bf38"
+  },
+  {
+    "path": "cove-resonance-v2/src/enhanced/operations.ts",
+    "source": "local",
+    "sha256": "3f8282d8e414734bc0eb4b838adbb7d787015d23fe8232ec5cbfe962186e47d7"
+  },
+  {
+    "path": "cove-resonance-v2/src/enhanced/reader.ts",
+    "source": "local",
+    "sha256": "bfdbf323a768411d618f9cd80f7bf3852f72989f5fff7888609b841d55a72836"
+  },
+  {
+    "path": "cove-resonance-v2/src/enhanced/register.ts",
+    "source": "local",
+    "sha256": "228824fa33623eacbf077021d7fd8d80df5431044a3b640862d31f5e3170b67f"
+  },
+  {
+    "path": "cove-resonance-v2/src/enhanced/writer.ts",
+    "source": "local",
+    "sha256": "96667847ae226e8d7ce1b6494b87cdf7aed970b46f42f1a77ae06e6dfaaa914b"
+  },
+  {
+    "path": "cove-resonance-v2/src/memory/admin.ts",
+    "source": "local",
+    "sha256": "3bb48fd915b519df55d6af8a4a7101e55907976d5e7cf66a34b58b4985cec618"
+  },
+  {
+    "path": "cove-resonance-v2/src/memory/budget.ts",
+    "source": "local",
+    "sha256": "875c0dfb4ce38a984c71245c6748b97947edd5c8554a72c9437a595a0e94bab0"
+  },
+  {
+    "path": "cove-resonance-v2/src/memory/captureRound.ts",
+    "source": "local",
+    "sha256": "bc43daafe79f54263c18a21ad8c87f7d7032d3d75bfb576a81f7c3dfebe418b2"
+  },
+  {
+    "path": "cove-resonance-v2/src/memory/cli.ts",
+    "source": "local",
+    "sha256": "06d8b0f3db4138ad1082658c9e9c30f5336fcb3674f3bf43efa7d5209c7054b8"
+  },
+  {
+    "path": "cove-resonance-v2/src/memory/collection.ts",
+    "source": "local",
+    "sha256": "b5c6b86b2f639e0c6dfd68ba76acef90d6bccf8e07e8df95e8ae5e1944e4424e"
+  },
+  {
+    "path": "cove-resonance-v2/src/memory/evidenceBackup.ts",
+    "source": "local",
+    "sha256": "8f0fb341175a048008ad80f1e00ece74f691d7de3c74b7b334eed8ccb71bb713"
+  },
+  {
+    "path": "cove-resonance-v2/src/memory/evidenceCli.ts",
+    "source": "local",
+    "sha256": "826bcbe2ee68e3c9762c80006e98139a5ac7947f3c4f2e9ef6b8d429c1894460"
+  },
+  {
+    "path": "cove-resonance-v2/src/memory/history.ts",
+    "source": "local",
+    "sha256": "91f42e0e607a8354657db9a91438f9bee80c8495163bddb9f9b119440da17f97"
+  },
+  {
+    "path": "cove-resonance-v2/src/memory/maintenance.ts",
+    "source": "local",
+    "sha256": "2a77f1991be7658b38757cec9b445b356f79b55273f2b6d7d5e6f983c4b677d6"
+  },
+  {
+    "path": "cove-resonance-v2/src/memory/organizer.ts",
+    "source": "local",
+    "sha256": "230438dbe2f5490e1379ebafe4dc3d6b5e1252a1433013f725882e9a6de30541"
+  },
+  {
+    "path": "cove-resonance-v2/src/memory/personality.ts",
+    "source": "local",
+    "sha256": "8fc9c3a310b3a7270cae140416df730674cd989d4d7dcd14e6ec7750ac75c036"
+  },
+  {
+    "path": "cove-resonance-v2/src/memory/playbackEvidence.ts",
+    "source": "local",
+    "sha256": "e4e22e295ffeb764d140a0dea765524bcfadf0e444d1d7e1ed384731597f22b7"
+  },
+  {
+    "path": "cove-resonance-v2/src/memory/registerEvidence.ts",
+    "source": "local",
+    "sha256": "9d7c77cd61f0027d061112935d683b929d898c0bd41798815383551736bced97"
+  },
+  {
+    "path": "cove-resonance-v2/src/memory/registerTools.ts",
+    "source": "local",
+    "sha256": "1886e2ce33ce17c618b16bd7cf3fb1149a3871e5342c16dd6cdbda8be0f3fab8"
+  },
+  {
+    "path": "cove-resonance-v2/src/memory/registerV03.ts",
+    "source": "local",
+    "sha256": "bf25c7991d21f76f1b459e382b2c499545c799ebbaeb8a6b3cf798764ab7e8d7"
+  },
+  {
+    "path": "cove-resonance-v2/src/memory/reviewDiagnostics.ts",
+    "source": "local",
+    "sha256": "0bfee69269e5f046b4b5038b67333f756873db0f5d6c808c2f22a82c8448d17d"
+  },
+  {
+    "path": "cove-resonance-v2/src/memory/rounds.ts",
+    "source": "local",
+    "sha256": "5bc1167eee1083d27e6613f68fb039deff4586ac8805849767828fc52eecfd91"
+  },
+  {
+    "path": "cove-resonance-v2/src/memory/schema.ts",
+    "source": "local",
+    "sha256": "89dfbecb6708750c9a791d2799239516ffc849c9591defe88bc8f4824995858b"
+  },
+  {
+    "path": "cove-resonance-v2/src/memory/store.ts",
+    "source": "local",
+    "sha256": "bbc2624a2bd6f86e180418ef0ba61dfc0b3ee68f2a0caa3719bffb11f20f64f8"
+  },
+  {
+    "path": "cove-resonance-v2/src/memory/textArchive.ts",
+    "source": "local",
+    "sha256": "00a5123d1dd19ea75fdecd66b885b1904c480a09fc20456e5a61e206bfa7440b"
+  },
+  {
+    "path": "cove-resonance-v2/src/memory/v03Schema.ts",
+    "source": "local",
+    "sha256": "cf4c32b5fa63cd58cb47818222d42dc0e8c082c49b1d96c810954a67eb12cbbb"
+  },
+  {
+    "path": "cove-resonance-v2/src/memory/validation.ts",
+    "source": "local",
+    "sha256": "c7798f0a735bd3f0214297d7e319abf62492356ac16c5d665e1c80d5a60c4483"
+  },
+  {
+    "path": "cove-resonance-v2/src/netease/accountTools.ts",
+    "source": "local",
+    "sha256": "54891bd64d5866b2e2c70f0c72b1a78b1121c474ca7b56eb5e036bf32b681d56"
+  },
+  {
+    "path": "cove-resonance-v2/src/netease/client.ts",
+    "source": "local",
+    "sha256": "df130b4064b4d5c7b823d86815bf06e8e62a62e0d0c88f911db7d9a89acd77a7"
+  },
+  {
+    "path": "cove-resonance-v2/src/netease/inviteParser.ts",
+    "source": "local",
+    "sha256": "5242f39a6fe47e3924dc38f9746e50cddb7207b50e49a8486a0c90f373ead216"
+  },
+  {
+    "path": "cove-resonance-v2/src/netease/likeState.ts",
+    "source": "local",
+    "sha256": "97703c92587e23c91bc4b6be49e297aa0ddc23d757e20ad7119555fd81533e86"
+  },
+  {
+    "path": "cove-resonance-v2/src/netease/lyrics.ts",
+    "source": "local",
+    "sha256": "bab7010f66012c6a7fed161b76ff566d1d5571c7645cf246e8dee2897f0e8da5"
+  },
+  {
+    "path": "cove-resonance-v2/src/netease/lyricsContext.ts",
+    "source": "local",
+    "sha256": "15016738a6a1daa596ceb3ba47ef74ab7c7395b52c34f735c35c47a2464f7ba9"
+  },
+  {
+    "path": "cove-resonance-v2/src/netease/nimTicketBootstrap.ts",
+    "source": "local",
+    "sha256": "571a85b6b28c3c24c4f87dc1c019de99902521b4f103ef39d7bdc6a1a2aeb5a3"
+  },
+  {
+    "path": "cove-resonance-v2/src/netease/playbackState.ts",
+    "source": "local",
+    "sha256": "c6e8d5f5bed02e73f2ca662b6b01191700f940d21c349550fef91adf9ef73746"
+  },
+  {
+    "path": "cove-resonance-v2/src/netease/playlistAdd.ts",
+    "source": "local",
+    "sha256": "4b2949097fe30326dd47fd79c3bafc6c2ceebe2b5b732ce1de08aa3cd5cbb34a"
+  },
+  {
+    "path": "cove-resonance-v2/src/netease/playlistTransport.ts",
+    "source": "local",
+    "sha256": "5815bab1f89a354c89a45a1efcad3aeef7656f1ed8b096fe9a4f09f9e498d6b0"
+  },
+  {
+    "path": "cove-resonance-v2/src/netease/realtimeTransport.ts",
+    "source": "local",
+    "sha256": "dfef5b43c1280b44eeee4eadb1ae2c5899a127afc6d9a9abf6775bdf46e7a809"
+  },
+  {
+    "path": "cove-resonance-v2/src/netease/registerTogetherTools.ts",
+    "source": "local",
+    "sha256": "ca377c8c0251a8f52ef56a2edc0a3d4ab6a9a5da3ab766060cff9f239aac83fa"
+  },
+  {
+    "path": "cove-resonance-v2/src/netease/togetherWorker.ts",
+    "source": "local",
+    "sha256": "0825bec711640ef1c5cc90e75fe5a01e5250fda051972caef1dcd9f254d3401a"
+  },
+  {
+    "path": "cove-resonance-v2/src/netease/types.ts",
+    "source": "local",
+    "sha256": "644fb5f8e116ed9d52dfe3a778c87412f31f44c657a5c5c3eca3ab7fd78e926f"
+  },
+  {
+    "path": "cove-resonance-v2/test/bridgeEvent.test.ts",
+    "source": "local",
+    "sha256": "6683d4e2e89c8a489fdb47a1aea4f090706c4baa9e63b5fdeab079a42d19513c"
+  },
+  {
+    "path": "cove-resonance-v2/test/bridgeWait.test.ts",
+    "source": "local",
+    "sha256": "1d5bf077716384cafa836cd80a86305236114827d6c486ec5ed20fba810dbf5c"
+  },
+  {
+    "path": "cove-resonance-v2/test/chatroomMessages.test.ts",
+    "source": "local",
+    "sha256": "522e644bbeba3b9cd56cb2fc3ccb4630a064317e4698dd3077d8f7666a165ea8"
+  },
+  {
+    "path": "cove-resonance-v2/test/enhanced.test.ts",
+    "source": "local",
+    "sha256": "c8fdbdfa1ed884bb27ea0b367d339994816d887178203898cb511bcdb5c816be"
+  },
+  {
+    "path": "cove-resonance-v2/test/enhancedTransport.test.ts",
+    "source": "local",
+    "sha256": "b4ea8e0935c8e65ced6daffe0c12eed15cd95cefeae6e5163d625e8e3bbad9c7"
+  },
+  {
+    "path": "cove-resonance-v2/test/likeState.test.ts",
+    "source": "local",
+    "sha256": "7cd75854db58147d7006cf7488b1e05e8f00a2534fe6feddcaf79a00661cddc1"
+  },
+  {
+    "path": "cove-resonance-v2/test/listenerWake.test.ts",
+    "source": "local",
+    "sha256": "ce635bc0cea91a002f3ba48926313819a365d9f0aadb03add273df1131aec09b"
+  },
+  {
+    "path": "cove-resonance-v2/test/lyrics.test.ts",
+    "source": "local",
+    "sha256": "1c4e5e3beadd1d845ee11064bcdc2bc08fb3f97f2384e50fbb5c3d02c5587196"
+  },
+  {
+    "path": "cove-resonance-v2/test/lyricsContext.test.ts",
+    "source": "local",
+    "sha256": "11e99e407002c964becc18568aecb9f9eb0ae107ce0871899a2e58fd84f5dfef"
+  },
+  {
+    "path": "cove-resonance-v2/test/memory.test.ts",
+    "source": "local",
+    "sha256": "14ab4f13bb04cdf638836ebb7e19eae02bc681cb99b04ca75c67662128314561"
+  },
+  {
+    "path": "cove-resonance-v2/test/memoryBudget.test.ts",
+    "source": "local",
+    "sha256": "731861382aeca2338ed53120b07d1947ec649e5e204ccf71a6c4b771b33469ea"
+  },
+  {
+    "path": "cove-resonance-v2/test/memoryV03.test.ts",
+    "source": "local",
+    "sha256": "ac111346e717ecef0f554e58e51857bf25b894d26232ef2a61f9070325356dd2"
+  },
+  {
+    "path": "cove-resonance-v2/test/neteaseAccountApi.test.ts",
+    "source": "local",
+    "sha256": "f7cc4a279a202ad4ce9eb187b098297a71d16fa752d343ce9ac6d76ef58b6ff3"
+  },
+  {
+    "path": "cove-resonance-v2/test/neteaseRealtimeCredentials.test.ts",
+    "source": "local",
+    "sha256": "cc63147fe7d8e4c8e29e5c47adbb624c62a7ca2a16a07f7ea1f701698f45c2d9"
+  },
+  {
+    "path": "cove-resonance-v2/test/playbackEvidence.test.ts",
+    "source": "local",
+    "sha256": "f31dce7f021139ecac82d848269cd15182129036e2a06798d2c039ad7ed64d0c"
+  },
+  {
+    "path": "cove-resonance-v2/test/playbackState.test.ts",
+    "source": "local",
+    "sha256": "753944417356de3c5427330f12e8caf772793f124d7d732bc0379ca943bcfe7d"
+  },
+  {
+    "path": "cove-resonance-v2/test/playlistAdd.test.ts",
+    "source": "local",
+    "sha256": "d1ddb669aa772aac61fa8f00a440fca7371b667fbcb6d8d87435b6907df1fb2e"
+  },
+  {
+    "path": "cove-resonance-v2/test/publicMcpCompatibility.test.ts",
+    "source": "local",
+    "sha256": "bd9004e66a044b166a0a4d4a39e88badaf03f8807229b7e3d7588a56cb16cb22"
+  },
+  {
+    "path": "cove-resonance-v2/test/queue.test.ts",
+    "source": "local",
+    "sha256": "76e0e3bcb21102fd76ea5496e338c87620f3364dd63c60d8fcf69ac8a31cb039"
+  },
+  {
+    "path": "cove-resonance-v2/test/realtimeTransport.test.ts",
+    "source": "local",
+    "sha256": "6045f9826c36764a1c8ab05f0c887a620bc8460ba2ffef1204b87dc275ccf040"
+  },
+  {
+    "path": "cove-resonance-v2/test/replyBubbles.test.ts",
+    "source": "local",
+    "sha256": "b3429957db614c48c24d17a112475197ce52ef296ea5225c04f72c7dd0798108"
+  },
+  {
+    "path": "cove-resonance-v2/test/togetherWorker.test.ts",
+    "source": "local",
+    "sha256": "56c761686bcf106257874aabb4c94f194012013f192084ecfada272798ef7273"
+  },
+  {
+    "path": "jarvis-memory-dashboard/.editorconfig",
+    "source": "local",
+    "sha256": "140a3af47b162217409f8e635fc70d0b01caf0ee81612d8904412366e83a1063"
+  },
+  {
+    "path": "jarvis-memory-dashboard/.gitattributes",
+    "source": "local",
+    "sha256": "d60f352d0db1404c70afb4bb8b2ca3fd1c610572aa40720e8a0b7baa7885418c"
+  },
+  {
+    "path": "jarvis-memory-dashboard/.gitignore",
+    "source": "local",
+    "sha256": "aaf850032ebd5ba963ab779a087807f817e1bcb5d49350d2087f12f591ca82ef"
+  },
+  {
+    "path": "jarvis-memory-dashboard/.oxlintrc.json",
+    "source": "local",
+    "sha256": "fab171b43a4d8a67dee8d88fb70d4310ef02db0001a07c816eac78f1e98485bc"
+  },
+  {
+    "path": "jarvis-memory-dashboard/.prettierrc.json",
+    "source": "local",
+    "sha256": "f676d50058f1d9c72b54328a9a44c0f0df5ad31be3252849ab910ce83123cca6"
+  },
+  {
+    "path": "jarvis-memory-dashboard/DEPLOYMENT.md",
+    "source": "local",
+    "sha256": "f77f804ef46fb9064407f51dfd37b19e22a2d0913fb2c19353cb69eb62a63781"
+  },
+  {
+    "path": "jarvis-memory-dashboard/eslint.config.js",
+    "source": "local",
+    "sha256": "1150a5b7e4453647aeca9c1406c14c7e6e10684c203c8bd588e643b552ce47c2"
+  },
+  {
+    "path": "jarvis-memory-dashboard/index.html",
+    "source": "local",
+    "sha256": "8a021c4bce8a788354ec6d153d998767530a5b5361e1b6d97f10e8cb74597ba1"
+  },
+  {
+    "path": "jarvis-memory-dashboard/jsconfig.json",
+    "source": "local",
+    "sha256": "a694c5fbd658b2bae25fb085b1678a71b8ecdc30c7ed99dd5d54e4debdcdf200"
+  },
+  {
+    "path": "jarvis-memory-dashboard/package-lock.json",
+    "source": "local",
+    "sha256": "26734f91652066b54bc5839162346e5f898283bc969f01c746d0ad8a461913f6"
+  },
+  {
+    "path": "jarvis-memory-dashboard/package.json",
+    "source": "local",
+    "sha256": "5da5d13f37e993ce139a8ecbcb1b7a9f613b1c42a741fac49c9946d90d810acd"
+  },
+  {
+    "path": "jarvis-memory-dashboard/README.md",
+    "source": "local",
+    "sha256": "1633b0cf5bf2843fcc97add96899d01ea576cc1428d2c94b2a0db154deffaa91"
+  },
+  {
+    "path": "jarvis-memory-dashboard/vite.config.js",
+    "source": "local",
+    "sha256": "4fd60c54e9a6b350a8087919902a5b480db05b4eb4864fe800daa10761dbd5d4"
+  },
+  {
+    "path": "jarvis-memory-dashboard/ops/deploy.py",
+    "source": "local",
+    "sha256": "2245069aee8fb5f7c04a0a5366558d603e898d9edc89d96247bbb3367a2c9775"
+  },
+  {
+    "path": "jarvis-memory-dashboard/ops/remote.py",
+    "source": "local",
+    "sha256": "2d5cf169d4a98e079b5149c846a219f593a9af8115205e6315e4e7d678d45ef3"
+  },
+  {
+    "path": "jarvis-memory-dashboard/server/app.py",
+    "source": "local",
+    "sha256": "8456d19fafab92d09255096c7f467068c821138f0d56ac03b392cf29b59df514"
+  },
+  {
+    "path": "jarvis-memory-dashboard/src/App.vue",
+    "source": "local",
+    "sha256": "4e23265ff1e08e193449b1491576d58106f2672ea7fdc6e46c968ef1ad7d427d"
+  },
+  {
+    "path": "jarvis-memory-dashboard/src/main.js",
+    "source": "local",
+    "sha256": "026fe622048b0a0e8373fb2832d45c78c26bbda23720407da5bfca9682b33bc8"
+  },
+  {
+    "path": "jarvis-memory-dashboard/src/assets/base.css",
+    "source": "local",
+    "sha256": "bf2fa1f0ecade3adb661d549a051195c40560777d6ab60b99bb655b4bf599cfa"
+  },
+  {
+    "path": "jarvis-memory-dashboard/src/assets/logo.svg",
+    "source": "local",
+    "sha256": "277e0e97813ffd3af7f70f14474967a1f535de3033efaeb3e746e9ece04f8cc9"
+  },
+  {
+    "path": "jarvis-memory-dashboard/src/assets/main.css",
+    "source": "local",
+    "sha256": "10430aa9c1702e504db831e391611742f1e1564cc445c2579f3c8a982bc22cbe"
+  },
+  {
+    "path": "jarvis-memory-dashboard/src/components/HelloWorld.vue",
+    "source": "local",
+    "sha256": "29fb9d424c04880d584ae65b252aeb6cd18c6f40704acd300a5d3e3896e0c31b"
+  },
+  {
+    "path": "jarvis-memory-dashboard/src/components/PageNav.vue",
+    "source": "local",
+    "sha256": "cd27e3390ba6bf0e9573f7137f289056fbd1c80f23b916f1a9763ef04ed75f88"
+  },
+  {
+    "path": "jarvis-memory-dashboard/src/components/ResourceState.vue",
+    "source": "local",
+    "sha256": "9a1eca25a4611b1367b2ff859e5b404000680cb9972241f5c04f5f3002148984"
+  },
+  {
+    "path": "jarvis-memory-dashboard/src/components/TheWelcome.vue",
+    "source": "local",
+    "sha256": "432610e4aab5473bff48a8797cba459cf760676fad98ba7c498d24f68f9f6295"
+  },
+  {
+    "path": "jarvis-memory-dashboard/src/components/WelcomeItem.vue",
+    "source": "local",
+    "sha256": "0c35f96d0cd851c0e5e834e5a71690050862077ecd29395529d8b7cf8e5b1efc"
+  },
+  {
+    "path": "jarvis-memory-dashboard/src/components/icons/IconCommunity.vue",
+    "source": "local",
+    "sha256": "e4c96b480b105eea2f94da16360f879815a21bdda91592e0fecf577e0830f6f4"
+  },
+  {
+    "path": "jarvis-memory-dashboard/src/components/icons/IconDocumentation.vue",
+    "source": "local",
+    "sha256": "c6f0865f83b6ff5f0b3d97f08da3a692d3628bb01cbbef13bcab7157264483c3"
+  },
+  {
+    "path": "jarvis-memory-dashboard/src/components/icons/IconEcosystem.vue",
+    "source": "local",
+    "sha256": "882bf3e6de3468a209b1b194ff1a9966fb6220303ac6904fa043dc7a5ae979fc"
+  },
+  {
+    "path": "jarvis-memory-dashboard/src/components/icons/IconSupport.vue",
+    "source": "local",
+    "sha256": "8dd119141e8a4a7d72acd45da20712513e7bd37770ea01af779876c5d756bd3d"
+  },
+  {
+    "path": "jarvis-memory-dashboard/src/components/icons/IconTooling.vue",
+    "source": "local",
+    "sha256": "11a4e2a80f9bbf7f147842c38cef42108eb26112a10afdc865893026eea1ef69"
+  },
+  {
+    "path": "jarvis-memory-dashboard/src/composables/api.js",
+    "source": "local",
+    "sha256": "50632fd881e2cf39b3657f2030c0f28654b538f5d6a3c0cdf5d305a6372d9707"
+  },
+  {
+    "path": "jarvis-memory-dashboard/src/router/index.js",
+    "source": "local",
+    "sha256": "d74abca07b58d11b1ff46215730fab2c9547d1b5cb210f4cd509a17afc9c33f1"
+  },
+  {
+    "path": "jarvis-memory-dashboard/src/views/AboutView.vue",
+    "source": "local",
+    "sha256": "713b65845d318559f3c726356adef493524fc23502c94290878ba70364cbc347"
+  },
+  {
+    "path": "jarvis-memory-dashboard/src/views/ComingSoonView.vue",
+    "source": "local",
+    "sha256": "1b1ef0a8e1ab00df016e8f1421b0db2da8b7e44a120d99bf575a8e0cfad0c011"
+  },
+  {
+    "path": "jarvis-memory-dashboard/src/views/DashboardView.vue",
+    "source": "local",
+    "sha256": "4543e426b42b87b9f4a966a1bcd74c23ddbc797f1fd693b2e62a789c560d2309"
+  },
+  {
+    "path": "jarvis-memory-dashboard/src/views/DatabaseView.vue",
+    "source": "local",
+    "sha256": "f42bf42f771630847ede38e9fca6558c7e5be526d22c2f385b4ff2e50b52c77c"
+  },
+  {
+    "path": "jarvis-memory-dashboard/src/views/ExplorationTimelineView.vue",
+    "source": "local",
+    "sha256": "659daad6b015b8a2758fb0f40eb12b62209662a57ae0f98f3644f214830e125b"
+  },
+  {
+    "path": "jarvis-memory-dashboard/src/views/HomeView.vue",
+    "source": "local",
+    "sha256": "b0c4fba520fb2a9fb86be29123f4e0619334ac2ed8577f592b008cb4216f2ced"
+  },
+  {
+    "path": "jarvis-memory-dashboard/src/views/MusicLibraryView.vue",
+    "source": "local",
+    "sha256": "cb826588ffd65ddde8c745d4ce99efa057ec3890565431c757270aaebdd2ca58"
+  },
+  {
+    "path": "jarvis-memory-dashboard/src/views/PersonalityView.vue",
+    "source": "local",
+    "sha256": "ad7ba6c6eda989531de103c60ba8898891fb834af9b7233fbcf0223917ef7db8"
+  },
+  {
+    "path": "jarvis-memory-dashboard/src/views/SystemView.vue",
+    "source": "local",
+    "sha256": "f709726ab4992b72d5d72a96460f06f6456bd1712895dc0ac2dd96e937a21641"
+  },
+  {
+    "path": "enhanced-work/acceptance.py",
+    "source": "local",
+    "sha256": "dd24c354e6f23dde005033fd2c4abe3438f0ccd4976b1294650c12e7324808bd"
+  },
+  {
+    "path": "enhanced-work/audit-event-reads.mjs",
+    "source": "local",
+    "sha256": "129c18268d0e2ce3821d9316c1c6a69a1c55a2431ff085171692004e84349737"
+  },
+  {
+    "path": "enhanced-work/audit-live-share-inputs.cjs",
+    "source": "local",
+    "sha256": "84178064b6e7e9e2c65b5a854933101c5ed54d122e32185ba6b24c55e9abb5c2"
+  },
+  {
+    "path": "enhanced-work/audit-textonly-end-to-end.cjs",
+    "source": "local",
+    "sha256": "ba1be53cfc326e1a1cd01cdb96c61295c53e8891c1040b466efb1e778d01f4b3"
+  },
+  {
+    "path": "enhanced-work/audit-token-semantics.py",
+    "source": "local",
+    "sha256": "4d85f9fd8c3a5e6bd7e3af47bbce7d2f8145c957ea532713a11315d7b7453c47"
+  },
+  {
+    "path": "enhanced-work/audit-upstream-head.py",
+    "source": "local",
+    "sha256": "4a7f30743105b57d4a9f90ce79c5327671c2badf627a29e2321721c617bf0c85"
+  },
+  {
+    "path": "enhanced-work/audit-watchman-source.py",
+    "source": "local",
+    "sha256": "1c6bc8ec172a521c504c9a6433cd113651f8196dcd36c5255044d44ca99f54fc"
+  },
+  {
+    "path": "enhanced-work/audit.py",
+    "source": "local",
+    "sha256": "c5b2e4b39bf04e597e3f077d55eba94859202c9ce3a5e1fc082fb65036e753b5"
+  },
+  {
+    "path": "enhanced-work/authorized-publish-challenge.mjs",
+    "source": "local",
+    "sha256": "f0192c653cf24d25a8f672fa2ecdbb91ae4e58532db686f71d4b0f2f32167308"
+  },
+  {
+    "path": "enhanced-work/authorized-publish-ip.mjs",
+    "source": "local",
+    "sha256": "f18e0625f065fb42be89eb5b02f732615f7e3ec611503aebb916598daed73ea6"
+  },
+  {
+    "path": "enhanced-work/authorized-publish-profile.mjs",
+    "source": "local",
+    "sha256": "1d0d7e248109b2c8fac8f118a6447c0fc30f581a08ded58242a534461a61097d"
+  },
+  {
+    "path": "enhanced-work/authorized-publish-sdk-token.mjs",
+    "source": "local",
+    "sha256": "9553c0eb877850538e369a8f0ddf76b430ecf050bc05d75ccf43215420449ab4"
+  },
+  {
+    "path": "enhanced-work/authorized-publish-session.mjs",
+    "source": "local",
+    "sha256": "212e37b6cc98d2cffdfb3d23e9901795d0afef70a9b31bb020d9c0bcc1989a85"
+  },
+  {
+    "path": "enhanced-work/authorized-publish-test-uid.mjs",
+    "source": "local",
+    "sha256": "325d9c21a0ffd621de9d2973308a0117b16b895e2e5c38d074f7a3f4a63843ff"
+  },
+  {
+    "path": "enhanced-work/authorized-publish-test.mjs",
+    "source": "local",
+    "sha256": "f4e5cd236d8171cc3149f68f7d044250332e200a55c320f72dee531a96fabef1"
+  },
+  {
+    "path": "enhanced-work/bootstrap.cjs",
+    "source": "local",
+    "sha256": "3b4eddf5669ea1f7a4d1830601681099c270054ce453fe2add4d41b926b36c50"
+  },
+  {
+    "path": "enhanced-work/cove-enhanced.service",
+    "source": "local",
+    "sha256": "d28ff4c28acf7d5ee40c2d1b8819c18f197c1b68a07f040d9fa44a67b9386e85"
+  },
+  {
+    "path": "enhanced-work/delete-latest-round.py",
+    "source": "local",
+    "sha256": "1ee0be67a95841d059cfc66aa68a58bd62394cc5cf71f45b4a7105c078e7decf"
+  },
+  {
+    "path": "enhanced-work/deploy-ip-fix.py",
+    "source": "local",
+    "sha256": "a354a0b1b21f9227e0b7e0c0c445d6ed59445af5ffa877f0b8c1cea6d2849c06"
+  },
+  {
+    "path": "enhanced-work/deploy-isolated-session.py",
+    "source": "local",
+    "sha256": "73d5dd60b7c1f5dcb4ed64cfc366953516a60aceab41bfe80bfdec0d07eafb85"
+  },
+  {
+    "path": "enhanced-work/deploy-profile-fix.py",
+    "source": "local",
+    "sha256": "cc46fca9c2045597e66834619d283ad7113c1ff700bed70e8151e43d87e4e60e"
+  },
+  {
+    "path": "enhanced-work/deploy-publish-fix.py",
+    "source": "local",
+    "sha256": "61b59a2dbdbe85496bbf329576ac9717648c2b35dd2993e0c0c895fc335c1eb7"
+  },
+  {
+    "path": "enhanced-work/deploy-round-window.py",
+    "source": "local",
+    "sha256": "108bc447d663ba1fd6a78dfea46661a7a1964201a312093a483c79525a0dd12f"
+  },
+  {
+    "path": "enhanced-work/deploy-token-fix.py",
+    "source": "local",
+    "sha256": "97e036f4aaa1d05319f2e058189d6c3fc88d79bf69184478b7fc9ccc7a491f8b"
+  },
+  {
+    "path": "enhanced-work/deploy.py",
+    "source": "local",
+    "sha256": "76205cdb1eb98e6bacb035e510390cd0b2f357f7bbb5f643a15db3c0e187c5fb"
+  },
+  {
+    "path": "enhanced-work/document-fix.py",
+    "source": "local",
+    "sha256": "af08e23c416384a82c811a32256056e2a22249db6cf88807e67ece232f2743df"
+  },
+  {
+    "path": "enhanced-work/enable-community.py",
+    "source": "local",
+    "sha256": "bc5fb0c50b86137bbf0bc819932075c98682f8fe2e996c02a99371932753dd12"
+  },
+  {
+    "path": "enhanced-work/extended-smoke.mjs",
+    "source": "local",
+    "sha256": "410dc29d202ba5a3d65ccf33aff9ee75eafedc588a3be32a401eb4063ff52e33"
+  },
+  {
+    "path": "enhanced-work/fix-login-cookie.py",
+    "source": "local",
+    "sha256": "90016abd91b4016e5f7c103eb8058eeaf7d679bde798ac2801742d92161b8b3e"
+  },
+  {
+    "path": "enhanced-work/fix_review.py",
+    "source": "local",
+    "sha256": "e283eb4ed5b4338ba2c87d883bfa1b7fbcabef60933e310caab1b43a5c34d46d"
+  },
+  {
+    "path": "enhanced-work/fix_smoke.py",
+    "source": "local",
+    "sha256": "31d646d2abfa310c33d84e0aac2aa4954c0f97b92b96a9c3fbbe10b8cc445d2b"
+  },
+  {
+    "path": "enhanced-work/forwarded-ip-fix.py",
+    "source": "local",
+    "sha256": "accc2b0f45ef486b04a5e2bc50911413484009a2254d628a1879ec14f87fad67"
+  },
+  {
+    "path": "enhanced-work/isolated-login-check.py",
+    "source": "local",
+    "sha256": "fe64e2b7561f6c1bfc2bdc0c2fac10ce40d41b1bf0a5d6b28472ef2531c7d550"
+  },
+  {
+    "path": "enhanced-work/isolated-login-prepare.py",
+    "source": "local",
+    "sha256": "2e2862ab06d68b96df7f0c29d8ba7098ee689be2ddaa23c959baf87e33efd332"
+  },
+  {
+    "path": "enhanced-work/isolated-session-code.py",
+    "source": "local",
+    "sha256": "c10e9eb4779baaf49259e7bec4185838854210a54cf26bae823e0e4ced64c442"
+  },
+  {
+    "path": "enhanced-work/last_refine.py",
+    "source": "local",
+    "sha256": "555b38b918e817a2ce47bd33e51c708d1bc8c021960dabe137d310546b68d157"
+  },
+  {
+    "path": "enhanced-work/mcp.before.ts",
+    "source": "local",
+    "sha256": "4ab3c54989103655170d999f4a3553e1d72ab8aa9d474e8a59666d0b27d377d2"
+  },
+  {
+    "path": "enhanced-work/offline-share-audit.cjs",
+    "source": "local",
+    "sha256": "efd61b1a850fa0c5095ee0a139e40e05891f55cd1f7425d271badc4f689c2c33"
+  },
+  {
+    "path": "enhanced-work/offline-share-comparison.cjs",
+    "source": "local",
+    "sha256": "7bfd2065d75f69c2ec68d97072d85ceb54b86af824ee2dca5ac08b9828936fb0"
+  },
+  {
+    "path": "enhanced-work/offline-token-wire.cjs",
+    "source": "local",
+    "sha256": "0c45bea12f9248c21ff055df8cfbe73e36dbdedcc8f414721dc0feebf79d1125"
+  },
+  {
+    "path": "enhanced-work/patch_images.py",
+    "source": "local",
+    "sha256": "e300751e8c043949f5d5cd300c502b13a11b574256dced13a54d0ecc4bd9de91"
+  },
+  {
+    "path": "enhanced-work/patch_more.py",
+    "source": "local",
+    "sha256": "6e45d52ac984ea15052fe7ff120a5746472284233f5ebae8d8f14c470dd7688b"
+  },
+  {
+    "path": "enhanced-work/prepare-challenge-test.py",
+    "source": "local",
+    "sha256": "e79fc2b97ba76105973541aa8e48c6e2030bcbf0ac2f27d966d9e68dfc47f0af"
+  },
+  {
+    "path": "enhanced-work/probe-sdk-token.cjs",
+    "source": "local",
+    "sha256": "2df6b04bc6751fabae10636ebab3daabe1f8a06d0ecbf6d0451eb802ee053428"
+  },
+  {
+    "path": "enhanced-work/probe.py",
+    "source": "local",
+    "sha256": "8b7ebf11b59917044e2b73c639d7259ea4deb68b39184903f14880c55eafc9fd"
+  },
+  {
+    "path": "enhanced-work/publish-diagnostics.py",
+    "source": "local",
+    "sha256": "f092f2a81ae17d448ccafc7f71db196abb076ddea216e37ec91c157ffb05ab1b"
+  },
+  {
+    "path": "enhanced-work/publish-read-diagnostic.mjs",
+    "source": "local",
+    "sha256": "c044519c093e86dd5ac6fd430922934c8fc92c27f50b19bb15066736ccaf4a35"
+  },
+  {
+    "path": "enhanced-work/publish-uid-fix.py",
+    "source": "local",
+    "sha256": "ade4e8a2ed80e404b0867840717e04d350d155a3f5b9d007c783cab423480f15"
+  },
+  {
+    "path": "enhanced-work/read-issues.py",
+    "source": "local",
+    "sha256": "f972a0419c2147e1b9e2ce68ae0cb975947ac4b96278be051050b824ae6b0284"
+  },
+  {
+    "path": "enhanced-work/refine.py",
+    "source": "local",
+    "sha256": "f63b4000b095a9840a04ecdee7a40e4dce3a6dabee2fb90816dab4eee4d78ca8"
+  },
+  {
+    "path": "enhanced-work/remote.py",
+    "source": "local",
+    "sha256": "598fc6d358f5ff29b1e8219693c95017189a45e0f166bcf26565678e4c9b0d7c"
+  },
+  {
+    "path": "enhanced-work/remove-round-window.py",
+    "source": "local",
+    "sha256": "dee238bad12d091e535e7974a7560f1eceae8dbc584ea0cf47a8ccb7ec317ae4"
+  },
+  {
+    "path": "enhanced-work/reply_check.py",
+    "source": "local",
+    "sha256": "4d095870a2da4ff8a2b19d319140804990a9c0a6a375c3e52a752adfd81dad50"
+  },
+  {
+    "path": "enhanced-work/rollback-token-fix.py",
+    "source": "local",
+    "sha256": "2512f9b90dc95e7466d9cfe0c356eed8858384d11660ed5f3bb06044e32f072e"
+  },
+  {
+    "path": "enhanced-work/round-inspect.py",
+    "source": "local",
+    "sha256": "20a429611fce3bab22523870da17d508dd60cdad7d8034461e10adb6fc52da8b"
+  },
+  {
+    "path": "enhanced-work/round-scope.py",
+    "source": "local",
+    "sha256": "20abc8a3dde8e757a8ce15cd92f32dd93381560845507c42241ba581a7ac7d37"
+  },
+  {
+    "path": "enhanced-work/sdk-token-candidate-bootstrap.cjs",
+    "source": "local",
+    "sha256": "87d26ec0dd1482bfbe5cc49a8103aee64c3352f9d319984d2f1ee84ab2468c11"
+  },
+  {
+    "path": "enhanced-work/sdk-token-candidate-tests.ts",
+    "source": "local",
+    "sha256": "07906782180c96bbb31bae6c11a462c98fa2f9ff9b420314a6e2c93e367e61aa"
+  },
+  {
+    "path": "enhanced-work/shape.mjs",
+    "source": "local",
+    "sha256": "3dd0c4132f9253b9786013dbea3259fe4dd0325cb0e722dad4961ee7ee801777"
+  },
+  {
+    "path": "enhanced-work/shape_deploy.py",
+    "source": "local",
+    "sha256": "4a9b44bdaa5f5ae027b6c2f218f0b9b3764f37e90eedbbf4d1d838ae79ea78f1"
+  },
+  {
+    "path": "enhanced-work/shape_fix.py",
+    "source": "local",
+    "sha256": "89c4657b8415e2b5d13afab1068ec752dba5e4aa1bc5ab23067ba1d43dea0ac2"
+  },
+  {
+    "path": "enhanced-work/share-profile-fix.py",
+    "source": "local",
+    "sha256": "80eb4aa66ec3c0d5e0c9f64adb97b3e1c746b58886f017d027b077a8d5573b1b"
+  },
+  {
+    "path": "enhanced-work/stage-smoke.mjs",
+    "source": "local",
+    "sha256": "36c50aa9e077cebbb04d820b09b3d6c3b95fb4332ffdf0a52c6fded2eb3003e8"
+  },
+  {
+    "path": "enhanced-work/upstream-deep.py",
+    "source": "local",
+    "sha256": "d908c45a14c5bfa4e12c27cc82dc5e76d5f14952d0a983be55e369f41e3efe02"
+  },
+  {
+    "path": "enhanced-work/upstream-issues-short.py",
+    "source": "local",
+    "sha256": "6ff780a8fa4986434a6e9984eefa15c7e71f808f798bee23822fc0794e758dc9"
+  },
+  {
+    "path": "enhanced-work/upstream-issues.py",
+    "source": "local",
+    "sha256": "16a9b290266d09385cb3a71f2434e1b1a70df141974e49f00f3325c4d70a38ae"
+  },
+  {
+    "path": "enhanced-work/verification-diagnostic.py",
+    "source": "local",
+    "sha256": "c77b215abccf0dcfa67a0a2ec68e6a63acc95c8bcb952234395a42a514e84fba"
+  },
+  {
+    "path": "enhanced-work/verification.md",
+    "source": "local",
+    "sha256": "febe7dfdd1a614de4546e2c449d4263e46203143f31eb45bf824c95627b57d27"
+  },
+  {
+    "path": "enhanced-work/verify-textonly-record.mjs",
+    "source": "local",
+    "sha256": "719bf5201ca81dfff79d7d682ff57f33b7c596de736d5aeb7f4cffe869cb53ee"
+  },
+  {
+    "path": "enhanced-work/verify-textonly-record.py",
+    "source": "local",
+    "sha256": "a600e3bc645968c335123c7558b1af3de0c64df3729b6a394723f037e419a043"
+  },
+  {
+    "path": "enhanced-work/watchman-core.js",
+    "source": "local",
+    "sha256": "af456401a96e7cab2fc0ad1334e1014ed58d5c694908d2d73ec1ef426463f787"
+  },
+  {
+    "path": "enhanced-work/watchman-static-readable.js",
+    "source": "local",
+    "sha256": "6ab226a04291c1d7fb7f1d910c5a2ed6f6af0c4c9a38db367ae2d21255b8075a"
+  },
+  {
+    "path": "enhanced-work/watchman-tool.js",
+    "source": "local",
+    "sha256": "c34edd7444347de42869136b510600f8d53f605a2e471c42d4f2eaf99842d91d"
+  },
+  {
+    "path": "enhanced-work/upstream/.editorconfig",
+    "source": "local",
+    "sha256": "7655e7842b721e43c4cd99b2361bd2a33ef0a88f90e864c287d756e4e97750e8"
+  },
+  {
+    "path": "enhanced-work/upstream/.env.prod.example",
+    "source": "local",
+    "sha256": "b8fe9423a4e963a5364e6ab0ea79d9709e43b39ff420d881060e9ef9c98cf22e"
+  },
+  {
+    "path": "enhanced-work/upstream/.gitignore",
+    "source": "local",
+    "sha256": "216e1604fff24f36e5c4858a2cd8b524d4d76254da1c165f40d3a63ac9575aaa"
+  },
+  {
+    "path": "enhanced-work/upstream/.travis.yml",
+    "source": "local",
+    "sha256": "c2747c94e564bb0c522dd0d3605f4cbe7d6f294dc77fcbb21aff370132d0363f"
+  },
+  {
+    "path": "enhanced-work/upstream/AGENTS.md",
+    "source": "local",
+    "sha256": "0303a13bbfc6bdf9ddef2cd90326ceefc58e3dd63263b5a42ff57671246811c9"
+  },
+  {
+    "path": "enhanced-work/upstream/app.js",
+    "source": "local",
+    "sha256": "476716a876daaf85a0594091a959ad9c0d835d7ffae98a89c560d29697af2ff6"
+  },
+  {
+    "path": "enhanced-work/upstream/Dockerfile",
+    "source": "local",
+    "sha256": "c027fd5f25a317cdc9715eef775ac54a13324c629429986b57d3c8f0b9162ace"
+  },
+  {
+    "path": "enhanced-work/upstream/eslint.config.js",
+    "source": "local",
+    "sha256": "db83fccc18116b86f0ceca1d6cb9913edba624e250b247b58e0a82204e8845d2"
+  },
+  {
+    "path": "enhanced-work/upstream/generateConfig.js",
+    "source": "local",
+    "sha256": "fae9d47c16c7776054c69fdbc37914b28431974f173768b3216d3d7ffe045aa2"
+  },
+  {
+    "path": "enhanced-work/upstream/index.js",
+    "source": "local",
+    "sha256": "d56c74fe01159bdbea5aefdde35f79ca9e933b8e897f1f846490858d19c3d487"
+  },
+  {
+    "path": "enhanced-work/upstream/index.mjs",
+    "source": "local",
+    "sha256": "7e5c531e74658acc762a4efea92db01b8117534271a70786c5b9e5382fb624c8"
+  },
+  {
+    "path": "enhanced-work/upstream/interface.d.ts",
+    "source": "local",
+    "sha256": "6fa7799df09ea02af1d9c1f0117145608bdee19a63e9fd96576bbf264381c1c8"
+  },
+  {
+    "path": "enhanced-work/upstream/LICENSE",
+    "source": "local",
+    "sha256": "e463bb821c363e6182f16ec1bf24405af3315b4adc72fc1402232fa98b9a0b12"
+  },
+  {
+    "path": "enhanced-work/upstream/main.js",
+    "source": "local",
+    "sha256": "b641be24299ffc5ac6b1b55dfbd6991f5574ed6b92d1699eb9b31549f0c4bc71"
+  },
+  {
+    "path": "enhanced-work/upstream/main.test.js",
+    "source": "local",
+    "sha256": "d64cee5b0ef55624d212099262673c3468267f7199529a5816853df759bf61fd"
+  },
+  {
+    "path": "enhanced-work/upstream/package.json",
+    "source": "local",
+    "sha256": "58fe866b8f474e1d42a0d2f212e827e55984c1504b159e0b6416b77fad8738dd"
+  },
+  {
+    "path": "enhanced-work/upstream/pnpm-lock.yaml",
+    "source": "local",
+    "sha256": "05c239317938176293ea706b08ccb3a5b042306a0b7a71d582a8ab10e8ace720"
+  },
+  {
+    "path": "enhanced-work/upstream/pnpm-workspace.yaml",
+    "source": "local",
+    "sha256": "06ad43d5086196aba394835f79e97d36d5e5113959957982e5cf4190338704b4"
+  },
+  {
+    "path": "enhanced-work/upstream/README.MD",
+    "source": "local",
+    "sha256": "a24f8d88f53dfa2cf464fd8c36ddefb648fd42adfe387abce520658df44d2743"
+  },
+  {
+    "path": "enhanced-work/upstream/server.js",
+    "source": "local",
+    "sha256": "d755348d2bda076cb851a880e0c97adc0214b921af9ea56592f9c7d3e9581f28"
+  },
+  {
+    "path": "enhanced-work/upstream/server.test.js",
+    "source": "local",
+    "sha256": "f634a10b28f7ab25b7d226b2ed3fc4e022ffe0592b387754130d41922799ff1e"
+  },
+  {
+    "path": "enhanced-work/upstream/tsconfig.json",
+    "source": "local",
+    "sha256": "cfee6e4eb4f638e6e821e86197b49d56ca67ed7791fb9fceab759b420c3bbca4"
+  },
+  {
+    "path": "enhanced-work/upstream/vercel.json",
+    "source": "local",
+    "sha256": "cf308cf65ef5ef9c348ada40f6c7d26c54522c0a3deb2ea1a38d82264e343979"
+  },
+  {
+    "path": "enhanced-work/upstream/.codegraph/.gitignore",
+    "source": "local",
+    "sha256": "47c0dacebca9f56c9020b68584470dfc51f07650a3719904e98f4b447a5dd003"
+  },
+  {
+    "path": "enhanced-work/upstream/.github/dependabot.yml",
+    "source": "local",
+    "sha256": "03389df7d3714619b1eba344de93d659a626bcbada79ec7f9429009a022bc5ce"
+  },
+  {
+    "path": "enhanced-work/upstream/.github/FUNDING.yml",
+    "source": "local",
+    "sha256": "c8189f44c501125c5d81a2072bd65a8b2c29ce55149d8c078dae42eb6e49b4e1"
+  },
+  {
+    "path": "enhanced-work/upstream/.github/ISSUE_TEMPLATE/bug_report.yml",
+    "source": "local",
+    "sha256": "409bf31adec43c8faa60b69b02d439c28a76b642313819f00b1538c594d99731"
+  },
+  {
+    "path": "enhanced-work/upstream/.github/ISSUE_TEMPLATE/config.yml",
+    "source": "local",
+    "sha256": "09f3841b661882cb5f310541b92b1e570816b9d7d12f4a6e9f101df90cf82158"
+  },
+  {
+    "path": "enhanced-work/upstream/.github/ISSUE_TEMPLATE/feature_request.yml",
+    "source": "local",
+    "sha256": "ba2af2e60e9055b0e9537adb358fa7b9cb21b724d2fa3a96f88840d06bc44d66"
+  },
+  {
+    "path": "enhanced-work/upstream/.github/workflows/build-dev.yml",
+    "source": "local",
+    "sha256": "f91d0c28433d75ca04eaa33b3fad91280290717b8d8dae1f3f7cbc81f9fa99ee"
+  },
+  {
+    "path": "enhanced-work/upstream/.github/workflows/ci-check.yml",
+    "source": "local",
+    "sha256": "a1b2ec4ff2dff6ac13a474a086d07dd127a3bac76749423eeb85db03d5f2872c"
+  },
+  {
+    "path": "enhanced-work/upstream/.github/workflows/issue-manage.yml",
+    "source": "local",
+    "sha256": "2ba11bb44ccc3e8a32676211b61bfdf4e0438da86eed1427b0ca90b28d664407"
+  },
+  {
+    "path": "enhanced-work/upstream/.github/workflows/opencode.yml",
+    "source": "local",
+    "sha256": "4981de25dc8bbdf1a70eec95e08a3da227d296c26f65c48651311e17e8e55c75"
+  },
+  {
+    "path": "enhanced-work/upstream/.github/workflows/release-on-version-change.yml",
+    "source": "local",
+    "sha256": "98fa9cc73a1421c6a236953c6e18fd397bac35116dba41603636c764853e8313"
+  },
+  {
+    "path": "enhanced-work/upstream/.github/workflows/sync.yml",
+    "source": "local",
+    "sha256": "b6d91efc7e79633c0beca0b59d91ffed5e41247d9dba00bbeab585442fbd2962"
+  },
+  {
+    "path": "enhanced-work/upstream/data/china_ip_ranges.txt",
+    "source": "local",
+    "sha256": "a4f6c8bd2faaddebd318d22c9e04ba118394b8a49bcec44002fa3501c11788b6"
+  },
+  {
+    "path": "enhanced-work/upstream/data/deviceid.txt",
+    "source": "local",
+    "sha256": "f82529ab30d42f1f4cf5368fecea4f4f03407afbf1ef0226cc6be88ed62cd895"
+  },
+  {
+    "path": "enhanced-work/upstream/examples/get_static_moddef.js",
+    "source": "local",
+    "sha256": "eaa86e721fe87aeaba1e17cc57b66d1f0618a8912d1e9f32b203b21f66e67bd6"
+  },
+  {
+    "path": "enhanced-work/upstream/module/activate_init_profile.js",
+    "source": "local",
+    "sha256": "647673c5cf5a636a1129a33bf6717cd5dce7081455566e5305dbbfb1855c47f4"
+  },
+  {
+    "path": "enhanced-work/upstream/module/ad_get.js",
+    "source": "local",
+    "sha256": "63cc3df09ae16aafb2ad64a7a23976eb05966263737c2a848e6eca7c3679d07c"
+  },
+  {
+    "path": "enhanced-work/upstream/module/ad_listening_rights.js",
+    "source": "local",
+    "sha256": "ed07a0bed601557158826734d0a71ae2d9ef4f3c77a7e635a506fea85bf19dc0"
+  },
+  {
+    "path": "enhanced-work/upstream/module/ad_listening_rights_gain.js",
+    "source": "local",
+    "sha256": "b344f93bd61dfde26099d0870087be1b815418a8c40ebb364a2922452c1e0333"
+  },
+  {
+    "path": "enhanced-work/upstream/module/aidj_content_rcmd.js",
+    "source": "local",
+    "sha256": "aa940e83c49af5b1d57d2cd6962ecde64fbca9b58774977b388cec721ac9f428"
+  },
+  {
+    "path": "enhanced-work/upstream/module/album.js",
+    "source": "local",
+    "sha256": "c7a2981784dcfd5f56196f3df3697545238f975c04956a9488bcfd2a328336af"
+  },
+  {
+    "path": "enhanced-work/upstream/module/album_detail.js",
+    "source": "local",
+    "sha256": "585ef4c264829b1838fa2703df4bda166293266621afc10a73d577fdfc9108d3"
+  },
+  {
+    "path": "enhanced-work/upstream/module/album_detail_dynamic.js",
+    "source": "local",
+    "sha256": "64a4c7ff56b4de0fc950ece4d26b5f12d54d6885cd16d1ce4e4dbee50f10e63c"
+  },
+  {
+    "path": "enhanced-work/upstream/module/album_list.js",
+    "source": "local",
+    "sha256": "8e914d4c08e2fe590f07de6fe72f4691bf9f5e6204e1c08a81b7d59eed7b0271"
+  },
+  {
+    "path": "enhanced-work/upstream/module/album_list_style.js",
+    "source": "local",
+    "sha256": "1b46234904ea3cfd155ee4bed61c3b490523a0ef509d086b1047814b0f897a91"
+  },
+  {
+    "path": "enhanced-work/upstream/module/album_new.js",
+    "source": "local",
+    "sha256": "1e0f3a130b08a12f2ee5255772321964b1eae887442a7b1a7f2ea83cc3f08573"
+  },
+  {
+    "path": "enhanced-work/upstream/module/album_newest.js",
+    "source": "local",
+    "sha256": "3419a68a5f137a0f9142b3d6d9f8bf599d3bd7cf7d65124b2d7ab3ecd90761ce"
+  },
+  {
+    "path": "enhanced-work/upstream/module/album_privilege.js",
+    "source": "local",
+    "sha256": "232c326cf9f91926b87a0d37a3dcd01ab61b6e7e7384ad02dcf199c80710991b"
+  },
+  {
+    "path": "enhanced-work/upstream/module/album_songsaleboard.js",
+    "source": "local",
+    "sha256": "48e4675ab42a2af1fd670d6e0a776fc6101f9ab8690b2869c32d5a620ddc6422"
+  },
+  {
+    "path": "enhanced-work/upstream/module/album_sub.js",
+    "source": "local",
+    "sha256": "96aa0cd0d4abc345774a33439d4133a8a01e98183e9df2a01cd41fc16c9379e1"
+  },
+  {
+    "path": "enhanced-work/upstream/module/album_sublist.js",
+    "source": "local",
+    "sha256": "f1144eaa094304e7509e509d19fa69c5cf25dfaf04328513a89f284438bad779"
+  },
+  {
+    "path": "enhanced-work/upstream/module/api.js",
+    "source": "local",
+    "sha256": "ffa8c64f06c4de94e325cebee7622bb1a1f616ff1c7819a9886679e8566eabfe"
+  },
+  {
+    "path": "enhanced-work/upstream/module/artists.js",
+    "source": "local",
+    "sha256": "b7adc45277b86324c4a742fc95dc1a4f809d2259c10b8582307c74d0a28802ad"
+  },
+  {
+    "path": "enhanced-work/upstream/module/artist_album.js",
+    "source": "local",
+    "sha256": "1db0660a631daa9ba64d82b2ab21c75fce7ddf3191e23d3a440ec4e9cc93c6c6"
+  },
+  {
+    "path": "enhanced-work/upstream/module/artist_desc.js",
+    "source": "local",
+    "sha256": "4d71a04cf64daa73dc8025e72e13a1d1ed2762e226ac35f0c7fa31b3ec637432"
+  },
+  {
+    "path": "enhanced-work/upstream/module/artist_detail.js",
+    "source": "local",
+    "sha256": "14948fcfea9d7e7cb6b443576c5c0ce5221218a336fccd34081566ce9274fe95"
+  },
+  {
+    "path": "enhanced-work/upstream/module/artist_detail_dynamic.js",
+    "source": "local",
+    "sha256": "b4b4e9d9e5fb2e90749047ce9e43eb1c9b3f9a852e5f93acb88a75c450758e1f"
+  },
+  {
+    "path": "enhanced-work/upstream/module/artist_fans.js",
+    "source": "local",
+    "sha256": "3c84831e872878579c0519e9ce32a755f03630aa0cc180428f69bcb921c9e27f"
+  },
+  {
+    "path": "enhanced-work/upstream/module/artist_follow_count.js",
+    "source": "local",
+    "sha256": "7a870fd2bb3ecc37984b8ef07eeeaf33d4783e93cf0fe46deecafe26015fc576"
+  },
+  {
+    "path": "enhanced-work/upstream/module/artist_list.js",
+    "source": "local",
+    "sha256": "b8449481406966e4a4f79316dc9791adba92c1fd57f4b4c08d68633838bd25a5"
+  },
+  {
+    "path": "enhanced-work/upstream/module/artist_mv.js",
+    "source": "local",
+    "sha256": "041bf1c2376422439aa6fdd35a820d4591ce7b2d52a539e06ed9160479805e65"
+  },
+  {
+    "path": "enhanced-work/upstream/module/artist_new_mv.js",
+    "source": "local",
+    "sha256": "1a4cc078a24bdd9605cf68cb3b0b39e794b912649211bc0b2e80aa032dcd8ed3"
+  },
+  {
+    "path": "enhanced-work/upstream/module/artist_new_song.js",
+    "source": "local",
+    "sha256": "f4b0987dd2e705a890bd287b348f240fe806c05731bc38ad3dd598ce7414e13a"
+  },
+  {
+    "path": "enhanced-work/upstream/module/artist_new_song_mv_list_v2.js",
+    "source": "local",
+    "sha256": "be7050917a283528fa03d86b0b70ec3a7e4408bff7aa3e9764b595f852025088"
+  },
+  {
+    "path": "enhanced-work/upstream/module/artist_new_song_playall.js",
+    "source": "local",
+    "sha256": "bf818d91b9300ad158209a7a5bfa3692f634a334f78d93c577b56ecf49b42bca"
+  },
+  {
+    "path": "enhanced-work/upstream/module/artist_songs.js",
+    "source": "local",
+    "sha256": "d8a99a25e18e7d11b66828920b2bf716ab2fce0a1d30f8ebd418f2d42ad8580e"
+  },
+  {
+    "path": "enhanced-work/upstream/module/artist_sub.js",
+    "source": "local",
+    "sha256": "e6e6b0cc78a12b23d8092c387eaf2e25fcacd42537b8ef68f652b7978cdffff3"
+  },
+  {
+    "path": "enhanced-work/upstream/module/artist_sublist.js",
+    "source": "local",
+    "sha256": "377be7b3da05e1a560a8718755c608135650193aa6d74241eafee0ce2eaae260"
+  },
+  {
+    "path": "enhanced-work/upstream/module/artist_top_song.js",
+    "source": "local",
+    "sha256": "2be6bf821627e67d851b0ed75ef5faf18be7ce7a9883df66e6b4fd9da8dbee5e"
+  },
+  {
+    "path": "enhanced-work/upstream/module/artist_video.js",
+    "source": "local",
+    "sha256": "546939d306d17f55177920b4aa870c5b0696353f6a6e4358a42ca41c637608fb"
+  },
+  {
+    "path": "enhanced-work/upstream/module/audio_match.js",
+    "source": "local",
+    "sha256": "68315797ca79bc202bd0884565b18227d9915ae631913fd011d8e31bcbf54513"
+  },
+  {
+    "path": "enhanced-work/upstream/module/avatar_upload.js",
+    "source": "local",
+    "sha256": "39ce32dcd8de48cc16b97e7de8c3720e0782aa021e9c569b275ce0794c0dfc99"
+  },
+  {
+    "path": "enhanced-work/upstream/module/banner.js",
+    "source": "local",
+    "sha256": "8afd160679a17c7b6b9873e3aa855b32890f9a6354122a701858260657bd4025"
+  },
+  {
+    "path": "enhanced-work/upstream/module/batch.js",
+    "source": "local",
+    "sha256": "c30959948c3af19bfec68474743fa3bcbcd8598c1d5296fcc88c7e784ed70bf9"
+  },
+  {
+    "path": "enhanced-work/upstream/module/broadcast_category_region_get.js",
+    "source": "local",
+    "sha256": "e623da657e26740e63bf4b789f00378a6b8af7b3b7be624003e9cef8f9d1e355"
+  },
+  {
+    "path": "enhanced-work/upstream/module/broadcast_channel_collect_list.js",
+    "source": "local",
+    "sha256": "f93bc83e86f034cfc468b367d5abf1a8152c5d6d569eedf7189e8e358c7e9088"
+  },
+  {
+    "path": "enhanced-work/upstream/module/broadcast_channel_currentinfo.js",
+    "source": "local",
+    "sha256": "d27165b614e9e5246b51a1cdbc6df4a768b812500c2a418c75b9262f0fdce80a"
+  },
+  {
+    "path": "enhanced-work/upstream/module/broadcast_channel_list.js",
+    "source": "local",
+    "sha256": "c72eed6fc180851a21178567685b9498747569e8d09e74f81c084b26787b943e"
+  },
+  {
+    "path": "enhanced-work/upstream/module/broadcast_sub.js",
+    "source": "local",
+    "sha256": "33e501271b78b54c93f55502ed7a38c0ff0742b9f13a86258fd7234692ef7f36"
+  },
+  {
+    "path": "enhanced-work/upstream/module/calendar.js",
+    "source": "local",
+    "sha256": "342c500c1e7ca46d29b50d38683b68c06ff0ef31562e4faa76b178571d066050"
+  },
+  {
+    "path": "enhanced-work/upstream/module/captcha_safe_sent.js",
+    "source": "local",
+    "sha256": "bfae4d079821e8dd4d19e4793c0421f8f8a8305ac472a31fc55d3d0b6b3b6560"
+  },
+  {
+    "path": "enhanced-work/upstream/module/captcha_sent.js",
+    "source": "local",
+    "sha256": "fca60af2264bff3419131081e9e15ad7544b8f2b15fed182b4e484e71868bb6f"
+  },
+  {
+    "path": "enhanced-work/upstream/module/captcha_sent_v1.js",
+    "source": "local",
+    "sha256": "0fd3996f540e11fa99b8dae0b5eb95909e09dec557cf5bdcfa76bfb4abe1a99e"
+  },
+  {
+    "path": "enhanced-work/upstream/module/captcha_verify.js",
+    "source": "local",
+    "sha256": "4f5f1fe741be69a91d9cb548b769bff964959651fae9034b2b73bb894bac477e"
+  },
+  {
+    "path": "enhanced-work/upstream/module/cellphone_existence_check.js",
+    "source": "local",
+    "sha256": "f96b7b5158f0d3f19bd6eca248ceae44c75138ab1222f363de56d05717317071"
+  },
+  {
+    "path": "enhanced-work/upstream/module/chart_detail.js",
+    "source": "local",
+    "sha256": "ff8ea996852aedbb2aed5056e5352d074edef6d18f7d215921dd3d1a3dd6aa60"
+  },
+  {
+    "path": "enhanced-work/upstream/module/chart_song_detail.js",
+    "source": "local",
+    "sha256": "93a7750ec0e72d6a1fef9541569f9393d85385a68667f5618c04f94807ff4dac"
+  },
+  {
+    "path": "enhanced-work/upstream/module/check_music.js",
+    "source": "local",
+    "sha256": "cd825fa064bb6e5e38ecff7069cfe3cbea0c293e1b3ee62a176a49051d425663"
+  },
+  {
+    "path": "enhanced-work/upstream/module/cloud.js",
+    "source": "local",
+    "sha256": "1da4649d01b03aed97c2fb8ff88fa484fd48e0e1eb10c43023b15f0710586031"
+  },
+  {
+    "path": "enhanced-work/upstream/module/cloudsearch.js",
+    "source": "local",
+    "sha256": "2c831a3a86413c2747b92970041387fcdb934aba5aabf9a6c2f91816ade80657"
+  },
+  {
+    "path": "enhanced-work/upstream/module/cloud_import.js",
+    "source": "local",
+    "sha256": "208a1295b6127ad80248fc5be49b3467e222f39cac5636cf843b52234c722b8a"
+  },
+  {
+    "path": "enhanced-work/upstream/module/cloud_lyric_get.js",
+    "source": "local",
+    "sha256": "589733567c1353036b7d99365258379f9fb510edba20a0704690955ad50b71b4"
+  },
+  {
+    "path": "enhanced-work/upstream/module/cloud_match.js",
+    "source": "local",
+    "sha256": "fcc3202bab998fb1ab6d9b5286b8c29a78a968f7e79823c4afae99b11d0ce653"
+  },
+  {
+    "path": "enhanced-work/upstream/module/cloud_upload_complete.js",
+    "source": "local",
+    "sha256": "cc122ef92836e95d8aa97dd45779c7b64da00213a90daffec1c6bb357825c044"
+  },
+  {
+    "path": "enhanced-work/upstream/module/cloud_upload_token.js",
+    "source": "local",
+    "sha256": "221f2cacd49d9e8468bf7ffb5e80f7987ac3592901c3aac1b7491de2a661f40d"
+  },
+  {
+    "path": "enhanced-work/upstream/module/comment.js",
+    "source": "local",
+    "sha256": "fa2046784eb7e3d37e7ab3067e6f366d94b40e26fc78776e76251c6be0f50469"
+  },
+  {
+    "path": "enhanced-work/upstream/module/comment_add.js",
+    "source": "local",
+    "sha256": "26ed6f24769517b30e10eacbc8712bf82f780bfed56e5ab61b25dab1bb1fa550"
+  },
+  {
+    "path": "enhanced-work/upstream/module/comment_album.js",
+    "source": "local",
+    "sha256": "08d651f8b4751461378cfa9755fbe9b142213e2d2dd329de15d661e4e43ddae5"
+  },
+  {
+    "path": "enhanced-work/upstream/module/comment_delete.js",
+    "source": "local",
+    "sha256": "10ba851110e5ee54285930be10794192904fcd286097514c7b0f34afd7f7c984"
+  },
+  {
+    "path": "enhanced-work/upstream/module/comment_dj.js",
+    "source": "local",
+    "sha256": "9d5d445ca307b5fac1a265f4bdfc81aaf8bd7a6013df2f15d4376ce3b02b775b"
+  },
+  {
+    "path": "enhanced-work/upstream/module/comment_event.js",
+    "source": "local",
+    "sha256": "a23a51f29c800883f1b95cc8ef3b57e5654642fca7e9be4d2a909efe5c08907a"
+  },
+  {
+    "path": "enhanced-work/upstream/module/comment_floor.js",
+    "source": "local",
+    "sha256": "78593f31a824e7c0d65bcbbd29ac32be62303195792c2adc8ed9e20be697cc8a"
+  },
+  {
+    "path": "enhanced-work/upstream/module/comment_hot.js",
+    "source": "local",
+    "sha256": "94fafa467651ee90fa732d4e745696decd598b31f7d08abf234d8ff1f0009c6d"
+  },
+  {
+    "path": "enhanced-work/upstream/module/comment_hug_list.js",
+    "source": "local",
+    "sha256": "5d54a3d1ec0aab5bb765cfe4fe46322dc203aa664b18cc3d3f025a2da3677524"
+  },
+  {
+    "path": "enhanced-work/upstream/module/comment_info_list.js",
+    "source": "local",
+    "sha256": "c0b6dd8ff3c09ef9541344c01d3525bb2e83fdd1b504f2fee71d5d99abf85730"
+  },
+  {
+    "path": "enhanced-work/upstream/module/comment_like.js",
+    "source": "local",
+    "sha256": "ccbb0b2114b1301022fafe4b5ca2265bd1861378500c3ef1978a06ed8c3b50bf"
+  },
+  {
+    "path": "enhanced-work/upstream/module/comment_music.js",
+    "source": "local",
+    "sha256": "f2da30b1e7bf7028c5679cc77314a91936e58cd2679409d9040d3ba7e5d1c1ad"
+  },
+  {
+    "path": "enhanced-work/upstream/module/comment_mv.js",
+    "source": "local",
+    "sha256": "e412c1ba6bdf7230d690cffc1c6f25cbfbe6a9394ddc9c2c937192c9949e5acc"
+  },
+  {
+    "path": "enhanced-work/upstream/module/comment_new.js",
+    "source": "local",
+    "sha256": "5434cdaf8854cd77d654fc54a3588752a1912a34922d3974fe40b73dbde82348"
+  },
+  {
+    "path": "enhanced-work/upstream/module/comment_playlist.js",
+    "source": "local",
+    "sha256": "43770523b279a41c88c07c77133b2e93895b90bd83a421d6073269dde3609a9a"
+  },
+  {
+    "path": "enhanced-work/upstream/module/comment_reply.js",
+    "source": "local",
+    "sha256": "53d7b48ab3058b34d048cc726d3e886ba828676b0ed5f0ed34b1fd63951b4bf5"
+  },
+  {
+    "path": "enhanced-work/upstream/module/comment_report.js",
+    "source": "local",
+    "sha256": "27744a77501b431a4ef7b81bd25a6f6e9a6a0c01832acfa60f2c6e6185f126d2"
+  },
+  {
+    "path": "enhanced-work/upstream/module/comment_video.js",
+    "source": "local",
+    "sha256": "80a11779d1782cda8e1f354af0724f7aadbcfe86afde7bec8af202dcee0ec420"
+  },
+  {
+    "path": "enhanced-work/upstream/module/countries_code_list.js",
+    "source": "local",
+    "sha256": "a26131b47d7b1bf8942dd1756100b4e2f3767ed9bc73398dd9968740d9606721"
+  },
+  {
+    "path": "enhanced-work/upstream/module/creator_authinfo_get.js",
+    "source": "local",
+    "sha256": "a42d2b8d2732fabc84b809d221477f2214ecd1790ce2157914d82a53918a445b"
+  },
+  {
+    "path": "enhanced-work/upstream/module/daily_signin.js",
+    "source": "local",
+    "sha256": "6b6183fefb762f25ef5b46682b7556878227298fd878f38d4b899275f94c53c7"
+  },
+  {
+    "path": "enhanced-work/upstream/module/decrypt.js",
+    "source": "local",
+    "sha256": "d64bf5bce14397d27506278a1e001b367f3b883a9a8666037bfa37f5819ba141"
+  },
+  {
+    "path": "enhanced-work/upstream/module/deviceinfo_center_upload.js",
+    "source": "local",
+    "sha256": "dfeb9f37c4e18b2e5923bfbccaed1a43656d92eb005b7d4e0286ea7ca84409d8"
+  },
+  {
+    "path": "enhanced-work/upstream/module/device_kickoff.js",
+    "source": "local",
+    "sha256": "6cc52fdd36ec40354f36259735ccb12437b0fafbaa55c6774b2687d467216214"
+  },
+  {
+    "path": "enhanced-work/upstream/module/device_list.js",
+    "source": "local",
+    "sha256": "f031beb97bb35910d92a076a9212308ca78ace8c19b588e2ff6562fe265c0dc8"
+  },
+  {
+    "path": "enhanced-work/upstream/module/digitalAlbum_detail.js",
+    "source": "local",
+    "sha256": "4133463315b360164c34ad1b1df10d7208f35b1c9e5e10516748113f5539e50c"
+  },
+  {
+    "path": "enhanced-work/upstream/module/digitalAlbum_ordering.js",
+    "source": "local",
+    "sha256": "415537ea0fef3299c7da3317aebd3a9e14f30e808b5604913ede066fff4451f2"
+  },
+  {
+    "path": "enhanced-work/upstream/module/digitalAlbum_purchased.js",
+    "source": "local",
+    "sha256": "168f964b774ea57bd7f43d748e62a2d030ce4aac7ef5754c3a9490209e2d2834"
+  },
+  {
+    "path": "enhanced-work/upstream/module/digitalAlbum_sales.js",
+    "source": "local",
+    "sha256": "95df58a42052ce10bcdc268b69889b6acc6742a700ee7948b0ec536abb85da3a"
+  },
+  {
+    "path": "enhanced-work/upstream/module/djRadio_top.js",
+    "source": "local",
+    "sha256": "b66272f58a9105baa0490c609da52f327cc3898da81e8aab49bc69a35ba71f57"
+  },
+  {
+    "path": "enhanced-work/upstream/module/dj_banner.js",
+    "source": "local",
+    "sha256": "7deb26c97c48ca69a8d966db7366bd8637aa2a90936a987bec0a9ea09b0f469e"
+  },
+  {
+    "path": "enhanced-work/upstream/module/dj_category_excludehot.js",
+    "source": "local",
+    "sha256": "93ae08ebe30f89ec396f121dc0b66fa4a66eca147b804dc327c8487bfd9c1760"
+  },
+  {
+    "path": "enhanced-work/upstream/module/dj_category_recommend.js",
+    "source": "local",
+    "sha256": "63f6d8ad6a961987963227acbe9fe3132e59c1af4dd8b9617868d046097bdd2d"
+  },
+  {
+    "path": "enhanced-work/upstream/module/dj_catelist.js",
+    "source": "local",
+    "sha256": "ccf9d0791a5ea9b78014e30d5d01b9b75f76902c33dd1ff8ae70f76f16f7b128"
+  },
+  {
+    "path": "enhanced-work/upstream/module/dj_detail.js",
+    "source": "local",
+    "sha256": "6c9328797400f9ffa06c2d19831e458a908bba65d67ddef74e8e7e033f10ecc7"
+  },
+  {
+    "path": "enhanced-work/upstream/module/dj_difm_all_style_channel.js",
+    "source": "local",
+    "sha256": "19a2c55b10e0d6ec743833787de21b846bb14010bc100a6706c3219e93bbd447"
+  },
+  {
+    "path": "enhanced-work/upstream/module/dj_difm_channel_subscribe.js",
+    "source": "local",
+    "sha256": "0abab8dcf50b20f92587e330ee8e3ecb64673f0f62f6f5d83cac533df6b0cbfe"
+  },
+  {
+    "path": "enhanced-work/upstream/module/dj_difm_channel_unsubscribe.js",
+    "source": "local",
+    "sha256": "c715c1592021bcec806131a1f23ca9ff8f93f3b4b8fbbb82253d37244575a1bd"
+  },
+  {
+    "path": "enhanced-work/upstream/module/dj_difm_playing_tracks_list.js",
+    "source": "local",
+    "sha256": "1fc5dad573178be1ed8573df9b3271ae2d3096945468e0556d9462c2f3392509"
+  },
+  {
+    "path": "enhanced-work/upstream/module/dj_difm_subscribe_channels_get.js",
+    "source": "local",
+    "sha256": "9742beb8c4cea6b79a27f21806ce721d771e98682444bb0f28eae8c3125b7d18"
+  },
+  {
+    "path": "enhanced-work/upstream/module/dj_hot.js",
+    "source": "local",
+    "sha256": "dbd0b3aff27d160a2d74a3a32e83610a2b008c40da2b6763f316c4bd80d7421e"
+  },
+  {
+    "path": "enhanced-work/upstream/module/dj_paygift.js",
+    "source": "local",
+    "sha256": "3aee122c5db0d1c358017533c01a83ddcca23e1a85961a30bad2941b6f163b03"
+  },
+  {
+    "path": "enhanced-work/upstream/module/dj_personalize_recommend.js",
+    "source": "local",
+    "sha256": "092b7061132fb584b6fb96da3928fdf14124ff889ee0f39cdc32ea3841ee729d"
+  },
+  {
+    "path": "enhanced-work/upstream/module/dj_program.js",
+    "source": "local",
+    "sha256": "fe2c81701de14e0f83bd25d92d480fdebbfa07c3204de86525f4dc1a8e8d6de8"
+  },
+  {
+    "path": "enhanced-work/upstream/module/dj_program_detail.js",
+    "source": "local",
+    "sha256": "dd410ba2bb21afd247568b446a3d6f5af250fe6d4e64227e1821b4d6912ce618"
+  },
+  {
+    "path": "enhanced-work/upstream/module/dj_program_toplist.js",
+    "source": "local",
+    "sha256": "608ccf53f00c8fff7ef972d327b2c7dbd96a8e840ad8cbdc2bb2a09fab0e73f4"
+  },
+  {
+    "path": "enhanced-work/upstream/module/dj_program_toplist_hours.js",
+    "source": "local",
+    "sha256": "d99f4f34ff1cce7c50bc366ef490cd012e11561ac2f98b621f018f8ef5a2f027"
+  },
+  {
+    "path": "enhanced-work/upstream/module/dj_radio_hot.js",
+    "source": "local",
+    "sha256": "5aa35a821970cf530cfbe4fc72de88dd0fd1ac579aee9f18acae38df3ff20cd5"
+  },
+  {
+    "path": "enhanced-work/upstream/module/dj_recommend.js",
+    "source": "local",
+    "sha256": "20b54ab4d535afb0ea91f3cc8980300dd4cb3a76ed0f3ffc8e4340497874d610"
+  },
+  {
+    "path": "enhanced-work/upstream/module/dj_recommend_type.js",
+    "source": "local",
+    "sha256": "c4fa627bd2fafc9da0fb87452508eb135fe1592b4fef7f4c5a3e9a62a9e66204"
+  },
+  {
+    "path": "enhanced-work/upstream/module/dj_sub.js",
+    "source": "local",
+    "sha256": "81b970db7679002909b4c8c61fd0493b15314c2fd4b7e9da79582c18481f9ead"
+  },
+  {
+    "path": "enhanced-work/upstream/module/dj_sublist.js",
+    "source": "local",
+    "sha256": "0905c046727d5e46ae7a0e269d9f231a07c536f85928fd4df36bd60bd1878d43"
+  },
+  {
+    "path": "enhanced-work/upstream/module/dj_subscriber.js",
+    "source": "local",
+    "sha256": "4931d102a8d9c20fe4db91de0db10a5705811eba25e45e598fb2faef9057a1fa"
+  },
+  {
+    "path": "enhanced-work/upstream/module/dj_today_perfered.js",
+    "source": "local",
+    "sha256": "10c9a00db132c0765a5798b5adab129639151071a0d47a5a888b2954c7fc1143"
+  },
+  {
+    "path": "enhanced-work/upstream/module/dj_toplist.js",
+    "source": "local",
+    "sha256": "0960dae92165a20d4feff0956097243c5e296041e3111cccd0dc0d102bdb8523"
+  },
+  {
+    "path": "enhanced-work/upstream/module/dj_toplist_hours.js",
+    "source": "local",
+    "sha256": "d017899db9ee3f157b06b86a29cd3f03eca18b95b8671787dc193ba9fdeba491"
+  },
+  {
+    "path": "enhanced-work/upstream/module/dj_toplist_newcomer.js",
+    "source": "local",
+    "sha256": "61a98a4228fb9f463bfe32af5b1b283a515cc44f0af74d3f793aca6e451cf1e9"
+  },
+  {
+    "path": "enhanced-work/upstream/module/dj_toplist_pay.js",
+    "source": "local",
+    "sha256": "253ac327546c8001e7dca55124c38f87188cbb405599425a5ebbcae392ee0df1"
+  },
+  {
+    "path": "enhanced-work/upstream/module/dj_toplist_popular.js",
+    "source": "local",
+    "sha256": "b9f996fcf46f840e0f8eb31a1677b9299e7484b747d677f4a2df2b9ac6bff249"
+  },
+  {
+    "path": "enhanced-work/upstream/module/eapi_decrypt.js",
+    "source": "local",
+    "sha256": "a1923294beb2496d800f4a2fce47c830d6464ff4528e23ecbdb0d1a3110c89a5"
+  },
+  {
+    "path": "enhanced-work/upstream/module/event.js",
+    "source": "local",
+    "sha256": "7a0b383fbcc246b1c9454ee17e922086a0d9b2b13ae1e0c615e41b95c1ee3e02"
+  },
+  {
+    "path": "enhanced-work/upstream/module/event_del.js",
+    "source": "local",
+    "sha256": "65489b835ab2e2c985959e775a921458e18fb48da12fce092f73c2725ac8a4c8"
+  },
+  {
+    "path": "enhanced-work/upstream/module/event_forward.js",
+    "source": "local",
+    "sha256": "5f6744ad00b7ff114a4861c776efe83803781f31a15b9d7910923066526c960f"
+  },
+  {
+    "path": "enhanced-work/upstream/module/event_privacy.js",
+    "source": "local",
+    "sha256": "550059f3473b84967d6d40093f38fd12027bafd94b9ec4e0e67e7f2f9f26cd4e"
+  },
+  {
+    "path": "enhanced-work/upstream/module/fanscenter_basicinfo_age_get.js",
+    "source": "local",
+    "sha256": "9ef71a39263c27b7933fbed6295cb701cb55ab2aa3d872786b4d0daecc2c4db5"
+  },
+  {
+    "path": "enhanced-work/upstream/module/fanscenter_basicinfo_gender_get.js",
+    "source": "local",
+    "sha256": "6b31fe8ffc45f353f75e4b39d3a2ad2d05f07f373482b8ab339541c0875a67b4"
+  },
+  {
+    "path": "enhanced-work/upstream/module/fanscenter_basicinfo_province_get.js",
+    "source": "local",
+    "sha256": "2fbfc0b62fc84adc565e6519881872c64db947974313d3f557c2c766d7dd9039"
+  },
+  {
+    "path": "enhanced-work/upstream/module/fanscenter_overview_get.js",
+    "source": "local",
+    "sha256": "b749a87ae916d08981b1f150fbfd20b3c9b4223f00ee4764ad2d447cc88a7ad1"
+  },
+  {
+    "path": "enhanced-work/upstream/module/fanscenter_trend_list.js",
+    "source": "local",
+    "sha256": "9a71d1f9ee5a6c80bd60cb590318ba87bed8ca5bf7bf0360292775c00c6a1ba0"
+  },
+  {
+    "path": "enhanced-work/upstream/module/fans_group_detail.js",
+    "source": "local",
+    "sha256": "cd6eba9be9528a0ced20677c979664bf6c684c1a8726fac044d4122aaa7608c8"
+  },
+  {
+    "path": "enhanced-work/upstream/module/fans_group_feed_recommend.js",
+    "source": "local",
+    "sha256": "def50fb0faf9b777e8883fe7ba2f34834eaed868ee418bde90ebddec334536ab"
+  },
+  {
+    "path": "enhanced-work/upstream/module/fans_group_user_groups.js",
+    "source": "local",
+    "sha256": "1c3c7a9ce947e2eee8fa69bdec9ca36ad057dd62c320414954a635f7e24576d1"
+  },
+  {
+    "path": "enhanced-work/upstream/module/fans_group_user_group_detail.js",
+    "source": "local",
+    "sha256": "c3dbcb82d7ac9f49297611b2ddb1b7606c45a48c7a93d4b6c89496a7b1b9d30b"
+  },
+  {
+    "path": "enhanced-work/upstream/module/fm_trash.js",
+    "source": "local",
+    "sha256": "38e183c952311259410ebe08ee5c07529f1e5bf7f3a2d7a1785bf71ccc2bb299"
+  },
+  {
+    "path": "enhanced-work/upstream/module/follow.js",
+    "source": "local",
+    "sha256": "0b4a55fb6ee44718df68c030f1d695a9aac34d872c34598da2e6390ee61dceca"
+  },
+  {
+    "path": "enhanced-work/upstream/module/get_userids.js",
+    "source": "local",
+    "sha256": "e7751b89c7a01faae90183be76482fbdd4a86bbf1a2d3cf658cb8688079ccd4e"
+  },
+  {
+    "path": "enhanced-work/upstream/module/history_recommend_songs.js",
+    "source": "local",
+    "sha256": "65e801e29d07bcee1dd68f1d28d64bb8b8affb72b68f6bee34781b0bdd2c9939"
+  },
+  {
+    "path": "enhanced-work/upstream/module/history_recommend_songs_detail.js",
+    "source": "local",
+    "sha256": "75c997da1ae4c02a4505a63e436cdad1ed24db107cdea9c905bf8bd1823f481b"
+  },
+  {
+    "path": "enhanced-work/upstream/module/homepage_block_page.js",
+    "source": "local",
+    "sha256": "b37f377001f3e00c7b8b3f33252f0e4ee665894fcb16a39d0ef40ae670ac2694"
+  },
+  {
+    "path": "enhanced-work/upstream/module/homepage_dragon_ball.js",
+    "source": "local",
+    "sha256": "04a83c84e0f618aaa3d21cd1a43db369a063c4b27353e7322f57609c2bb65d83"
+  },
+  {
+    "path": "enhanced-work/upstream/module/hot_topic.js",
+    "source": "local",
+    "sha256": "4661fabe7faf76c32ba3534889c1964123035cecf4c299146459058a4e04ea32"
+  },
+  {
+    "path": "enhanced-work/upstream/module/hug_comment.js",
+    "source": "local",
+    "sha256": "9b57787aa707d13b5aaad725f229ec1edb72106fffeca0b5ad193aeaebb88c56"
+  },
+  {
+    "path": "enhanced-work/upstream/module/inner_version.js",
+    "source": "local",
+    "sha256": "a046cb42d1d6099da72b6984df3dae12730be9f1eca77a076c694c48c85bc573"
+  },
+  {
+    "path": "enhanced-work/upstream/module/lbs_city_code.js",
+    "source": "local",
+    "sha256": "58d80bbb4531d45f6999179f09d3e763a89a3f5a9b0fd39eef4000d4b97d88d3"
+  },
+  {
+    "path": "enhanced-work/upstream/module/like.js",
+    "source": "local",
+    "sha256": "475a4f8880ce2fac8c5521533b6e93c045657fe783be2de4bb104bb3de5043d4"
+  },
+  {
+    "path": "enhanced-work/upstream/module/likelist.js",
+    "source": "local",
+    "sha256": "127011717cdf38e00d5e5ec83b191ccd73e6e7a05171fa618c33d27532b582c9"
+  },
+  {
+    "path": "enhanced-work/upstream/module/like_v1.js",
+    "source": "local",
+    "sha256": "b3aad5987f3e94a9c83eb34699161998db1bb0d02bea5af822dc2c5eda398ed5"
+  },
+  {
+    "path": "enhanced-work/upstream/module/listentogether_accept.js",
+    "source": "local",
+    "sha256": "42c65502c7e64e2e296127601bee768d0ea66aef158b0f6799b6e130727967da"
+  },
+  {
+    "path": "enhanced-work/upstream/module/listentogether_end.js",
+    "source": "local",
+    "sha256": "5133259b2e8deb4a2d8c6c493a9c7d1c7b2b5b1a1fcef180bfa94cac88af12af"
+  },
+  {
+    "path": "enhanced-work/upstream/module/listentogether_heatbeat.js",
+    "source": "local",
+    "sha256": "20e0dd27fdeab3df19551786f05271c7b2a583f874c2e57a762ebe8c46941449"
+  },
+  {
+    "path": "enhanced-work/upstream/module/listentogether_play_command.js",
+    "source": "local",
+    "sha256": "cf5dbb2478ae0934153aa9ad69a73c53948167dc7fb36d9499e1491240cd4adc"
+  },
+  {
+    "path": "enhanced-work/upstream/module/listentogether_room_check.js",
+    "source": "local",
+    "sha256": "c9248f95a264e56307b7943f7196358a7502b1e23b92955de44dfde0a6dfe43e"
+  },
+  {
+    "path": "enhanced-work/upstream/module/listentogether_room_create.js",
+    "source": "local",
+    "sha256": "b85d8955bcb228026e3c06c90ad868d40698ea7832d432b48807e541896c2ac4"
+  },
+  {
+    "path": "enhanced-work/upstream/module/listentogether_status.js",
+    "source": "local",
+    "sha256": "15a63a5f78c2167fbf0c5ecde9462a2ea1247854efc4b4617b8ea10f334561b7"
+  },
+  {
+    "path": "enhanced-work/upstream/module/listentogether_sync_list_command.js",
+    "source": "local",
+    "sha256": "ce587ebd8434fb866ea6cd615ec36218b1be7182808c4b1fdb4fe072e0c28cea"
+  },
+  {
+    "path": "enhanced-work/upstream/module/listentogether_sync_playlist_get.js",
+    "source": "local",
+    "sha256": "a06b46507adf936da6915d3d7334b2916dd5f7b57105ad74d06386558915dfe8"
+  },
+  {
+    "path": "enhanced-work/upstream/module/listen_data_realtime_report.js",
+    "source": "local",
+    "sha256": "b79675c72a5948c40d47e5bce47c89c9474d37986bcd60956dc1ec312e2db1d7"
+  },
+  {
+    "path": "enhanced-work/upstream/module/listen_data_report.js",
+    "source": "local",
+    "sha256": "7b18ea7a4d33dce4ea97226891f6c298862adc6727b69494c39fbb45452a5619"
+  },
+  {
+    "path": "enhanced-work/upstream/module/listen_data_song_play_rank.js",
+    "source": "local",
+    "sha256": "0e657ac46676f813ba447844206a0cb925e3af26dd5c015ba22765d436f7e4b6"
+  },
+  {
+    "path": "enhanced-work/upstream/module/listen_data_today_song.js",
+    "source": "local",
+    "sha256": "2b5a0fb992f62ecf4f835d89e73141ca2d2a4749d103efaa26b84a1ddd766816"
+  },
+  {
+    "path": "enhanced-work/upstream/module/listen_data_total.js",
+    "source": "local",
+    "sha256": "fdb410ea9e032770f4e77e159b8f714ad0d58abf8cbe278120749f351642edd9"
+  },
+  {
+    "path": "enhanced-work/upstream/module/listen_data_year_report.js",
+    "source": "local",
+    "sha256": "7c6657f8a51d7ab88a6b19c3e4bb4f8649adaecafc4dfb6de790f7099559a782"
+  },
+  {
+    "path": "enhanced-work/upstream/module/login.js",
+    "source": "local",
+    "sha256": "8067f802442f32444715cf2892ddfbbf3cbb9edce0d26b8c24def42697db2851"
+  },
+  {
+    "path": "enhanced-work/upstream/module/login_cellphone.js",
+    "source": "local",
+    "sha256": "af02f632dfcd984c178cd458ee80550693cf916390b340f04dea3d73de486989"
+  },
+  {
+    "path": "enhanced-work/upstream/module/login_qr_check.js",
+    "source": "local",
+    "sha256": "0b6ced28e872d61882955010b8ca17d0037d8df352d757ced60980893002d1e0"
+  },
+  {
+    "path": "enhanced-work/upstream/module/login_qr_create.js",
+    "source": "local",
+    "sha256": "a3c3758e782617e9f3d8538f95c95d4bb1146ddc7636217d2a255b885eb5d5b4"
+  },
+  {
+    "path": "enhanced-work/upstream/module/login_qr_key.js",
+    "source": "local",
+    "sha256": "7065aecd94a73a73231e154b6d4086b93866d580a17bd0cddd009d9679f863aa"
+  },
+  {
+    "path": "enhanced-work/upstream/module/login_refresh.js",
+    "source": "local",
+    "sha256": "749d9c08ed2d2961435a79c5adfd29cb6d64f9f9f09b160a4ac54b22cf597d05"
+  },
+  {
+    "path": "enhanced-work/upstream/module/login_status.js",
+    "source": "local",
+    "sha256": "9f69e7bc09e8f7db393b16741b724b72ca8dc6d480e9e76b93e4250f59eb65ff"
+  },
+  {
+    "path": "enhanced-work/upstream/module/logout.js",
+    "source": "local",
+    "sha256": "1a7ed147663b99427afdb6f93ea6e2f2a9fd66aba01f4fad071e05ad911fda70"
+  },
+  {
+    "path": "enhanced-work/upstream/module/lyric.js",
+    "source": "local",
+    "sha256": "f81c151ac74abce8fc1dd9e520d820fa993f59487b46255840c3fb80c474ee91"
+  },
+  {
+    "path": "enhanced-work/upstream/module/lyric_new.js",
+    "source": "local",
+    "sha256": "08a3613292d69ff8cb16b5b650543fc1465464488f97f1732b7e436bfc53ffd3"
+  },
+  {
+    "path": "enhanced-work/upstream/module/middle_play_do_lottery.js",
+    "source": "local",
+    "sha256": "938e17fb52f158a3d6548345d49f46284adaa691c4001c38c839662fe5bfe41c"
+  },
+  {
+    "path": "enhanced-work/upstream/module/middle_play_lottery_remain_chance.js",
+    "source": "local",
+    "sha256": "48dc885db8f4074c1e17ad27b681f29718264b393b6ac30f64f4786b29b0156c"
+  },
+  {
+    "path": "enhanced-work/upstream/module/mlog_music_rcmd.js",
+    "source": "local",
+    "sha256": "5ea392fb2af00eed0ea29fc1876af33646e2e631268f816b195f59736925b5b5"
+  },
+  {
+    "path": "enhanced-work/upstream/module/mlog_to_video.js",
+    "source": "local",
+    "sha256": "9f286e8850e56301659fd566663d08de4292f18818a12b31604a6781e7b7808b"
+  },
+  {
+    "path": "enhanced-work/upstream/module/mlog_url.js",
+    "source": "local",
+    "sha256": "b71476588326219dbedf0504a14348181bcb5546016d654af9629103b5322745"
+  },
+  {
+    "path": "enhanced-work/upstream/module/msg_comments.js",
+    "source": "local",
+    "sha256": "d00cc0bcb1f34e9e72525e2e3b1f5496106325fe18c6c5277047ae2e8410a010"
+  },
+  {
+    "path": "enhanced-work/upstream/module/msg_forwards.js",
+    "source": "local",
+    "sha256": "efa69704f32ffc83f86a6321eb0f5bfc398b6a4af53e9ad2639bf25d89dc9190"
+  },
+  {
+    "path": "enhanced-work/upstream/module/msg_notices.js",
+    "source": "local",
+    "sha256": "c016fe1512c2b9981dd2ea5a0ceebae29b87bd8d5f10dc5b3d23edc5d68adab6"
+  },
+  {
+    "path": "enhanced-work/upstream/module/msg_private.js",
+    "source": "local",
+    "sha256": "37fc8c8b9fc016d098010a32353ab393e0c3052247ef9ec416139215b96778ae"
+  },
+  {
+    "path": "enhanced-work/upstream/module/msg_private_history.js",
+    "source": "local",
+    "sha256": "c41dc3f06e9791cf4fc34e2d0d09149c266c888d51d5a6f83a9935c9d9cab5aa"
+  },
+  {
+    "path": "enhanced-work/upstream/module/msg_recentcontact.js",
+    "source": "local",
+    "sha256": "6347e4eecdbb2f64849bd8d90d481991be1cffcb5c9fd0588061ef2745769de5"
+  },
+  {
+    "path": "enhanced-work/upstream/module/musician_cloudbean.js",
+    "source": "local",
+    "sha256": "f72e6d855e6a625783729f6377dc86e5dca88116e7fbf21f792aaf48c58b1fa0"
+  },
+  {
+    "path": "enhanced-work/upstream/module/musician_cloudbean_obtain.js",
+    "source": "local",
+    "sha256": "b4f3d0ca3c6a45cee4b189c68b18d8bde3c747d25fdb2ada4ad9f93b66d5bf9c"
+  },
+  {
+    "path": "enhanced-work/upstream/module/musician_data_overview.js",
+    "source": "local",
+    "sha256": "482b2d26083d5bcba42885ebb7786db0b43cde05d5883aaa36d3eb8a4e3b308d"
+  },
+  {
+    "path": "enhanced-work/upstream/module/musician_play_trend.js",
+    "source": "local",
+    "sha256": "b426e5ef1be79a32fd168eafb75cd017f25088bd4a67c21e1535596386930f8f"
+  },
+  {
+    "path": "enhanced-work/upstream/module/musician_sign.js",
+    "source": "local",
+    "sha256": "510c8948ae97d8d82e222652d90b3c6cf71fee5f56a19c1a392a4b07e9cbf982"
+  },
+  {
+    "path": "enhanced-work/upstream/module/musician_tasks.js",
+    "source": "local",
+    "sha256": "dca0a1a2fb3e77abdc496c0449b3c64e1217c718de95e21fa02c697305f5d74b"
+  },
+  {
+    "path": "enhanced-work/upstream/module/musician_tasks_new.js",
+    "source": "local",
+    "sha256": "c60593f78a8f9a8dcfc258190d7b8ec9bfadc4c17c47ddf14f3d2d12b8b6d7a7"
+  },
+  {
+    "path": "enhanced-work/upstream/module/musician_vip_tasks.js",
+    "source": "local",
+    "sha256": "b3f6312f0421a45973b2784b2bc3b8488723c5bf908fb599b4a0657ed7d65191"
+  },
+  {
+    "path": "enhanced-work/upstream/module/music_first_listen_info.js",
+    "source": "local",
+    "sha256": "d2e05b532cee7b618488206b4f20357babd09ba8e3dc1463ed2e0923fc12bbbc"
+  },
+  {
+    "path": "enhanced-work/upstream/module/mv_all.js",
+    "source": "local",
+    "sha256": "275b1ce9acfacbb4f7a43af9e5d34014f39b8e347e116ee3e0913147f1c1a39e"
+  },
+  {
+    "path": "enhanced-work/upstream/module/mv_detail.js",
+    "source": "local",
+    "sha256": "9e96572304d32777e09a1f966bc69ab075e8e752507000713a452f5749115e7f"
+  },
+  {
+    "path": "enhanced-work/upstream/module/mv_detail_info.js",
+    "source": "local",
+    "sha256": "a0ae7f5c1f36589e00ddf9010239e279133ce2d8c43990f0f69fe122c281ff55"
+  },
+  {
+    "path": "enhanced-work/upstream/module/mv_exclusive_rcmd.js",
+    "source": "local",
+    "sha256": "4e61664117f508e38b0b3d69c550e9eb22b1a51a2ddf7802e0d241892d0b443b"
+  },
+  {
+    "path": "enhanced-work/upstream/module/mv_first.js",
+    "source": "local",
+    "sha256": "f369038718d6fabd56653b6c8a69b11367f3e5325a7cf78c6d918dc5a81bf9cf"
+  },
+  {
+    "path": "enhanced-work/upstream/module/mv_sub.js",
+    "source": "local",
+    "sha256": "0a24f0a3edc3d72764e4a575706cd85e12eb9d6a9dfed9778f39acceac829b27"
+  },
+  {
+    "path": "enhanced-work/upstream/module/mv_sublist.js",
+    "source": "local",
+    "sha256": "af6e39f05e5e6296a555332d12aec2c845a539229f6ca21738a3f413b29b5bf0"
+  },
+  {
+    "path": "enhanced-work/upstream/module/mv_url.js",
+    "source": "local",
+    "sha256": "fa5dcad8d1a6323bea8f6fa8841508d4f089c3a60ed52741289106201b74386b"
+  },
+  {
+    "path": "enhanced-work/upstream/module/nickname_check.js",
+    "source": "local",
+    "sha256": "85faa42404415bb445283be0b99dd9a311f3908a71358e3708ba06464084bb79"
+  },
+  {
+    "path": "enhanced-work/upstream/module/personalized.js",
+    "source": "local",
+    "sha256": "9c272a44dad27d0f18cbb2d169de58b03bf8f2ad3ed8e9cd336a58273c0ec0ec"
+  },
+  {
+    "path": "enhanced-work/upstream/module/personalized_djprogram.js",
+    "source": "local",
+    "sha256": "9830c3cde5bd943ea2a6b01739c69c4943b2387b7d25261f3afa8e1fab330d4b"
+  },
+  {
+    "path": "enhanced-work/upstream/module/personalized_mv.js",
+    "source": "local",
+    "sha256": "3b1be3daf1d23c9f40d59bbef1457b180ca2776ec8353a0073a71e64bc0ddf30"
+  },
+  {
+    "path": "enhanced-work/upstream/module/personalized_newsong.js",
+    "source": "local",
+    "sha256": "45ff8ae4cdd407852a88726fc82bc85a2b76a6efd8956eb0526c2aeb9b7e839f"
+  },
+  {
+    "path": "enhanced-work/upstream/module/personalized_privatecontent.js",
+    "source": "local",
+    "sha256": "481c4089eb012edc8eccd4c7f1f2b5e5c29ec09f155309dbee9f66a1d3da239d"
+  },
+  {
+    "path": "enhanced-work/upstream/module/personalized_privatecontent_list.js",
+    "source": "local",
+    "sha256": "148632917a44b7404c9fb1974eaeba9cea83e641f2eda757639ecfb9ea3e4a5e"
+  },
+  {
+    "path": "enhanced-work/upstream/module/personal_fm.js",
+    "source": "local",
+    "sha256": "9d8ff490dd1dc42c209748ce59b678a5d22de73a7f40864aff28332da93e3e4d"
+  },
+  {
+    "path": "enhanced-work/upstream/module/personal_fm_mode.js",
+    "source": "local",
+    "sha256": "a47988091edc1da3054905184db044cab6fc7cd4f3ab2a397326d7ae7d0bfb46"
+  },
+  {
+    "path": "enhanced-work/upstream/module/playlist_category_list.js",
+    "source": "local",
+    "sha256": "94bb5f409186b38b112515817c0951cf393d703254754e33963b2a1d462d9a58"
+  },
+  {
+    "path": "enhanced-work/upstream/module/playlist_catlist.js",
+    "source": "local",
+    "sha256": "b326a7bb7502155c745852deb1515defa30e6d238076508e1d46462788d55171"
+  },
+  {
+    "path": "enhanced-work/upstream/module/playlist_cover_update.js",
+    "source": "local",
+    "sha256": "8fdbcb9b0afb784207a71ac2bd28dbeff71eef3511b61f5c92a1b4ce3f96e0c2"
+  },
+  {
+    "path": "enhanced-work/upstream/module/playlist_create.js",
+    "source": "local",
+    "sha256": "6b4ed3828000e600e2ef301e03f7e8c8c032f5a97f497e08e01c5dcc0852190e"
+  },
+  {
+    "path": "enhanced-work/upstream/module/playlist_delete.js",
+    "source": "local",
+    "sha256": "9641144cabb2666c4cc9bf7f07a2d2dc8dbc1f218407aa8eee4337909643a1b4"
+  },
+  {
+    "path": "enhanced-work/upstream/module/playlist_desc_update.js",
+    "source": "local",
+    "sha256": "a2e3a2b56991a7ef33bf26d6da5d39716e05cadf32fe7e46a6c80c8521c15791"
+  },
+  {
+    "path": "enhanced-work/upstream/module/playlist_detail.js",
+    "source": "local",
+    "sha256": "24016c435f942e9debd49053cd0d74fa5117f02db8062258583a10ddfe5af6e2"
+  },
+  {
+    "path": "enhanced-work/upstream/module/playlist_detail_dynamic.js",
+    "source": "local",
+    "sha256": "20a21bdd4f3361f45879a7be8df580d6de012c49a7f249f5eba568b7daa9a0d9"
+  },
+  {
+    "path": "enhanced-work/upstream/module/playlist_detail_rcmd_get.js",
+    "source": "local",
+    "sha256": "01c4cf2f25de02ce1108ca0a67e97374f0cb6bdf21eb75640c55b12780f5573c"
+  },
+  {
+    "path": "enhanced-work/upstream/module/playlist_highquality_tags.js",
+    "source": "local",
+    "sha256": "34bee3b87eb5cc1096ff90da3e2cfcb480b8ae27bb28573ee9b991b18ddf373c"
+  },
+  {
+    "path": "enhanced-work/upstream/module/playlist_hot.js",
+    "source": "local",
+    "sha256": "db9e93e334924222d9c57f68b1c4c111117bcc65761a23c5a448c66eb41387d4"
+  },
+  {
+    "path": "enhanced-work/upstream/module/playlist_import_name_task_create.js",
+    "source": "local",
+    "sha256": "37a3c2f919561e2de0a09026f229d9b5b27c4d4b5e1b363b2ef9d547aa55698f"
+  },
+  {
+    "path": "enhanced-work/upstream/module/playlist_import_task_status.js",
+    "source": "local",
+    "sha256": "2a4180521515fd3755354d342b56feb05ee3f5274d714f8f929d170b6fd839f2"
+  },
+  {
+    "path": "enhanced-work/upstream/module/playlist_mylike.js",
+    "source": "local",
+    "sha256": "daec3fa6da187a04411092d321b878a477246221cc68f6ef94955c35bd07614a"
+  },
+  {
+    "path": "enhanced-work/upstream/module/playlist_name_update.js",
+    "source": "local",
+    "sha256": "11a157015641474a2bf06b05f23bc385e8a5ca52356c77cfdd9491bb7747d76c"
+  },
+  {
+    "path": "enhanced-work/upstream/module/playlist_order_update.js",
+    "source": "local",
+    "sha256": "86f94d37e3f29a5c27edbbaf6daf12d438df71fad40759afe3d61e8aba2fe795"
+  },
+  {
+    "path": "enhanced-work/upstream/module/playlist_privacy.js",
+    "source": "local",
+    "sha256": "d9566a21e59463f5abeb8c4a8e93fee154dcd0360a6e7e140d40db728d01ec34"
+  },
+  {
+    "path": "enhanced-work/upstream/module/playlist_subscribe.js",
+    "source": "local",
+    "sha256": "1541d0d2ba4062bf51517c9b4a3d9e95682e701688fa2cc2a93f794858f3a089"
+  },
+  {
+    "path": "enhanced-work/upstream/module/playlist_subscribers.js",
+    "source": "local",
+    "sha256": "aa1d863dab3cd26fcccf8fd1377bb976bb1edcb6b13646a55223dfedb6f72c4e"
+  },
+  {
+    "path": "enhanced-work/upstream/module/playlist_tags_update.js",
+    "source": "local",
+    "sha256": "e546ecc9d8790cdcf463ab9f95590cc9ea83bd645bba010682ad0a34b7e81920"
+  },
+  {
+    "path": "enhanced-work/upstream/module/playlist_tracks.js",
+    "source": "local",
+    "sha256": "882688ccb3053cf93910d1ab8d80ebacb7e89309145191fcee747b4b12714a8c"
+  },
+  {
+    "path": "enhanced-work/upstream/module/playlist_track_add.js",
+    "source": "local",
+    "sha256": "dd4b3ee5a067e28c10695dd32d12e1a92f98d8aa29b73ce71f4442471fca4db5"
+  },
+  {
+    "path": "enhanced-work/upstream/module/playlist_track_all.js",
+    "source": "local",
+    "sha256": "787aecddc2d29e7a0523974ad78e470b6e647b7d0687697d6cdba0565aca2dfe"
+  },
+  {
+    "path": "enhanced-work/upstream/module/playlist_track_delete.js",
+    "source": "local",
+    "sha256": "65228a4d3b1382d48157972c868a5aef99da04731789081aa36bf2627dd6bed1"
+  },
+  {
+    "path": "enhanced-work/upstream/module/playlist_update.js",
+    "source": "local",
+    "sha256": "2a8c95d16871a824a9b89beb83fb18a1a46d3e94f412f80f337f74f16394afe7"
+  },
+  {
+    "path": "enhanced-work/upstream/module/playlist_update_playcount.js",
+    "source": "local",
+    "sha256": "9fe82dd180498bbe7c5eb1876579183704bcdb452273ed98e7c20ca84943cab2"
+  },
+  {
+    "path": "enhanced-work/upstream/module/playlist_video_recent.js",
+    "source": "local",
+    "sha256": "85292982204afd973a22292dbaeb9146f40369e22b6f2784231a60d990223984"
+  },
+  {
+    "path": "enhanced-work/upstream/module/playmode_intelligence_list.js",
+    "source": "local",
+    "sha256": "c1726b7ca52e45570b774b29faef52aa2f1fd44c8677522f3a4e26087a9e5b1b"
+  },
+  {
+    "path": "enhanced-work/upstream/module/playmode_song_vector.js",
+    "source": "local",
+    "sha256": "2c958ca493d547af0e31e4f59f28c293e80be4b8b26b283ad1011c945e33288a"
+  },
+  {
+    "path": "enhanced-work/upstream/module/pl_count.js",
+    "source": "local",
+    "sha256": "4b664fefa570877d308495bcf9a956bb8cecf3bb48bb8dc41b45b844e709cfa0"
+  },
+  {
+    "path": "enhanced-work/upstream/module/program_recommend.js",
+    "source": "local",
+    "sha256": "50cdb7f2388acaf245c3105f80eb5c1e0304999ecce55272a33451f83edc3649"
+  },
+  {
+    "path": "enhanced-work/upstream/module/radio_sport_get.js",
+    "source": "local",
+    "sha256": "ba2547fe11faa5ea96e939ecd7a2104aebd45252ec9198c412ec3dee0b5a7b6f"
+  },
+  {
+    "path": "enhanced-work/upstream/module/rebind.js",
+    "source": "local",
+    "sha256": "d098850aa294024d2f8a4f0f9accc2621a87e50d767e3bb2738ed98375fad030"
+  },
+  {
+    "path": "enhanced-work/upstream/module/recent_listen_list.js",
+    "source": "local",
+    "sha256": "53a17ed25e291427c0ffa7aaa3c1a47e9ae9c3dc54a2df8f9ad933a1749dffe8"
+  },
+  {
+    "path": "enhanced-work/upstream/module/recommend_category_configs.js",
+    "source": "local",
+    "sha256": "b34719496c9557bf488cb2e79288c5a0cc20fa03b207d1feebd30e0e6b46fef8"
+  },
+  {
+    "path": "enhanced-work/upstream/module/recommend_category_set.js",
+    "source": "local",
+    "sha256": "725ee28b35f6f00b118f383d917220460cd12fd7c0cc9de4578a8cc58fde07f9"
+  },
+  {
+    "path": "enhanced-work/upstream/module/recommend_category_songs.js",
+    "source": "local",
+    "sha256": "982f283bf13c9edbc713125d10ca412db61d60c404bf237bd21d087b6e9d50e9"
+  },
+  {
+    "path": "enhanced-work/upstream/module/recommend_resource.js",
+    "source": "local",
+    "sha256": "c60687445d968c85cd3b62a71964ddb731bd4b73ce682d3e30adc4dffcc59df8"
+  },
+  {
+    "path": "enhanced-work/upstream/module/recommend_songs.js",
+    "source": "local",
+    "sha256": "2a09b5ca8f0609c4d0efcac5c10ef49e6d457361ce3134b04f75b0e09edd35b2"
+  },
+  {
+    "path": "enhanced-work/upstream/module/recommend_songs_dislike.js",
+    "source": "local",
+    "sha256": "59fe44e57718ccb14c4be0c28d2b25922f5ac184a8be3b7d980fccaf1c135248"
+  },
+  {
+    "path": "enhanced-work/upstream/module/recommend_songs_v1.js",
+    "source": "local",
+    "sha256": "e1cc3204313f6bec5587e0d8230cfc77f5f691680965a5cab7657592e1ed2ef3"
+  },
+  {
+    "path": "enhanced-work/upstream/module/record_recent_album.js",
+    "source": "local",
+    "sha256": "bd915973ff7219f2eb9bb1296dff59c5232aa6493e0a194813a2f36fc613a80f"
+  },
+  {
+    "path": "enhanced-work/upstream/module/record_recent_dj.js",
+    "source": "local",
+    "sha256": "8f259e4958d95f069e16f982f8f335422f1ffee6deb838abffb2e0bab75c15ab"
+  },
+  {
+    "path": "enhanced-work/upstream/module/record_recent_playlist.js",
+    "source": "local",
+    "sha256": "f800cccfdafa6f170fb0c5554d526174e74790bff8f3e14791119111da66a9e7"
+  },
+  {
+    "path": "enhanced-work/upstream/module/record_recent_song.js",
+    "source": "local",
+    "sha256": "93b65c0d5bf6c9d912ce3c6d5da79f8d5168b3247473b7c0ddb54bbc8638c6db"
+  },
+  {
+    "path": "enhanced-work/upstream/module/record_recent_video.js",
+    "source": "local",
+    "sha256": "85686559b2ea654f1fd2c88c5ad4df1ed99be8cd22c12621a1fbd2f866fbd606"
+  },
+  {
+    "path": "enhanced-work/upstream/module/record_recent_voice.js",
+    "source": "local",
+    "sha256": "bd9584ca4427177615c01815adb4010dee99d06c083e23f062f07722c9bba8a7"
+  },
+  {
+    "path": "enhanced-work/upstream/module/register_anonimous.js",
+    "source": "local",
+    "sha256": "a3211a71bf02bdee0bf56e85c95347485b4898abaf46e1d70c4cfc22bb3248a7"
+  },
+  {
+    "path": "enhanced-work/upstream/module/register_cellphone.js",
+    "source": "local",
+    "sha256": "464cd21bd75a7164cda565d9c9c3b1c4aff36c58f6034e209520c25748843e6a"
+  },
+  {
+    "path": "enhanced-work/upstream/module/register_checktoken_v2.js",
+    "source": "local",
+    "sha256": "375c690375c7e1da4bc162073331c839ddec4e6463696cd26912b71504b58056"
+  },
+  {
+    "path": "enhanced-work/upstream/module/register_checktoken_v3.js",
+    "source": "local",
+    "sha256": "73c116e5c4b038f1cf59b02e5bb6af9ac72abd3c19066ffc56c34bfdb7cba761"
+  },
+  {
+    "path": "enhanced-work/upstream/module/register_neapikey.js",
+    "source": "local",
+    "sha256": "31a3af1a5b85a718b2e60253c7ca8cbb0df94bbba6f8c078f8bc7a22d3b3e6d9"
+  },
+  {
+    "path": "enhanced-work/upstream/module/register_xeapikey.js",
+    "source": "local",
+    "sha256": "603877347b416253497a7f52433ad3c7c142b4ab05abcbfc046067126beb7cd4"
+  },
+  {
+    "path": "enhanced-work/upstream/module/related_allvideo.js",
+    "source": "local",
+    "sha256": "d475e84f6e452fcde2f814786081758346d1bf45330c346e91272603f14a81d2"
+  },
+  {
+    "path": "enhanced-work/upstream/module/related_playlist.js",
+    "source": "local",
+    "sha256": "a1f3330d0618661f83954be9932a7c615d207daeb90815cd047b3d248aa0d92e"
+  },
+  {
+    "path": "enhanced-work/upstream/module/relay_play_state_submit.js",
+    "source": "local",
+    "sha256": "983b6f568330b5a9cd118ea077c397db2a11d4d86ce7a5ab68d682d65fbf30f3"
+  },
+  {
+    "path": "enhanced-work/upstream/module/rep_ugc_activity_collect.js",
+    "source": "local",
+    "sha256": "30f698936217437c47d1421c17cf9fe4ad48382ad810848aa633bfcd8cb81e9a"
+  },
+  {
+    "path": "enhanced-work/upstream/module/rep_ugc_activity_get.js",
+    "source": "local",
+    "sha256": "c323027e7229a908421bdd212bf66b72817d52c132df3f305d37b5c0f1973a9b"
+  },
+  {
+    "path": "enhanced-work/upstream/module/rep_ugc_exam_info_get.js",
+    "source": "local",
+    "sha256": "3fde66ad939e9b5629622fccf10a4442d08003c5744098ab38446ccbd7f56f82"
+  },
+  {
+    "path": "enhanced-work/upstream/module/rep_ugc_exam_question_single_get.js",
+    "source": "local",
+    "sha256": "0f36470081e35bc2445b39280da470f311390b6ee1930967df53c2c30309dc37"
+  },
+  {
+    "path": "enhanced-work/upstream/module/rep_ugc_exam_result_get.js",
+    "source": "local",
+    "sha256": "045e91dc9b4118a5488a45faac90ee92dff6e62ba30b265bda91841b56ca0b36"
+  },
+  {
+    "path": "enhanced-work/upstream/module/rep_ugc_exam_start.js",
+    "source": "local",
+    "sha256": "5ff78a940572fc05806d73e7232cfd7bd9f5e0a02f295d49c2f8b7246a39147a"
+  },
+  {
+    "path": "enhanced-work/upstream/module/rep_ugc_exam_submit.js",
+    "source": "local",
+    "sha256": "d736021cdb7ba27e50001759feaf2114b5d2d39a8f980a34977870a561eecb0d"
+  },
+  {
+    "path": "enhanced-work/upstream/module/rep_ugc_user_collect-vip.js",
+    "source": "local",
+    "sha256": "8f960d2ee3a74bf97fed7a830034de0ea8cb2a39178987a3cc1c322137707aad"
+  },
+  {
+    "path": "enhanced-work/upstream/module/rep_ugc_user_get.js",
+    "source": "local",
+    "sha256": "f629141fbf02384406d11451745db1a46c3cfbe74497057d9017bbea063a74be"
+  },
+  {
+    "path": "enhanced-work/upstream/module/rep_ugc_user_sign.js",
+    "source": "local",
+    "sha256": "a403eed12651059242c249c0b5fcdaf741f19aaf6430700ab56a01f5a6dcd084"
+  },
+  {
+    "path": "enhanced-work/upstream/module/rep_ugc_user_vip.js",
+    "source": "local",
+    "sha256": "938652756cc384a8e3ac48bc75959ad720e9d12c37ce8ac9d263251c944f12f0"
+  },
+  {
+    "path": "enhanced-work/upstream/module/resource_like.js",
+    "source": "local",
+    "sha256": "01d139a5fb7b241aa1e1f08efdf1a60f0415289d393a6ecadd7e6f62b062f823"
+  },
+  {
+    "path": "enhanced-work/upstream/module/sati_resource_list.js",
+    "source": "local",
+    "sha256": "9483ca53abd6eefe0ce397ec659226f1b9a0e20e9c4a34b021d7bc95c06318ae"
+  },
+  {
+    "path": "enhanced-work/upstream/module/sati_resource_list_more.js",
+    "source": "local",
+    "sha256": "b8b8e76a7013c5e5ef217cfd001d7ed431252847329a414716248a765708082a"
+  },
+  {
+    "path": "enhanced-work/upstream/module/sati_resource_sub.js",
+    "source": "local",
+    "sha256": "7911c864a1d1a8fa266ec9d265696ea6e5a145c92ea9ef4b4bd7e3fbe245d722"
+  },
+  {
+    "path": "enhanced-work/upstream/module/sati_resource_sub_list.js",
+    "source": "local",
+    "sha256": "598ec0687559fd1d5e77f956915c3f2879dc8363036bd2d1e4e939db395e7fb3"
+  },
+  {
+    "path": "enhanced-work/upstream/module/sati_tag_list.js",
+    "source": "local",
+    "sha256": "cffdcbbe043a04052b49bb690e715601931738f73840f53797d4eb9e84d962dd"
+  },
+  {
+    "path": "enhanced-work/upstream/module/sati_timescene_resources_get.js",
+    "source": "local",
+    "sha256": "fb5773068ad8a98af7e2399b0f6eb165b0e6df7ee753ede9f0c21447219c352d"
+  },
+  {
+    "path": "enhanced-work/upstream/module/scrobble.js",
+    "source": "local",
+    "sha256": "55335d1aad3eac75aedf71d0556c1c26cd04a5ad81c792ef4df73709d14d575e"
+  },
+  {
+    "path": "enhanced-work/upstream/module/scrobble_v1.js",
+    "source": "local",
+    "sha256": "6f680aa4fe637a51868fde0fa80e92819f895aa7022e1b479c34ed149b818509"
+  },
+  {
+    "path": "enhanced-work/upstream/module/search.js",
+    "source": "local",
+    "sha256": "0272ab7a5620253eefc80708f6116876e8ae0c3745d1028a0062d71d8f689bf4"
+  },
+  {
+    "path": "enhanced-work/upstream/module/search_default.js",
+    "source": "local",
+    "sha256": "a65dfd804593330f54cb22f057c4c16d6f9ac78f4372d1de19d2bf2294e169eb"
+  },
+  {
+    "path": "enhanced-work/upstream/module/search_hot.js",
+    "source": "local",
+    "sha256": "ea366a190326a52a7e0199ab63a03db4210bbaf3658b245b85c78f0869b857b5"
+  },
+  {
+    "path": "enhanced-work/upstream/module/search_hot_detail.js",
+    "source": "local",
+    "sha256": "025969627c943d13d89e8fa69a8552fd447534155757e4d874837789d0c97632"
+  },
+  {
+    "path": "enhanced-work/upstream/module/search_match.js",
+    "source": "local",
+    "sha256": "690e0b7a2eefc30651ec2bbd17a4ba032230d74e3f5ef763909bf16f7e146ebf"
+  },
+  {
+    "path": "enhanced-work/upstream/module/search_multimatch.js",
+    "source": "local",
+    "sha256": "a37c892438f8c7b159339a6be9992f274a5c8a1c11025e2c98c81017f06e4f02"
+  },
+  {
+    "path": "enhanced-work/upstream/module/search_suggest.js",
+    "source": "local",
+    "sha256": "d400e46560aaed24d85b02d3d2d192d9a1f10b2b00dcb7a230dd008d39da371b"
+  },
+  {
+    "path": "enhanced-work/upstream/module/search_suggest_pc.js",
+    "source": "local",
+    "sha256": "919626d6e359833e5afe864567763ba326b44c9fef17b45c5deb7f1d0fb30cdc"
+  },
+  {
+    "path": "enhanced-work/upstream/module/send_album.js",
+    "source": "local",
+    "sha256": "f1b6fa34580dd33251ef16bb34607fd90787e8aebd3d1c586252e0c648ed56aa"
+  },
+  {
+    "path": "enhanced-work/upstream/module/send_playlist.js",
+    "source": "local",
+    "sha256": "ebb12c1ae9d883ca0ad45a56c7fc71e3953d359d0a75e13467004d2f5b8f08f5"
+  },
+  {
+    "path": "enhanced-work/upstream/module/send_song.js",
+    "source": "local",
+    "sha256": "51f94841576599da996f6ce3cc8459a9511fe43d6f87da06505cdb2c8477d207"
+  },
+  {
+    "path": "enhanced-work/upstream/module/send_text.js",
+    "source": "local",
+    "sha256": "b707cc54efb21caaece73f92cdfad4ae87e28d541348e129d0cb0967792db275"
+  },
+  {
+    "path": "enhanced-work/upstream/module/setting.js",
+    "source": "local",
+    "sha256": "11d617883182b63466b3ebe7120be27b7e61cef50abb835473809200cfc6f9f0"
+  },
+  {
+    "path": "enhanced-work/upstream/module/share_resource.js",
+    "source": "local",
+    "sha256": "6e2f55982fba470e87fe7c456634ff6be8bb3ff4649c8c3995362e4319539aec"
+  },
+  {
+    "path": "enhanced-work/upstream/module/sheet_list.js",
+    "source": "local",
+    "sha256": "adad7d6a64acb88b447d1bddaeebe1fa0a72193d04e24e54d7a4269824ed2f75"
+  },
+  {
+    "path": "enhanced-work/upstream/module/sheet_preview.js",
+    "source": "local",
+    "sha256": "becbce24164a78e1f03bdb97e5efbdaf720c8ddc39847cd70d6f22f154de20a6"
+  },
+  {
+    "path": "enhanced-work/upstream/module/signin_progress.js",
+    "source": "local",
+    "sha256": "b5d89e5598c705121b30507c3952fd9b6122f4c99116ffdeefb2b30072d54fc1"
+  },
+  {
+    "path": "enhanced-work/upstream/module/sign_happy_info.js",
+    "source": "local",
+    "sha256": "c602e961e712774979a0c1c496b39dc7a7dca9aecddf19a26b8661a0360d5ee0"
+  },
+  {
+    "path": "enhanced-work/upstream/module/simi_artist.js",
+    "source": "local",
+    "sha256": "db9f58140f368e5d0eeeb2497894471efc644ac7ad31d2faf90d99ee3934d01d"
+  },
+  {
+    "path": "enhanced-work/upstream/module/simi_mv.js",
+    "source": "local",
+    "sha256": "5237f2b7e8725ea0123c9fad0558a7a36e82f131e793f1e78a8a3ef7555a63c3"
+  },
+  {
+    "path": "enhanced-work/upstream/module/simi_playlist.js",
+    "source": "local",
+    "sha256": "778d3532fb192a092943ba0cb6b80f211826b79a7f001a319638213a4e715368"
+  },
+  {
+    "path": "enhanced-work/upstream/module/simi_song.js",
+    "source": "local",
+    "sha256": "fb69376cdc70a47389af70c7b57d81cebfeb608453382f1e7a51d6dfb749ed95"
+  },
+  {
+    "path": "enhanced-work/upstream/module/simi_user.js",
+    "source": "local",
+    "sha256": "bf2496d62a7d8482b5bc5f49b69c938fd711325dfffbc3414a8b4f418c2623ce"
+  },
+  {
+    "path": "enhanced-work/upstream/module/song_chorus.js",
+    "source": "local",
+    "sha256": "b64973dcd8b76ec886ed7c553aa3239576a1d68dabbe9318a14050d60ba5612c"
+  },
+  {
+    "path": "enhanced-work/upstream/module/song_cloud_download.js",
+    "source": "local",
+    "sha256": "04a4ea5e88c23f8196b9eae48ea68eb3f0f2dc5555be8aed5dc6b1c052a9117f"
+  },
+  {
+    "path": "enhanced-work/upstream/module/song_copyright_rcmd.js",
+    "source": "local",
+    "sha256": "f1beafc26a8ac3da681286c0fbc7d4af3de5000267636e4abac7216446666b62"
+  },
+  {
+    "path": "enhanced-work/upstream/module/song_creators.js",
+    "source": "local",
+    "sha256": "cd6c8fc3963833c287670cb9dbb7b8ef1ba3ca7611e955bc29b66f1788212496"
+  },
+  {
+    "path": "enhanced-work/upstream/module/song_detail.js",
+    "source": "local",
+    "sha256": "a85e79d888667b645301597a8c755fc468d62be0506fa94ca98e551bf4ee58a9"
+  },
+  {
+    "path": "enhanced-work/upstream/module/song_downlist.js",
+    "source": "local",
+    "sha256": "b6a70b41f7ef33f5ba2b09053ca5d31e5a9c5338d03f1c686354df0a1bdc469b"
+  },
+  {
+    "path": "enhanced-work/upstream/module/song_download_url.js",
+    "source": "local",
+    "sha256": "0c9fb7824573bdc91a24c2be31aee8b21e81ec98801177629836a4508d087810"
+  },
+  {
+    "path": "enhanced-work/upstream/module/song_download_url_v1.js",
+    "source": "local",
+    "sha256": "db004d6017d49d5e1adcafd5a67cf951c3236908c494c8feec037b700c984084"
+  },
+  {
+    "path": "enhanced-work/upstream/module/song_dynamic_cover.js",
+    "source": "local",
+    "sha256": "820ea3db6964c99691a2f1b16730b95ce00659f5b6c52ba862b58d87801567d3"
+  },
+  {
+    "path": "enhanced-work/upstream/module/song_like.js",
+    "source": "local",
+    "sha256": "cb281f840d3d95e402c0844cc8fe54a5ecade2267452165ec87921c47c3de55f"
+  },
+  {
+    "path": "enhanced-work/upstream/module/song_like_check.js",
+    "source": "local",
+    "sha256": "bf43aab6c8845310013d28f53b81fef7ca0a843ee17d429b400663d25b6c128e"
+  },
+  {
+    "path": "enhanced-work/upstream/module/song_lyrics_mark.js",
+    "source": "local",
+    "sha256": "a64ccaa9dae08aef053f202233b089e73c102d66255a32c2f91aaa106fc808ce"
+  },
+  {
+    "path": "enhanced-work/upstream/module/song_lyrics_mark_add.js",
+    "source": "local",
+    "sha256": "e51c60baf7f314aa298fe954740420f3ea019f129f956fa284e5cfad74720f68"
+  },
+  {
+    "path": "enhanced-work/upstream/module/song_lyrics_mark_del.js",
+    "source": "local",
+    "sha256": "170cc7b4091fd664b7cb5bb20244218595b6518cce6d84920e994c9150fbc85c"
+  },
+  {
+    "path": "enhanced-work/upstream/module/song_lyrics_mark_user_page.js",
+    "source": "local",
+    "sha256": "5105dce079c47932f17cc46937cb4c07a1760b33733468cd363402e6eb1faa98"
+  },
+  {
+    "path": "enhanced-work/upstream/module/song_monthdownlist.js",
+    "source": "local",
+    "sha256": "88ca0c1cc73a1de365810c343b12fa7b52784567f7ed2acdc72a81624e5fcac0"
+  },
+  {
+    "path": "enhanced-work/upstream/module/song_music_detail.js",
+    "source": "local",
+    "sha256": "1198571f77aaeba37ffa9f1bb932f2cd519dd418fa336c090cd065800855dc82"
+  },
+  {
+    "path": "enhanced-work/upstream/module/song_order_update.js",
+    "source": "local",
+    "sha256": "f93f7892289b65507d86b369a6cd63fb0a00db84060a95902798664862ea778b"
+  },
+  {
+    "path": "enhanced-work/upstream/module/song_purchased.js",
+    "source": "local",
+    "sha256": "d8f3076ada92e0596737aacea1fff40bae033ac58821ca26fa8547b4cc9af7e8"
+  },
+  {
+    "path": "enhanced-work/upstream/module/song_red_count.js",
+    "source": "local",
+    "sha256": "73603929fb3dc0f89d3cc3a2e7134e2a3490eed71fd622966959673559478819"
+  },
+  {
+    "path": "enhanced-work/upstream/module/song_simi_get.js",
+    "source": "local",
+    "sha256": "bc80c07dc487f4c6833eafb41dc32e8974b3be6bdba42df018cb383728e9f5f9"
+  },
+  {
+    "path": "enhanced-work/upstream/module/song_singledownlist.js",
+    "source": "local",
+    "sha256": "d0843059643947efb67f6d04f3638f5184403045c4f2c3bc6edd417c777ab099"
+  },
+  {
+    "path": "enhanced-work/upstream/module/song_url.js",
+    "source": "local",
+    "sha256": "2fe652fccf3d69c1faec41ea8b0a68377eacaa2bfff33f97d77264f2a1c25269"
+  },
+  {
+    "path": "enhanced-work/upstream/module/song_url_match.js",
+    "source": "local",
+    "sha256": "faf08b20732c1e5eb8208917e40e4355c284db14553fc9b8e19d9b434f0874e4"
+  },
+  {
+    "path": "enhanced-work/upstream/module/song_url_ncmget.js",
+    "source": "local",
+    "sha256": "b11777180b30acf2d926023cd4f62be788cebfc0f006ed2a32f7a38b3a81b21d"
+  },
+  {
+    "path": "enhanced-work/upstream/module/song_url_v1.js",
+    "source": "local",
+    "sha256": "623d86b61967dd1f2e1a2facdf1d5cd00850a47a55a09eab74c6d749d081a24f"
+  },
+  {
+    "path": "enhanced-work/upstream/module/song_url_v1_302.js",
+    "source": "local",
+    "sha256": "9600ca2734c63f8f9ba12077442596a8c81bf4afe83ce31515321e6d8b368df1"
+  },
+  {
+    "path": "enhanced-work/upstream/module/song_wiki_info.js",
+    "source": "local",
+    "sha256": "babe2da5b28f401d5d04590adacd6d6ec6ef9ca085d17548392d675585321d3b"
+  },
+  {
+    "path": "enhanced-work/upstream/module/song_wiki_summary.js",
+    "source": "local",
+    "sha256": "bfecfcd2527b94137a39493c25e38d5c6e5bf215c067c1fc96e739a7fed104b0"
+  },
+  {
+    "path": "enhanced-work/upstream/module/starpick_comments_summary.js",
+    "source": "local",
+    "sha256": "ea1bc5b68860507ad8ba6ac6adc89ae568dd8b38a742dc13dba8475d65fb6ae6"
+  },
+  {
+    "path": "enhanced-work/upstream/module/style_album.js",
+    "source": "local",
+    "sha256": "3c2aa47989f035dd89b7adb848b9408e32b59677c02b06459d70813763b42f3b"
+  },
+  {
+    "path": "enhanced-work/upstream/module/style_artist.js",
+    "source": "local",
+    "sha256": "b6862045faa467c703f3f5e91fa22838f3971a163c717ec064e090066bfee28a"
+  },
+  {
+    "path": "enhanced-work/upstream/module/style_detail.js",
+    "source": "local",
+    "sha256": "956b1a55f4f760f6152c1cd31498682e8d03a859d85c4d2257d1703344913fbf"
+  },
+  {
+    "path": "enhanced-work/upstream/module/style_list.js",
+    "source": "local",
+    "sha256": "b095fd9fda5eb2f0f33fa6cbcf67c0cadf059caf903c04b1db28e12b729e2850"
+  },
+  {
+    "path": "enhanced-work/upstream/module/style_playlist.js",
+    "source": "local",
+    "sha256": "83188e28b2067598783929042b60ec815d57916c9963689ffc262d89907dc8b0"
+  },
+  {
+    "path": "enhanced-work/upstream/module/style_preference.js",
+    "source": "local",
+    "sha256": "bd160e5ad8bd0ba8ff1b2b47bdf2e0b74c00da170142994990083fac168eb049"
+  },
+  {
+    "path": "enhanced-work/upstream/module/style_song.js",
+    "source": "local",
+    "sha256": "a22d7fc801929b08dd0f2f08926e6fc1529806b6ea52811b6dd55f99056ab9fe"
+  },
+  {
+    "path": "enhanced-work/upstream/module/summary_annual.js",
+    "source": "local",
+    "sha256": "03214b3cc469a9e9c506670eb0af5fb010c3773cefbe1bdca6d92b1781a7697e"
+  },
+  {
+    "path": "enhanced-work/upstream/module/thinktank_audit_resource_detail.js",
+    "source": "local",
+    "sha256": "ef6c702360265a5629bffa9ee76eaa22875870576fb830d9cea0ee4af794563a"
+  },
+  {
+    "path": "enhanced-work/upstream/module/thinktank_audit_resource_update.js",
+    "source": "local",
+    "sha256": "978995c0af81350875cd97f00ee1568ea9dcd31d5bd3faf7955671143c8502f2"
+  },
+  {
+    "path": "enhanced-work/upstream/module/threshold_detail_get.js",
+    "source": "local",
+    "sha256": "c0d21c34d674718eaa7c4bea7a3aa2ef699149b8911bf0dd948bea9a66220dfe"
+  },
+  {
+    "path": "enhanced-work/upstream/module/topic_detail.js",
+    "source": "local",
+    "sha256": "7333bf60bf374bf15bc3f93368e6fde68d23ab63710b45af127c1591e4c202cb"
+  },
+  {
+    "path": "enhanced-work/upstream/module/topic_detail_event_hot.js",
+    "source": "local",
+    "sha256": "506f8de930b030c9b3857dc02a8793c68bca0f626ca1405a70af6bf2ff5561a8"
+  },
+  {
+    "path": "enhanced-work/upstream/module/topic_sublist.js",
+    "source": "local",
+    "sha256": "84194cdb13eccef1acfad217e3a02ff6e724de56ca401259b842abf4ca1b3085"
+  },
+  {
+    "path": "enhanced-work/upstream/module/toplist.js",
+    "source": "local",
+    "sha256": "c50b3bef037484d253b0402ab321b3b483d16e4ca70e58130e22524bb04f3043"
+  },
+  {
+    "path": "enhanced-work/upstream/module/toplist_artist.js",
+    "source": "local",
+    "sha256": "40ab02d46810d269306253d96f379cb7012c720345ca33046bd77a304c20c2b4"
+  },
+  {
+    "path": "enhanced-work/upstream/module/toplist_detail.js",
+    "source": "local",
+    "sha256": "cdaa86559a1572d73b7fb886016a8d0274a2fb8e018dd7ac3e96086a7ace56a4"
+  },
+  {
+    "path": "enhanced-work/upstream/module/toplist_detail_v2.js",
+    "source": "local",
+    "sha256": "9f209b3af7e8e1668c245798de3875081f540b005ba46f562c756cdad295cbce"
+  },
+  {
+    "path": "enhanced-work/upstream/module/top_album.js",
+    "source": "local",
+    "sha256": "19d39b7fd0f561513e6e181b1dd66a2e7ba3684456d9854cb165d3b51d90b7ff"
+  },
+  {
+    "path": "enhanced-work/upstream/module/top_artists.js",
+    "source": "local",
+    "sha256": "579c59d228ff097a96e800e6ca7e2267df5a998718d57da684127a9d1f9032d5"
+  },
+  {
+    "path": "enhanced-work/upstream/module/top_list.js",
+    "source": "local",
+    "sha256": "e605ccca326f8b5363855eb25f0a099088dc632e9070bfa6d1557937c73b5c51"
+  },
+  {
+    "path": "enhanced-work/upstream/module/top_mv.js",
+    "source": "local",
+    "sha256": "06a6565374ea45648d4ac88ba88e02ad6dc3fe12fd649c4ef0ca1df5b4c77bd3"
+  },
+  {
+    "path": "enhanced-work/upstream/module/top_playlist.js",
+    "source": "local",
+    "sha256": "f392b386e39df3b4bdaf385b98a149e1385ebbdf640222a76d959e3321bd3b77"
+  },
+  {
+    "path": "enhanced-work/upstream/module/top_playlist_highquality.js",
+    "source": "local",
+    "sha256": "d14e8c89639fec111c3f155a3051ac421128cc6714a4cdd2ccbbb1d11390777a"
+  },
+  {
+    "path": "enhanced-work/upstream/module/top_song.js",
+    "source": "local",
+    "sha256": "68a8ec70d8f492243349a968d72546bd55c90219b1b1548b94dcc77aa6eae000"
+  },
+  {
+    "path": "enhanced-work/upstream/module/ugc_album_get.js",
+    "source": "local",
+    "sha256": "eca2f38eacbc4cc9647a3cc763ce4d5c76918aabe7401c6fbaf3242cb292d4cb"
+  },
+  {
+    "path": "enhanced-work/upstream/module/ugc_artist_get.js",
+    "source": "local",
+    "sha256": "862ecd5a2258c16aeb504d859920125223695b6bc1c6432b70c712837c6b2057"
+  },
+  {
+    "path": "enhanced-work/upstream/module/ugc_artist_search.js",
+    "source": "local",
+    "sha256": "e7d7c009c4218c4ba864d2965ec4945f6bc36026c128e09c5f04917d842aa55a"
+  },
+  {
+    "path": "enhanced-work/upstream/module/ugc_detail.js",
+    "source": "local",
+    "sha256": "ae11103c569845120c11012ef0e5fed63065ed339312cf5b29168c67e6100ff4"
+  },
+  {
+    "path": "enhanced-work/upstream/module/ugc_mv_get.js",
+    "source": "local",
+    "sha256": "5d85b6de226fc553c1767178d3aade7abf664b2f9f755e77fb8e21618605538e"
+  },
+  {
+    "path": "enhanced-work/upstream/module/ugc_song_get.js",
+    "source": "local",
+    "sha256": "7bf3dd845cf8510e0a8da80cf166004e5a165704c3e4eb08b132af860f226a5a"
+  },
+  {
+    "path": "enhanced-work/upstream/module/ugc_user_devote.js",
+    "source": "local",
+    "sha256": "d8a5bf071d2261f3fef4546f2cad80b54c960b14647cd35dc0bbb25baf962cb8"
+  },
+  {
+    "path": "enhanced-work/upstream/module/user_account.js",
+    "source": "local",
+    "sha256": "2fa3cb37934066edcdc5b528f0a346dbf446a03f6af74ef8e1ce280124ddb388"
+  },
+  {
+    "path": "enhanced-work/upstream/module/user_audio.js",
+    "source": "local",
+    "sha256": "ead0b6c98e6dbe1ae9660a5fcf2e0aa9c03970a1cf03dff3b88fbe1b949312ec"
+  },
+  {
+    "path": "enhanced-work/upstream/module/user_binding.js",
+    "source": "local",
+    "sha256": "558df82b12c70a2e1285f40313aff4bff6fced7eba13dfdee0aa917f9f945cf7"
+  },
+  {
+    "path": "enhanced-work/upstream/module/user_bindingcellphone.js",
+    "source": "local",
+    "sha256": "b862f071bbfd838179fcd92505b8fd0486f904682ab4af2951171b47f00b3496"
+  },
+  {
+    "path": "enhanced-work/upstream/module/user_cloud.js",
+    "source": "local",
+    "sha256": "079cb0f67cde59aa25b14e9f7fce74e4a27b7c3f7364d5919d7abffc05a5c292"
+  },
+  {
+    "path": "enhanced-work/upstream/module/user_cloud_del.js",
+    "source": "local",
+    "sha256": "061455754b705db10673ff20cecd938b6f377716666c58d6e014fc61b333ada3"
+  },
+  {
+    "path": "enhanced-work/upstream/module/user_cloud_detail.js",
+    "source": "local",
+    "sha256": "c3badd83ad8ce450ae7d0823eb8ca38c8b9a69d7bdfd49efe7ed31221113e3f5"
+  },
+  {
+    "path": "enhanced-work/upstream/module/user_comment_history.js",
+    "source": "local",
+    "sha256": "1f568786ee7943e42de9a10a963e60685b93b5dea617bfa7be1c52478958bb52"
+  },
+  {
+    "path": "enhanced-work/upstream/module/user_detail.js",
+    "source": "local",
+    "sha256": "6e940a341956a45d83394dbc13044dc8f7cff9ca332c63d3366baf09d15c1ef8"
+  },
+  {
+    "path": "enhanced-work/upstream/module/user_detail_new.js",
+    "source": "local",
+    "sha256": "2d3bc4ff082cc0bbe76f2fa52f7b2edc625912f064ec4636a40f4ed8db86f58a"
+  },
+  {
+    "path": "enhanced-work/upstream/module/user_dj.js",
+    "source": "local",
+    "sha256": "11f1d055a3787072d0ea1b5b581a188a56e1cde04db81d32aedab565ce6f5e49"
+  },
+  {
+    "path": "enhanced-work/upstream/module/user_event.js",
+    "source": "local",
+    "sha256": "5e93c7ed1e3cc58d9baa335712851a155c29bf2309f35b241b1308d386043824"
+  },
+  {
+    "path": "enhanced-work/upstream/module/user_event_all.js",
+    "source": "local",
+    "sha256": "7a6c95b870d9ddc0f533ac33e4bcdfea6cb040d7e97ffb3428e5d0dddb3b88c1"
+  },
+  {
+    "path": "enhanced-work/upstream/module/user_followeds.js",
+    "source": "local",
+    "sha256": "9d8d46a4f8bafcdcb1bce0ba52e9c94d24106e21d575647687147cef7ebf81dd"
+  },
+  {
+    "path": "enhanced-work/upstream/module/user_follows.js",
+    "source": "local",
+    "sha256": "8e41baedd3c8fa774c6c4611e4231731a3dbc84ebc2bee31feff1bd422550553"
+  },
+  {
+    "path": "enhanced-work/upstream/module/user_follow_mixed.js",
+    "source": "local",
+    "sha256": "3d451601254b90ebab453fd8e4a1161a9e8d31001f3b791c6bb83656ccb54d67"
+  },
+  {
+    "path": "enhanced-work/upstream/module/user_level.js",
+    "source": "local",
+    "sha256": "9bf79e55bdb36a53f721fbc5b6aa022e9ed6298282571bbcd2709ec217c716b7"
+  },
+  {
+    "path": "enhanced-work/upstream/module/user_medal.js",
+    "source": "local",
+    "sha256": "b7a04e91104c13cf199790c30cbc261066baedc928b621e6d02c1c988e5d7313"
+  },
+  {
+    "path": "enhanced-work/upstream/module/user_mutualfollow_get.js",
+    "source": "local",
+    "sha256": "56e9901d647bc18bf6d9211d8d7c0d42610aad5aac6333f77dd89a7189e77c5e"
+  },
+  {
+    "path": "enhanced-work/upstream/module/user_playlist.js",
+    "source": "local",
+    "sha256": "8f67866eb8ac7306f326511bda66e8b18583d74396ffba2d16ebf52f6166bbb3"
+  },
+  {
+    "path": "enhanced-work/upstream/module/user_playlist_collect.js",
+    "source": "local",
+    "sha256": "7044f969cdb8d4301441b05865c0ce1d7a94bd1f2099e07aabf2b5744c9a8691"
+  },
+  {
+    "path": "enhanced-work/upstream/module/user_playlist_create.js",
+    "source": "local",
+    "sha256": "a974e41e2ced2d6b293c5bca3f933d5ca48636146fb3c08b1ed1bfa02d4f76f4"
+  },
+  {
+    "path": "enhanced-work/upstream/module/user_record.js",
+    "source": "local",
+    "sha256": "bf898e2a141ce7104eecb9f1ba526dd770826437e724eb98bc88e6cad977d39c"
+  },
+  {
+    "path": "enhanced-work/upstream/module/user_replacephone.js",
+    "source": "local",
+    "sha256": "5831c8f210e80b522fdb6cb6527dcf6e333337d588c5e070b74f558c53f4650d"
+  },
+  {
+    "path": "enhanced-work/upstream/module/user_social_status.js",
+    "source": "local",
+    "sha256": "7c8c3a6d51361dbd269b1b68466cfcbbd1d56ffe21695226e1a32a91fd2b30af"
+  },
+  {
+    "path": "enhanced-work/upstream/module/user_social_status_edit.js",
+    "source": "local",
+    "sha256": "966a79a6f1c573ea090685111e512eb936c1444e45122a521c9eb261ad25e780"
+  },
+  {
+    "path": "enhanced-work/upstream/module/user_social_status_rcmd.js",
+    "source": "local",
+    "sha256": "c11ecc6a53fca792f1cc2ce4e9c3b0273d4b5871a9ea629b0d741c387cedf145"
+  },
+  {
+    "path": "enhanced-work/upstream/module/user_social_status_support.js",
+    "source": "local",
+    "sha256": "abf7118ac6a2b0913db6dd13c695c72d01bde288cc0d5e55254b6ed4e3bfda5a"
+  },
+  {
+    "path": "enhanced-work/upstream/module/user_subcount.js",
+    "source": "local",
+    "sha256": "641b2a812e03ffd249035f679117ddbe37a13b3364a804eb34cdd754ea45f888"
+  },
+  {
+    "path": "enhanced-work/upstream/module/user_update.js",
+    "source": "local",
+    "sha256": "8c5a29397d789b96514b7d7c2d6cbbffa1ffa85c87266f28137560ac80993a69"
+  },
+  {
+    "path": "enhanced-work/upstream/module/verify_getQr.js",
+    "source": "local",
+    "sha256": "6489b4304c0d94586dfbec42621eaa67fcc09c22d5b81c6b489c1c524c1686d1"
+  },
+  {
+    "path": "enhanced-work/upstream/module/verify_qrcodestatus.js",
+    "source": "local",
+    "sha256": "57af8b17e31c2c23c9963a70ed485396605f3577430a0d815a11ac812cb0bce1"
+  },
+  {
+    "path": "enhanced-work/upstream/module/video_category_list.js",
+    "source": "local",
+    "sha256": "4cd2fe445dee678090869fb70987ecac0d123cd18f739ca0f74656e293518057"
+  },
+  {
+    "path": "enhanced-work/upstream/module/video_detail.js",
+    "source": "local",
+    "sha256": "1e96af2ff5044033c67a9b7a9c2112b83b76530b41618361365a716e6aa34486"
+  },
+  {
+    "path": "enhanced-work/upstream/module/video_detail_info.js",
+    "source": "local",
+    "sha256": "180d3e1873499f69b0f9d3086dc2d3c9175ea19ad15ada2b0c95cde50a4216d0"
+  },
+  {
+    "path": "enhanced-work/upstream/module/video_group.js",
+    "source": "local",
+    "sha256": "8f05b5a4efcdf2f121a442cff381e3975ad3077742ad11c74057b86faaf1ce28"
+  },
+  {
+    "path": "enhanced-work/upstream/module/video_group_list.js",
+    "source": "local",
+    "sha256": "ce197e919ddfabe948f7b8ffc8354f9254d50cb76832320529116ba78684992a"
+  },
+  {
+    "path": "enhanced-work/upstream/module/video_sub.js",
+    "source": "local",
+    "sha256": "46e731ade5d20f57ae68d985733fd06fae54de992bd8607e2a50ec7453409fc1"
+  },
+  {
+    "path": "enhanced-work/upstream/module/video_timeline_all.js",
+    "source": "local",
+    "sha256": "4b1fd5cdb2f4b379b511b25e8b16097895e47c58375dc7abc9d30c69180a78c2"
+  },
+  {
+    "path": "enhanced-work/upstream/module/video_timeline_recommend.js",
+    "source": "local",
+    "sha256": "f863dee1551550e243760695694a27f9a535a68a669dc6638d1f83f6c733747a"
+  },
+  {
+    "path": "enhanced-work/upstream/module/video_url.js",
+    "source": "local",
+    "sha256": "4f3b8ed8ff3e9306a3e77f3fade92401d56689ab366003b4d6d7bb1180f257c2"
+  },
+  {
+    "path": "enhanced-work/upstream/module/vip_growthpoint.js",
+    "source": "local",
+    "sha256": "dfa10cccd10060a31fb7ab5102a8f2c387c94a5fda4ae5416d9031f642f72c94"
+  },
+  {
+    "path": "enhanced-work/upstream/module/vip_growthpoint_details.js",
+    "source": "local",
+    "sha256": "94149eca49e2b840cb1bd4cfb9fd9b522e2eddf3c9d2e88bb6b05cbca56f981b"
+  },
+  {
+    "path": "enhanced-work/upstream/module/vip_growthpoint_get.js",
+    "source": "local",
+    "sha256": "c2f4f3415ab71528503bfd7f94bda76a2e347014eab2946a44a755cdaf6cecec"
+  },
+  {
+    "path": "enhanced-work/upstream/module/vip_growthpoint_getall.js",
+    "source": "local",
+    "sha256": "ff7cf50c5f2f8240ea4cb2e0ae0147750403f53f76d268f619f930d29f6acca6"
+  },
+  {
+    "path": "enhanced-work/upstream/module/vip_info.js",
+    "source": "local",
+    "sha256": "6bae412ed949cada94b3ebe7f6aa29f0c71d2c52daafccf2d2fdd5492eeb9a7a"
+  },
+  {
+    "path": "enhanced-work/upstream/module/vip_info_v2.js",
+    "source": "local",
+    "sha256": "e1618ae988517d5f5b57c3ad2005b0e6664a8fa22e85834fa6fc02afa4b7c867"
+  },
+  {
+    "path": "enhanced-work/upstream/module/vip_sign.js",
+    "source": "local",
+    "sha256": "06bb81778c0173e09afc915d2a78410b410ae780cecdba3ac8ad618ab5f632d1"
+  },
+  {
+    "path": "enhanced-work/upstream/module/vip_sign_detail.js",
+    "source": "local",
+    "sha256": "d8eec96f3d043044899c33a7a15acbde3ac74978eaf11b8863dcd5015090cbe4"
+  },
+  {
+    "path": "enhanced-work/upstream/module/vip_sign_history.js",
+    "source": "local",
+    "sha256": "f12f90586dd2d6d56c2cf9c0dc1123b8333184cb60f057fb08bf42215db9399a"
+  },
+  {
+    "path": "enhanced-work/upstream/module/vip_sign_info.js",
+    "source": "local",
+    "sha256": "78a04a17b35b2c5c7eeec4da62fa9727cc5773eded535d5b76fecef0525c5a48"
+  },
+  {
+    "path": "enhanced-work/upstream/module/vip_tasks.js",
+    "source": "local",
+    "sha256": "5eb7b6737d41834dcd8bfac90e0098425a40a8f6b1bd03ba3280d9ead025cd89"
+  },
+  {
+    "path": "enhanced-work/upstream/module/vip_tasks_v1.js",
+    "source": "local",
+    "sha256": "fe73d42466af679e60811db64f9cd41a226b1c50c37d36f1504f9ee6cf83ef43"
+  },
+  {
+    "path": "enhanced-work/upstream/module/vip_timemachine.js",
+    "source": "local",
+    "sha256": "6b5031d4cb1591c31fc8cf572323119503f258c8fe299d4f253d21da427007d0"
+  },
+  {
+    "path": "enhanced-work/upstream/module/voicelist_detail.js",
+    "source": "local",
+    "sha256": "68447c6eee842907ccbfd8f74c7b314f18e91050524685c8ec8eb2a3525b1b64"
+  },
+  {
+    "path": "enhanced-work/upstream/module/voicelist_list.js",
+    "source": "local",
+    "sha256": "cee55ff4279eb4338f23ce4ad5c014ea060e52818f23de2d95d77fb5f39dc60d"
+  },
+  {
+    "path": "enhanced-work/upstream/module/voicelist_list_search.js",
+    "source": "local",
+    "sha256": "ab446bc550e5cadec1b07e981986bb8f91302c188612bf9f40d65be819254af7"
+  },
+  {
+    "path": "enhanced-work/upstream/module/voicelist_my_created.js",
+    "source": "local",
+    "sha256": "d7b34be020b947ac4fe57b9b2e3029138cb859159d8b9a7f7ec41a8098161714"
+  },
+  {
+    "path": "enhanced-work/upstream/module/voicelist_search.js",
+    "source": "local",
+    "sha256": "ccd15df7432151dfe88a309b8d85f938afdc482ae59630a425127342e200070d"
+  },
+  {
+    "path": "enhanced-work/upstream/module/voicelist_trans.js",
+    "source": "local",
+    "sha256": "ab4ba3b0b8b9ae1ba9fdc81a5db77cafee1753612059faa61d79e809dcfbbd43"
+  },
+  {
+    "path": "enhanced-work/upstream/module/voice_delete.js",
+    "source": "local",
+    "sha256": "63371bbf0459e29b8fa8f8c79e4195e1a14c34af7f4ce09fe5b8b375a76892b9"
+  },
+  {
+    "path": "enhanced-work/upstream/module/voice_detail.js",
+    "source": "local",
+    "sha256": "6bad2d71782be741691b24657d53f0276e0ede0bb38d56908298803bf0734b95"
+  },
+  {
+    "path": "enhanced-work/upstream/module/voice_lyric.js",
+    "source": "local",
+    "sha256": "cc7c1f49cf18079c0acdfe03171582792653356117029920ba3da7e9d11a95fd"
+  },
+  {
+    "path": "enhanced-work/upstream/module/voice_upload.js",
+    "source": "local",
+    "sha256": "b279f9d7de8d1da87c2f60b4e4bab0691d23300370b7805928a498739f9af5b3"
+  },
+  {
+    "path": "enhanced-work/upstream/module/weblog.js",
+    "source": "local",
+    "sha256": "563eda57dc87c47eb58f3bedaa67c586bcb53f462a50a9880c62a5074a384e83"
+  },
+  {
+    "path": "enhanced-work/upstream/module/yunbei.js",
+    "source": "local",
+    "sha256": "255aa81e9c3e8179159e084edfe50be763d008fb19fdefffe8cf429523873162"
+  },
+  {
+    "path": "enhanced-work/upstream/module/yunbei_expense.js",
+    "source": "local",
+    "sha256": "afef8b72ec899c87bbc85acd10b6bd5f9d7260ed8c582cb1736acac42b587835"
+  },
+  {
+    "path": "enhanced-work/upstream/module/yunbei_info.js",
+    "source": "local",
+    "sha256": "b52f8b2add6acba6cd22da5b89abf0052868ac3e42d30ccb21c93e8d84bc38dc"
+  },
+  {
+    "path": "enhanced-work/upstream/module/yunbei_rcmd_song.js",
+    "source": "local",
+    "sha256": "5fa516de2c431d70d1b8657fff2cbf92dc2101625a5a2b3f6abb77f091c5d11e"
+  },
+  {
+    "path": "enhanced-work/upstream/module/yunbei_rcmd_song_history.js",
+    "source": "local",
+    "sha256": "97e3ba978d4b3c381cec8451eaaa1c82446719c679d84f5936b022c3bed58012"
+  },
+  {
+    "path": "enhanced-work/upstream/module/yunbei_receipt.js",
+    "source": "local",
+    "sha256": "ea3e6f7f5dde4b5344af5fcbcd319014cb0c79e67a904c1dde8ad07674aca085"
+  },
+  {
+    "path": "enhanced-work/upstream/module/yunbei_sign.js",
+    "source": "local",
+    "sha256": "ee8612c5660f22448f037379ff26ce88c2553dd2542c1476932edb7569de5551"
+  },
+  {
+    "path": "enhanced-work/upstream/module/yunbei_tasks.js",
+    "source": "local",
+    "sha256": "1faab6ceb427478bdc34e61d08fcf70c8da9496aefbd9f8a4e015767393f8e23"
+  },
+  {
+    "path": "enhanced-work/upstream/module/yunbei_tasks_todo.js",
+    "source": "local",
+    "sha256": "21451a6f86efb1937d8f7597bc62022019bb6206db05ed83b12c2463c4eb8073"
+  },
+  {
+    "path": "enhanced-work/upstream/module/yunbei_task_finish.js",
+    "source": "local",
+    "sha256": "116a69535c57cce4c32fbbf1b664eaa34ff5766ede83f7798bda884b7b6a66a8"
+  },
+  {
+    "path": "enhanced-work/upstream/module/yunbei_task_finish_v1.js",
+    "source": "local",
+    "sha256": "f9c06e3ea1a82b8bc9966cda96055e3fbaab9cbbd3dd9c2f44a7fc0db9c5434f"
+  },
+  {
+    "path": "enhanced-work/upstream/module/yunbei_task_list_v1.js",
+    "source": "local",
+    "sha256": "edbd80e3d8ed0ac8ff45674c0725ff32e9107309854dbd956cabc3cc2125e469"
+  },
+  {
+    "path": "enhanced-work/upstream/module/yunbei_task_recommend_song.js",
+    "source": "local",
+    "sha256": "a08ed5c5f462fc68f9f0b1aa9e6593ae58cf4f6952f94f6a39998b22ced62c72"
+  },
+  {
+    "path": "enhanced-work/upstream/module/yunbei_today.js",
+    "source": "local",
+    "sha256": "bbe868e87a5c8918e8c3a313fd754e9aa9bd4526482cb3534d650d6e01103e0f"
+  },
+  {
+    "path": "enhanced-work/upstream/module_example/avatar_upload.js",
+    "source": "local",
+    "sha256": "61dc09e83fe140d4eaf533e95dd9d80b89c0b58fbaedd4b24d0d07c6a77e20a5"
+  },
+  {
+    "path": "enhanced-work/upstream/module_example/eapi_decrypt.js",
+    "source": "local",
+    "sha256": "17d78a77e245596eefb3ab610cce19d90ed1fd586ed86750166df30582324c7c"
+  },
+  {
+    "path": "enhanced-work/upstream/module_example/multi_song_upload.js",
+    "source": "local",
+    "sha256": "e6984d60eef8e006e707e9b463367b524141025450eeec0d2050b960c2604c66"
+  },
+  {
+    "path": "enhanced-work/upstream/module_example/song_upload.js",
+    "source": "local",
+    "sha256": "c7450e839f8a196a64412bb06b799f21cc106b3ba396dffa470426cd77815c1a"
+  },
+  {
+    "path": "enhanced-work/upstream/module_example/test.js",
+    "source": "local",
+    "sha256": "72415b49e0ccda2d537106246b4d0cc9b873bcac10e5de822be41bc9f4726c3f"
+  },
+  {
+    "path": "enhanced-work/upstream/module_example/test.ts",
+    "source": "local",
+    "sha256": "e946ae2a785d5dfc697443f9706b2f11690d450105aa02afcf6c70fd56e4b8af"
+  },
+  {
+    "path": "enhanced-work/upstream/module_example/yunbei_ad_task.js",
+    "source": "local",
+    "sha256": "7eec3e6be5524086f03a9f89c47230f0a85fd5f634a26afbaf1fe0b0c8fe74b5"
+  },
+  {
+    "path": "enhanced-work/upstream/plugins/songUpload.js",
+    "source": "local",
+    "sha256": "9317487d565249b6ca7cb443a480df5d344e2b9564943d92541f37e279fd9e34"
+  },
+  {
+    "path": "enhanced-work/upstream/plugins/upload.js",
+    "source": "local",
+    "sha256": "f22f317258023667fbd3759741a68be2bc6f7c10d5ccb405d6d262a62d3849c4"
+  },
+  {
+    "path": "enhanced-work/upstream/public/api.html",
+    "source": "local",
+    "sha256": "630b692163f62b2af5ef4921698f88d764e8cc7fc8aed363ff7e1ce1d1c706d1"
+  },
+  {
+    "path": "enhanced-work/upstream/public/api_decrypt.html",
+    "source": "local",
+    "sha256": "148604b0b0cda90aaed8eaaf138e119fe407b9bd98f2e7f3901ca982c27321ea"
+  },
+  {
+    "path": "enhanced-work/upstream/public/avatar_update.html",
+    "source": "local",
+    "sha256": "064b7734b00b07d47140421b4c2db6a0d5d2ea88330959ba2f14c396fe00b733"
+  },
+  {
+    "path": "enhanced-work/upstream/public/cloud.html",
+    "source": "local",
+    "sha256": "906a54736bc7cc1bcf596911035bbf8a6078fef2d9aaae87ddb36596d8b7a129"
+  },
+  {
+    "path": "enhanced-work/upstream/public/free_listen.html",
+    "source": "local",
+    "sha256": "d4e9de3e7c7f987ce668aa75a7aeed8e29c26b79a8e237d65f3713dbaf12f604"
+  },
+  {
+    "path": "enhanced-work/upstream/public/home.html",
+    "source": "local",
+    "sha256": "1024acf79ae96ad224b5015363c934e1edd076c7fe2d78fe1505f18e79dfbeeb"
+  },
+  {
+    "path": "enhanced-work/upstream/public/index.html",
+    "source": "local",
+    "sha256": "6e0c06fbe70515d0aab7a53719affc4b5d24146e06debb67d6ed574388164893"
+  },
+  {
+    "path": "enhanced-work/upstream/public/listen_together_host.html",
+    "source": "local",
+    "sha256": "237e9b375d0c57994d650ff7918c077ed4925bef7222322be8f8fd696955bb1f"
+  },
+  {
+    "path": "enhanced-work/upstream/public/login.html",
+    "source": "local",
+    "sha256": "b012007eaf9efcf47045c70079e39f81afa3d1fd0e9b1537b432a93e6ca14f00"
+  },
+  {
+    "path": "enhanced-work/upstream/public/playlist_cover_update.html",
+    "source": "local",
+    "sha256": "f30bda9b65120308e8fd4476186d317098aa40c491c964f5441650db9ff65657"
+  },
+  {
+    "path": "enhanced-work/upstream/public/playlist_import.html",
+    "source": "local",
+    "sha256": "c46f1b1af976a0d163702cf8ec4f401078bb61870d9e1f98423f7010bc41470d"
+  },
+  {
+    "path": "enhanced-work/upstream/public/qrlogin-nocookie.html",
+    "source": "local",
+    "sha256": "589d5f193eaca9246caa9c9ec410d36c84431ce75cfa6b521d64c5ad7377d169"
+  },
+  {
+    "path": "enhanced-work/upstream/public/qrlogin.html",
+    "source": "local",
+    "sha256": "68dcb2a454ec3e2b6a87857d5bdfa162e4c9ac86867eb8815ece70e33729727e"
+  },
+  {
+    "path": "enhanced-work/upstream/public/scrobble.html",
+    "source": "local",
+    "sha256": "6e616355eb678052776ed77c57f2e5af54e564feecbbb0f4ba7148684affb542"
+  },
+  {
+    "path": "enhanced-work/upstream/public/ugc.html",
+    "source": "local",
+    "sha256": "b852d81c60c920182e4eae359a59958d3065db913add6debcec396e1600e5432"
+  },
+  {
+    "path": "enhanced-work/upstream/public/ugc_lottery.html",
+    "source": "local",
+    "sha256": "dc9fd682a92d109ab2bebb5f61692559da2bf96d9b5a9eb79d9c872d1142e272"
+  },
+  {
+    "path": "enhanced-work/upstream/public/unblock_test.html",
+    "source": "local",
+    "sha256": "3cafb50e21bf3c53bd308e97345f2418aa1ad768e7e2dc7007b179771cc723db"
+  },
+  {
+    "path": "enhanced-work/upstream/public/voice_upload.html",
+    "source": "local",
+    "sha256": "33ac08c5544f52799b7e06af16352595e3b7b7e9ecb0ec8b663cdab465dff39e"
+  },
+  {
+    "path": "enhanced-work/upstream/public/yidun.html",
+    "source": "local",
+    "sha256": "5ef440598fc3c39a2afb57e7a3b9f6f15c419ba169b4a9b135dfb24a7e81bc33"
+  },
+  {
+    "path": "enhanced-work/upstream/public/yunbei_task.html",
+    "source": "local",
+    "sha256": "b51441c2b48ba33dd98258e064eb9ddf34786d36fd0cc6922ca432a2cdf13892"
+  },
+  {
+    "path": "enhanced-work/upstream/public/audio_match_demo/afp.js",
+    "source": "local",
+    "sha256": "3776f3122d8a516d716ec00f55c24b919f03a2fb4bb009191007327170d33763"
+  },
+  {
+    "path": "enhanced-work/upstream/public/audio_match_demo/afp.wasm.js",
+    "source": "local",
+    "sha256": "4926a6d69527a1afbc7f7d120b9c21947e677d80c484c8b65572fa7d4ce3b99f"
+  },
+  {
+    "path": "enhanced-work/upstream/public/audio_match_demo/index.html",
+    "source": "local",
+    "sha256": "55b70b883509d08e908d838d74c190508f7bfc041204b600bfd56b97f95166b1"
+  },
+  {
+    "path": "enhanced-work/upstream/public/audio_match_demo/rec.js",
+    "source": "local",
+    "sha256": "b2a1d33f7689724b92186255eb4c8907dd798f2304747eb7962fd2008a73d3b5"
+  },
+  {
+    "path": "enhanced-work/upstream/public/docs/home.md",
+    "source": "local",
+    "sha256": "beb62ebaa5d9ba6d6dc7290d0810e5961ec1cb1f18c3e79257ffd068efd969eb"
+  },
+  {
+    "path": "enhanced-work/upstream/public/docs/index.html",
+    "source": "local",
+    "sha256": "577a8685dd1354953f06728d1aa585fb654e6f14783a85e360322d275fd2ac8d"
+  },
+  {
+    "path": "enhanced-work/upstream/public/docs/logo.svg",
+    "source": "local",
+    "sha256": "56c930d0a568a8b5e43de7b3698c2186fbfa7123cd03581537a7bda2a8d252e7"
+  },
+  {
+    "path": "enhanced-work/upstream/public/docs/sw.js",
+    "source": "local",
+    "sha256": "6e5a8bfc050be50459f9c2916d0c30322902b2ead4de41fc42c76b4682c73983"
+  },
+  {
+    "path": "enhanced-work/upstream/public/docs/_coverpage.md",
+    "source": "local",
+    "sha256": "00bd5df8a8d4e0fe8c5da4d23318555d0fb2b5c03c64a44d9f5da50c3647528d"
+  },
+  {
+    "path": "enhanced-work/upstream/scripts/build-pkg.js",
+    "source": "local",
+    "sha256": "c7ef98ed46a98d7c139ad1e86c8ab96bd2dcd533afb1465da45959f1e71dd474"
+  },
+  {
+    "path": "enhanced-work/upstream/scripts/format-docs.js",
+    "source": "local",
+    "sha256": "acab50fb1517038a1a4f75173cded12d5deb8e1545c79330e5effa041d609466"
+  },
+  {
+    "path": "enhanced-work/upstream/test/album.test.js",
+    "source": "local",
+    "sha256": "68ff8cad35ce09dc2fde9d15b3d049ef754992d290ee465a7eb013cfcd794184"
+  },
+  {
+    "path": "enhanced-work/upstream/test/comment.test.js",
+    "source": "local",
+    "sha256": "ff370d196a4c429710002e21dc7017af7bd9a0c0a811e68d2c1f023bb56db9ac"
+  },
+  {
+    "path": "enhanced-work/upstream/test/event_privacy.test.js",
+    "source": "local",
+    "sha256": "4c3018892ebea59660809532921955ba6f42864966426c84fb458b7e203d2c96"
+  },
+  {
+    "path": "enhanced-work/upstream/test/lyric.test.js",
+    "source": "local",
+    "sha256": "2a7e06851c4bda41c318ef3b3040a22e0129caf2fd681fb4710ebf7b36b68216"
+  },
+  {
+    "path": "enhanced-work/upstream/test/music_url.test.js",
+    "source": "local",
+    "sha256": "7cc61be98dbcd0b469f23f61e79d13c84cf4c1169a208e13b6e6adef0731dc53"
+  },
+  {
+    "path": "enhanced-work/upstream/test/search.test.js",
+    "source": "local",
+    "sha256": "3a6129be95a3f45b2549ddccb45ad3ca6adb510cb76fe39dd57553d59d34b538"
+  },
+  {
+    "path": "enhanced-work/upstream/test/user_event_all.test.js",
+    "source": "local",
+    "sha256": "f6bbf65015b327eaf23d2c1a6578fd746070fce6dec64bdac3986a9761463f19"
+  },
+  {
+    "path": "enhanced-work/upstream/test/voice_upload.test.js",
+    "source": "local",
+    "sha256": "292723c52d6b726edc685dda0cf776b4865f6b5a281df502b2d7408a15166ef9"
+  },
+  {
+    "path": "enhanced-work/upstream/util/apicache.js",
+    "source": "local",
+    "sha256": "2cc635eef11da405e2214d9f666bba7d82cf554492d7e255bf2db487fb7602c1"
+  },
+  {
+    "path": "enhanced-work/upstream/util/client-sign.js",
+    "source": "local",
+    "sha256": "655fd15a7391dd0af918dd17e6bcb8b590cc0c18a4f756a8294888b7d1c00e70"
+  },
+  {
+    "path": "enhanced-work/upstream/util/config.json",
+    "source": "local",
+    "sha256": "25c30bd41a877b9992e870a457dedd02ac033041adcfb3ca3f9bdc7fdc288665"
+  },
+  {
+    "path": "enhanced-work/upstream/util/crypto.js",
+    "source": "local",
+    "sha256": "45bdb719176d66d864f876da3d7436eab5d99a37f031d1f6fd5025b4191c577c"
+  },
+  {
+    "path": "enhanced-work/upstream/util/fileHelper.js",
+    "source": "local",
+    "sha256": "891316940ab5992bf40703eb6a536053c60efb662efca23418c454c48f6f4c7e"
+  },
+  {
+    "path": "enhanced-work/upstream/util/index.js",
+    "source": "local",
+    "sha256": "646f9efb73715193ae9b8fe34452555e260759b550783b1c8642ef627b1b7761"
+  },
+  {
+    "path": "enhanced-work/upstream/util/logger.js",
+    "source": "local",
+    "sha256": "f1c1ff07eaf06822ca8fcf880f149555e982060198178e68a3bf682c43458363"
+  },
+  {
+    "path": "enhanced-work/upstream/util/memory-cache.js",
+    "source": "local",
+    "sha256": "3d0d0a323d88329096277e57d995484a9dfeedc457bb9b41fbbb500d6346db91"
+  },
+  {
+    "path": "enhanced-work/upstream/util/ncbl.js",
+    "source": "local",
+    "sha256": "0decb8d8c1d06d649cd4c71e55d9aeced3853e2e9e65ddc26528ef3cad2dd0c0"
+  },
+  {
+    "path": "enhanced-work/upstream/util/neapiConfig.js",
+    "source": "local",
+    "sha256": "63024133bcf55072281fc9cd4a158bb5060e4d03a65866aaefd9233041369005"
+  },
+  {
+    "path": "enhanced-work/upstream/util/neapiKey.js",
+    "source": "local",
+    "sha256": "9c412748270c218c1e5d03352f99b40de7d73bc38b3be3bf78c3afb02cceb1df"
+  },
+  {
+    "path": "enhanced-work/upstream/util/option.js",
+    "source": "local",
+    "sha256": "2bdd9827630ea91e5bdb008b1652126c5d29c3bab59dc4cf25a87f1a19208224"
+  },
+  {
+    "path": "enhanced-work/upstream/util/request.js",
+    "source": "local",
+    "sha256": "c2b89eeae88d711617d5dfd5a794eff151c622219308431d07e50857422eca2c"
+  },
+  {
+    "path": "enhanced-work/upstream/util/xeapiKey.js",
+    "source": "local",
+    "sha256": "84b2ea59c3e08d42e44a545938216bd7dbd85bf981749f2aa26bf114a12c1f09"
+  },
+  {
+    "path": "enhanced-work/upstream/util/zstd.js",
+    "source": "local",
+    "sha256": "b1e45365cba1247bb6b2786bfef659ea5d601f771032a3d34da95a61f2639825"
+  },
+  {
+    "path": "cove-resonance-v2/private-gateway/gateway.mjs",
+    "source": "server source-only export",
+    "sha256": "613c306ced5f1fe6efdc8df6b6e8a32bd1e164f8f60be154f88d24f312533449"
+  },
+  {
+    "path": "cove-resonance-v2/private-gateway/gateway.test.mjs",
+    "source": "server source-only export",
+    "sha256": "6719ca938b42adfde345390fe0c71b6858223d1a70a93242accd343128988799"
+  }
+]

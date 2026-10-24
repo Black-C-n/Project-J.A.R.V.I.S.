@@ -1,0 +1,10 @@
+import { readFileSync } from 'node:fs';
+import { execFileSync } from 'node:child_process';
+const pid=execFileSync('systemctl',['show','cove-bridge','-p','MainPID','--value'],{encoding:'utf8'}).trim();
+const env=Object.fromEntries(readFileSync('/proc/'+pid+'/environ','utf8').split('\0').filter(x=>x.includes('=')).map(x=>[x.slice(0,x.indexOf('=')),x.slice(x.indexOf('=')+1)]));
+process.env.NETEASE_COOKIE=env.NETEASE_COOKIE;
+const {EnhancedClient}=await import('./dist/src/enhanced/client.js');
+const {Explorer}=await import('./dist/src/enhanced/reader.js');
+const e=new Explorer(new EnhancedClient(env.NETEASE_COOKIE));
+const checks=[['account','identity',{}],['explore','search',{query:'陈粒',kind:'artist'}],['explore','song',{songId:'29764564'}],['explore','artist',{artistId:'1007170'}],['explore','artist_bio',{artistId:'1007170'}],['comments','list',{kind:'song',songId:'29764564'}],['comments','thread',{kind:'song',songId:'29764564',commentId:'24731624'}],['comments','mine',{}],['comments','replies',{}],['events','mine',{}],['social','follows',{userId:'8981623425'}],['explore','styles',{}],['explore','style_song',{tagId:'1000'}],['explore','lyrics',{songId:'29764564'}],['explore','wiki',{songId:'29764564'}],['explore','fm',{}],['account','footprint',{}],['account','level',{}],['explore','charts',{}],['explore','followed_new_songs',{}],['explore','topics',{}]];
+for(const [group,action,params] of checks){try{const r=await e.read(group,{action,params});const bytes=Buffer.byteLength(JSON.stringify(r));console.log(JSON.stringify({group,action,status:r.status,bytes,count:r.items?.length,textLength:r.text?.length,nextPage:!!r.nextPage,keys:Object.keys(r.item??{}),firstKeys:Object.keys(r.items?.[0]??{}),parentId:r.parentComment?.commentId}));if(r.nextPage&&['style_song','list'].includes(action)){const n=await e.read(group,{action,params,page:r.nextPage});console.log(JSON.stringify({action,nextStatus:n.status,nextCount:n.items?.length}));}}catch(err){console.log(JSON.stringify({group,action,error:err.code??err.name}));}}

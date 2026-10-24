@@ -1,0 +1,211 @@
+{
+  "date": "2026-10-24",
+  "method": "Local static pattern scan and manual review; no business tests",
+  "archive_scan_files": 802,
+  "local_scan_files": 867,
+  "local_git_objects": 61,
+  "git_history_scope": "all locally present objects including unreachable; original repository is shallow",
+  "compressed_archives_scanned": 20,
+  "confirmed_credentials_found": 0,
+  "known_user_credential_matches": 0,
+  "candidate_review": "All matches reviewed: test fixtures, placeholders, environment-variable expressions, generated secret expressions and upstream protocol constants. No real account credential identified.",
+  "archive_candidates": [
+    {
+      "path": "cove-resonance-v2/.env.example",
+      "line": 24,
+      "rule": "cookie",
+      "value_hash": "b3c6285e7d0f"
+    },
+    {
+      "path": "cove-resonance-v2/private-gateway/gateway.test.mjs",
+      "line": 10,
+      "rule": "literal_secret",
+      "value_hash": "fea018fbbceb"
+    },
+    {
+      "path": "cove-resonance-v2/private-gateway/gateway.test.mjs",
+      "line": 47,
+      "rule": "literal_secret",
+      "value_hash": "977853dfdd68"
+    },
+    {
+      "path": "cove-resonance-v2/test/enhanced.test.ts",
+      "line": 48,
+      "rule": "literal_secret",
+      "value_hash": "44e550a7d7f0"
+    },
+    {
+      "path": "cove-resonance-v2/test/lyricsContext.test.ts",
+      "line": 22,
+      "rule": "literal_secret",
+      "value_hash": "3d7c43ecee97"
+    },
+    {
+      "path": "cove-resonance-v2/test/memory.test.ts",
+      "line": 127,
+      "rule": "literal_secret",
+      "value_hash": "1199f99877d6"
+    },
+    {
+      "path": "cove-resonance-v2/test/memory.test.ts",
+      "line": 127,
+      "rule": "literal_secret",
+      "value_hash": "bf618d625f1e"
+    },
+    {
+      "path": "cove-resonance-v2/test/memory.test.ts",
+      "line": 261,
+      "rule": "literal_secret",
+      "value_hash": "e68435719d7b"
+    },
+    {
+      "path": "cove-resonance-v2/test/memoryV03.test.ts",
+      "line": 265,
+      "rule": "literal_secret",
+      "value_hash": "376acb985449"
+    },
+    {
+      "path": "cove-resonance-v2/test/realtimeTransport.test.ts",
+      "line": 102,
+      "rule": "literal_secret",
+      "value_hash": "03a955f1677e"
+    },
+    {
+      "path": "docs/config/dashboard.env.example",
+      "line": 2,
+      "rule": "env_secret",
+      "value_hash": "29d537f1fe75"
+    },
+    {
+      "path": "docs/config/gateway.env.example",
+      "line": 4,
+      "rule": "env_secret",
+      "value_hash": "9cf5954880a4"
+    },
+    {
+      "path": "enhanced-work/audit-textonly-end-to-end.cjs",
+      "line": 32,
+      "rule": "literal_secret",
+      "value_hash": "b1a25d6070a4"
+    },
+    {
+      "path": "enhanced-work/isolated-login-prepare.py",
+      "line": 15,
+      "rule": "env_secret",
+      "value_hash": "476b290d8692"
+    },
+    {
+      "path": "enhanced-work/offline-share-audit.cjs",
+      "line": 16,
+      "rule": "literal_secret",
+      "value_hash": "b1a25d6070a4"
+    },
+    {
+      "path": "enhanced-work/offline-share-comparison.cjs",
+      "line": 16,
+      "rule": "literal_secret",
+      "value_hash": "b1a25d6070a4"
+    },
+    {
+      "path": "enhanced-work/offline-share-comparison.cjs",
+      "line": 20,
+      "rule": "literal_secret",
+      "value_hash": "b1a25d6070a4"
+    },
+    {
+      "path": "enhanced-work/offline-token-wire.cjs",
+      "line": 21,
+      "rule": "literal_secret",
+      "value_hash": "b1a25d6070a4"
+    },
+    {
+      "path": "enhanced-work/probe.py",
+      "line": 5,
+      "rule": "env_secret",
+      "value_hash": "2de27f9b22dc"
+    },
+    {
+      "path": "enhanced-work/upstream/.env.prod.example",
+      "line": 26,
+      "rule": "cookie",
+      "value_hash": "940d97b11944"
+    },
+    {
+      "path": "enhanced-work/upstream/public/ugc.html",
+      "line": 478,
+      "rule": "literal_secret",
+      "value_hash": "fe6c4707c711"
+    },
+    {
+      "path": "enhanced-work/upstream/util/crypto.js",
+      "line": 13,
+      "rule": "literal_secret",
+      "value_hash": "60c2dde5383a"
+    },
+    {
+      "path": "jarvis-memory-dashboard/ops/deploy.py",
+      "line": 11,
+      "rule": "env_secret",
+      "value_hash": "609b10005850"
+    },
+    {
+      "path": "jarvis-memory-dashboard/ops/deploy.py",
+      "line": 77,
+      "rule": "env_secret",
+      "value_hash": "13767cf74fc0"
+    }
+  ],
+  "history_candidates": [
+    {
+      "path": "git:00bd448ada7170fe5edc1df7d9fbc6b749981354",
+      "line": 102,
+      "rule": "literal_secret",
+      "value_hash": "03a955f1677e"
+    },
+    {
+      "path": "git:13a2de299b288931af9198e9513fb2dcb548c5d9",
+      "line": 24,
+      "rule": "cookie",
+      "value_hash": "b3c6285e7d0f"
+    },
+    {
+      "path": "git:13a2de299b288931af9198e9513fb2dcb548c5d9",
+      "line": 10,
+      "rule": "env_secret",
+      "value_hash": "317b3f8cc9e5"
+    },
+    {
+      "path": "git:13a2de299b288931af9198e9513fb2dcb548c5d9",
+      "line": 24,
+      "rule": "env_secret",
+      "value_hash": "cedc9c8f7486"
+    },
+    {
+      "path": "git:811a6c9221a2f6b85575bc06ab13311efc118ea7",
+      "line": 135,
+      "rule": "env_secret",
+      "value_hash": "bc08f85b85ae"
+    },
+    {
+      "path": "git:811a6c9221a2f6b85575bc06ab13311efc118ea7",
+      "line": 186,
+      "rule": "env_secret",
+      "value_hash": "2c403d48a76e"
+    },
+    {
+      "path": "git:a96ff28bde8f3441527c0039b6bd7e545bf5f8af",
+      "line": 22,
+      "rule": "literal_secret",
+      "value_hash": "3d7c43ecee97"
+    }
+  ],
+  "limitations": "Pattern scanning cannot prove absolute absence. Local Git is shallow (one commit); remote upstream prehistory is not included in the new archive. Production env, auth state and real databases intentionally not downloaded.",
+  "final_staged_review": {
+    "files": 809,
+    "candidates": 29,
+    "unreviewed": [],
+    "forbidden_paths": [],
+    "max_file_bytes": 1305973,
+    "manual_review": "isolated-login-check.py cookie=d.get(...) is a runtime expression, not a stored credential"
+  }
+}

@@ -1,0 +1,18 @@
+<script setup>
+import { ref, watch } from 'vue'
+import { useResource, artists, date } from '../composables/api'
+import ResourceState from '../components/ResourceState.vue'
+import PageNav from '../components/PageNav.vue'
+const search = ref(''), filter = ref('all'), page = ref(0), selected = ref(null)
+const { data, loading, error, load } = useResource()
+const detail = useResource()
+function refresh() { load('tracks?' + new URLSearchParams({ q: search.value, filter: filter.value, page: page.value })) }
+watch([filter, search], () => { page.value = 0; refresh() }); watch(page, refresh); refresh()
+function select(song) { selected.value = song; detail.data.value = null; detail.load('track?' + new URLSearchParams({ key: song.track_key })) }
+const groups = { observations: '播放观察', reviews: '音频评价', decisions: '音乐决策', operations: '轮次操作' }
+</script>
+<template>
+  <header class="page-heading"><p class="eyebrow">THE SOUND ARCHIVE / 02</p><h1>Music <em>Library.</em></h1><p class="subtitle">每一首被发现的歌曲，都在这里拥有自己的位置。</p></header><div class="toolbar"><input v-model="search" type="search" aria-label="搜索歌曲、歌手或 ID" placeholder="搜索歌曲、歌手或 ID…" /><div class="filters"><button v-for="f in [['all','全部歌曲'],['observed','有播放观察'],['unobserved','无播放观察']]" :key="f[0]" :class="{ active: filter === f[0] }" :aria-pressed="filter === f[0]" @click="filter = f[0]">{{ f[1] }}</button></div><button :disabled="loading" @click="refresh">↻ 刷新</button></div><ResourceState :loading="loading" :error="error" @retry="refresh" />
+  <div class="panel table-panel"><div class="table-scroll"><table><thead><tr><th>歌曲 / TRACK</th><th>来源</th><th>播放观察</th><th>音频评价</th><th>入库时间</th><th></th></tr></thead><tbody><tr v-for="(song, i) in data?.items" :key="song.track_key"><td><div class="track-cell"><span class="track-cover">{{ String(page * 20 + i + 1).padStart(2, '0') }}</span><div><strong>{{ song.title }}</strong><small>{{ artists(song.artists_json) }}</small></div></div></td><td>{{ song.platform }}<small>{{ song.external_track_id }}</small></td><td><span class="badge">{{ song.observations }} 条</span></td><td>{{ song.reviews }} 条</td><td class="muted">{{ date(song.imported_at_utc) }}</td><td><button @click="select(song)">查看详情 ↗</button></td></tr></tbody></table></div><div v-if="!loading && !error && !data?.items.length" class="empty">没有匹配的歌曲，试试其他关键词或筛选条件。</div><PageNav v-if="data" :page="page" :total="data.total" :loading="loading" @change="page = $event" /></div><p class="caption">歌曲详情展示最近 100 条各类记录。播放观察不等于完整听完，音频评价保留原始证据类型。</p>
+  <section v-if="selected" class="panel section" aria-label="歌曲详情"><div class="section-heading"><div><p class="eyebrow">TRACK DETAILS</p><h2>{{ selected.title }}</h2><p class="muted">{{ artists(selected.artists_json) }}</p></div><button @click="selected = null">关闭详情 ×</button></div><ResourceState :loading="detail.loading.value" :error="detail.error.value" @retry="select(selected)" /><div v-for="(label, key) in groups" :key="key" class="detail-group"><h3>{{ label }} <small>{{ detail.data.value?.[key]?.length ?? 0 }} 条</small></h3><p v-if="!detail.loading.value && !detail.data.value?.[key]?.length" class="muted">暂无记录</p><details v-for="(record, i) in detail.data.value?.[key]" :key="i"><summary>{{ record.playback_status || record.decision || record.action_type || record.kind }} · {{ record.evidence_type || record.state || record.operation_state || record.history_status }} · {{ date(record.created_at_utc || record.created_at) }}</summary><dl class="record-fields"><template v-for="(value, field) in record" :key="field"><dt>{{ field }}</dt><dd>{{ value ?? '未记录' }}</dd></template></dl></details></div></section>
+</template>
