@@ -1,4 +1,4 @@
-# Project J.A.R.V.I.S.
+# Project Music
 
 ## 简介
 - 项目：Character-oriented 音乐 Agent 实验，探索听歌状态感知、长期记忆、工具调用与人格版本演化。
