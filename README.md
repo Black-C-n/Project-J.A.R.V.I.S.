@@ -5,7 +5,7 @@
 - 架构：Cove MCP + Listener/Bridge（Node.js）+ SQLite + 网易云适配；事件接入、队列、路由回复、播放观察与控制。
 - 记忆：曲目/任务/观察/操作审计/探索轮次/音频评价/文本归档/人格版本分表；人格记录含来源哈希、版本与矛盾记录。
 - 关键设计：证据分级（DIRECT_AUDIO / PARTIAL_AUDIO / TEXT_ONLY），未知保留 UNKNOWN，不以推测补证据；主库与播放证据 sidecar 分离。
-- 我的工作：Node.js 服务、Listener/Bridge、SQLite 记忆与审计、MCP 工具接入/扩展、部署与文档。
+- 我的工作：Node.js 服务、SQLite 记忆与审计、MCP 工具接入/扩展、部署与文档。
 
 ## 工程成果
 
